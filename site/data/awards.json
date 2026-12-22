@@ -1,0 +1,4831 @@
+{
+ "lastCheck": "2026-12-21",
+ "awards": [
+  {
+   "name": "Donald J. Puglisi Scholarship Award",
+   "sponsor": "University of Delaware",
+   "kind": "scholarship",
+   "amount": "Not stated",
+   "amountMin": 0,
+   "school": "udel",
+   "levels": [
+    "jr"
+   ],
+   "fields": [
+    "finance"
+   ],
+   "gpa": 3.25,
+   "cit": [],
+   "need": false,
+   "conds": [],
+   "selfCheck": [],
+   "prefer": "",
+   "deadline": "2027-05-15",
+   "dlKind": "recurring",
+   "dlNote": "The page lists May 15. The form is closed until submissions reopen.",
+   "materials": [
+    "Application form",
+    "Resume",
+    "Advisor or faculty reference"
+   ],
+   "nominate": false,
+   "url": "https://www.udel.edu/students/student-financial-services/additional-scholarships/",
+   "source": "https://www.udel.edu/students/student-financial-services/additional-scholarships/",
+   "srcKind": "program",
+   "checked": "2026-12-21",
+   "about": "Lerner College award for business and economics students.",
+   "note": "",
+   "active": true,
+   "id": "donald-j-puglisi-scholarship-award",
+   "state": "waiting",
+   "proof": "UD's page says these applications are closed until submissions reopen.",
+   "niche": false,
+   "check": {
+    "anchor": "Donald J. Puglisi"
+   }
+  },
+  {
+   "name": "Finance Faculty Junior Scholarship",
+   "sponsor": "University of Delaware",
+   "kind": "scholarship",
+   "amount": "Not stated",
+   "amountMin": 0,
+   "school": "udel",
+   "levels": [
+    "jr"
+   ],
+   "fields": [
+    "finance"
+   ],
+   "gpa": 3.0,
+   "cit": [],
+   "need": false,
+   "conds": [],
+   "selfCheck": [],
+   "prefer": "",
+   "deadline": "2027-05-15",
+   "dlKind": "recurring",
+   "dlNote": "The page lists May 15. The form is closed until submissions reopen.",
+   "materials": [
+    "Application form",
+    "Resume",
+    "Advisor or faculty reference"
+   ],
+   "nominate": false,
+   "url": "https://www.udel.edu/students/student-financial-services/additional-scholarships/",
+   "source": "https://www.udel.edu/students/student-financial-services/additional-scholarships/",
+   "srcKind": "program",
+   "checked": "2026-12-21",
+   "about": "Lerner College award for business and economics students.",
+   "note": "",
+   "active": true,
+   "id": "finance-faculty-junior-scholarship",
+   "state": "waiting",
+   "proof": "UD's page says these applications are closed until submissions reopen.",
+   "niche": false
+  },
+  {
+   "name": "Howard H. and Arlene M. Simon Scholarship",
+   "sponsor": "University of Delaware",
+   "kind": "scholarship",
+   "amount": "Not stated",
+   "amountMin": 0,
+   "school": "udel",
+   "levels": [
+    "so",
+    "jr",
+    "sr"
+   ],
+   "fields": [
+    "business"
+   ],
+   "gpa": 3.0,
+   "cit": [],
+   "need": false,
+   "conds": [],
+   "selfCheck": [],
+   "prefer": "",
+   "deadline": "2027-05-15",
+   "dlKind": "recurring",
+   "dlNote": "The page lists May 15. The form is closed until submissions reopen.",
+   "materials": [
+    "Application form",
+    "Resume",
+    "Advisor or faculty reference"
+   ],
+   "nominate": false,
+   "url": "https://www.udel.edu/students/student-financial-services/additional-scholarships/",
+   "source": "https://www.udel.edu/students/student-financial-services/additional-scholarships/",
+   "srcKind": "program",
+   "checked": "2026-12-21",
+   "about": "Lerner College award for business and economics students.",
+   "note": "",
+   "active": true,
+   "id": "howard-h-and-arlene-m-simon-scholarship",
+   "state": "waiting",
+   "proof": "UD's page says these applications are closed until submissions reopen.",
+   "niche": false
+  },
+  {
+   "name": "John F. Puglisi Scholarship Award",
+   "sponsor": "University of Delaware",
+   "kind": "scholarship",
+   "amount": "Not stated",
+   "amountMin": 0,
+   "school": "udel",
+   "levels": [
+    "jr"
+   ],
+   "fields": [
+    "business"
+   ],
+   "gpa": 3.0,
+   "cit": [],
+   "need": false,
+   "conds": [],
+   "selfCheck": [],
+   "prefer": "",
+   "deadline": "2027-05-15",
+   "dlKind": "recurring",
+   "dlNote": "The page lists May 15. The form is closed until submissions reopen.",
+   "materials": [
+    "Application form",
+    "Resume",
+    "Advisor or faculty reference"
+   ],
+   "nominate": false,
+   "url": "https://www.udel.edu/students/student-financial-services/additional-scholarships/",
+   "source": "https://www.udel.edu/students/student-financial-services/additional-scholarships/",
+   "srcKind": "program",
+   "checked": "2026-12-21",
+   "about": "Lerner College award for business and economics students.",
+   "note": "Open to accounting, finance, international business, management, marketing, operations, sport management and MIS.",
+   "active": true,
+   "id": "john-f-puglisi-scholarship-award",
+   "state": "waiting",
+   "proof": "UD's page says these applications are closed until submissions reopen.",
+   "niche": false
+  },
+  {
+   "name": "Robert L. Schweitzer Memorial Scholarship",
+   "sponsor": "University of Delaware",
+   "kind": "scholarship",
+   "amount": "Not stated",
+   "amountMin": 0,
+   "school": "udel",
+   "levels": [
+    "jr"
+   ],
+   "fields": [
+    "business"
+   ],
+   "gpa": 3.0,
+   "cit": [],
+   "need": true,
+   "conds": [
+    {
+     "k": "deResident",
+     "label": "Delaware resident"
+    },
+    {
+     "k": "clubSports",
+     "label": "Plays or has played a club sport"
+    }
+   ],
+   "selfCheck": [],
+   "prefer": "",
+   "deadline": "2027-05-15",
+   "dlKind": "recurring",
+   "dlNote": "The page lists May 15. The form is closed until submissions reopen.",
+   "materials": [
+    "Application form",
+    "Resume",
+    "Advisor or faculty reference"
+   ],
+   "nominate": false,
+   "url": "https://www.udel.edu/students/student-financial-services/additional-scholarships/",
+   "source": "https://www.udel.edu/students/student-financial-services/additional-scholarships/",
+   "srcKind": "program",
+   "checked": "2026-12-21",
+   "about": "Lerner College award for business and economics students.",
+   "note": "",
+   "active": true,
+   "id": "robert-l-schweitzer-memorial-scholarship",
+   "state": "waiting",
+   "proof": "UD's page says these applications are closed until submissions reopen.",
+   "niche": false
+  },
+  {
+   "name": "Rudolph E. and Mabel A. D'Souza Scholarship Award",
+   "sponsor": "University of Delaware",
+   "kind": "scholarship",
+   "amount": "Not stated",
+   "amountMin": 0,
+   "school": "udel",
+   "levels": [
+    "jr"
+   ],
+   "fields": [
+    "finance"
+   ],
+   "gpa": 3.0,
+   "cit": [],
+   "need": false,
+   "conds": [],
+   "selfCheck": [],
+   "prefer": "",
+   "deadline": "2027-05-15",
+   "dlKind": "recurring",
+   "dlNote": "The page lists May 15. The form is closed until submissions reopen.",
+   "materials": [
+    "Application form",
+    "Resume",
+    "Advisor or faculty reference"
+   ],
+   "nominate": false,
+   "url": "https://www.udel.edu/students/student-financial-services/additional-scholarships/",
+   "source": "https://www.udel.edu/students/student-financial-services/additional-scholarships/",
+   "srcKind": "program",
+   "checked": "2026-12-21",
+   "about": "Lerner College award for business and economics students.",
+   "note": "",
+   "active": true,
+   "id": "rudolph-e-and-mabel-a-dsouza-scholarship-award",
+   "state": "waiting",
+   "proof": "UD's page says these applications are closed until submissions reopen.",
+   "niche": false
+  },
+  {
+   "name": "Leon and Margaret Slocomb Outstanding Student Recognition Award",
+   "sponsor": "University of Delaware",
+   "kind": "scholarship",
+   "amount": "Not stated",
+   "amountMin": 0,
+   "school": "udel",
+   "levels": [
+    "jr"
+   ],
+   "fields": [
+    "business"
+   ],
+   "gpa": 2.3,
+   "cit": [],
+   "need": false,
+   "conds": [],
+   "selfCheck": [],
+   "prefer": "",
+   "deadline": "2027-05-15",
+   "dlKind": "recurring",
+   "dlNote": "The page lists May 15. The form is closed until submissions reopen.",
+   "materials": [
+    "Application form",
+    "Resume",
+    "Advisor or faculty reference"
+   ],
+   "nominate": false,
+   "url": "https://www.udel.edu/students/student-financial-services/additional-scholarships/",
+   "source": "https://www.udel.edu/students/student-financial-services/additional-scholarships/",
+   "srcKind": "program",
+   "checked": "2026-12-21",
+   "about": "Lerner College award for business and economics students.",
+   "note": "",
+   "active": true,
+   "id": "leon-and-margaret-slocomb-outstanding-student-recognition-aw",
+   "state": "waiting",
+   "proof": "UD's page says these applications are closed until submissions reopen.",
+   "niche": false
+  },
+  {
+   "name": "Scot Flewelling '86 Memorial Scholarship",
+   "sponsor": "University of Delaware",
+   "kind": "scholarship",
+   "amount": "Not stated",
+   "amountMin": 0,
+   "school": "udel",
+   "levels": [
+    "so",
+    "jr"
+   ],
+   "fields": [
+    "business"
+   ],
+   "gpa": 2.8,
+   "cit": [],
+   "need": true,
+   "conds": [
+    {
+     "k": "udLegacy",
+     "label": "UD legacy student"
+    }
+   ],
+   "selfCheck": [],
+   "prefer": "",
+   "deadline": "2027-05-15",
+   "dlKind": "recurring",
+   "dlNote": "The page lists May 15. The form is closed until submissions reopen.",
+   "materials": [
+    "Application form",
+    "Resume",
+    "Advisor or faculty reference"
+   ],
+   "nominate": false,
+   "url": "https://www.udel.edu/students/student-financial-services/additional-scholarships/",
+   "source": "https://www.udel.edu/students/student-financial-services/additional-scholarships/",
+   "srcKind": "program",
+   "checked": "2026-12-21",
+   "about": "Lerner College award for business and economics students.",
+   "note": "",
+   "active": true,
+   "id": "scot-flewelling-86-memorial-scholarship",
+   "state": "waiting",
+   "proof": "UD's page says these applications are closed until submissions reopen.",
+   "niche": true
+  },
+  {
+   "name": "Victor Giardini Award",
+   "sponsor": "University of Delaware",
+   "kind": "scholarship",
+   "amount": "Not stated",
+   "amountMin": 0,
+   "school": "udel",
+   "levels": [
+    "so",
+    "jr"
+   ],
+   "fields": [
+    "business"
+   ],
+   "gpa": 0,
+   "cit": [],
+   "need": true,
+   "conds": [],
+   "selfCheck": [],
+   "prefer": "",
+   "deadline": "2027-05-15",
+   "dlKind": "recurring",
+   "dlNote": "The page lists May 15. The form is closed until submissions reopen.",
+   "materials": [
+    "Application form",
+    "Resume",
+    "Advisor or faculty reference"
+   ],
+   "nominate": false,
+   "url": "https://www.udel.edu/students/student-financial-services/additional-scholarships/",
+   "source": "https://www.udel.edu/students/student-financial-services/additional-scholarships/",
+   "srcKind": "program",
+   "checked": "2026-12-21",
+   "about": "Lerner College award for business and economics students.",
+   "note": "",
+   "active": true,
+   "id": "victor-giardini-award",
+   "state": "waiting",
+   "proof": "UD's page says these applications are closed until submissions reopen.",
+   "niche": false
+  },
+  {
+   "name": "Rhoda Sue and Henri L. Bertuch Scholarship",
+   "sponsor": "University of Delaware",
+   "kind": "scholarship",
+   "amount": "Not stated",
+   "amountMin": 0,
+   "school": "udel",
+   "levels": [],
+   "fields": [
+    "business"
+   ],
+   "gpa": 3.0,
+   "cit": [],
+   "need": true,
+   "conds": [],
+   "selfCheck": [],
+   "prefer": "",
+   "deadline": "2027-05-15",
+   "dlKind": "recurring",
+   "dlNote": "The page lists May 15. The form is closed until submissions reopen.",
+   "materials": [
+    "Application form",
+    "Resume",
+    "Advisor or faculty reference"
+   ],
+   "nominate": false,
+   "url": "https://www.udel.edu/students/student-financial-services/additional-scholarships/",
+   "source": "https://www.udel.edu/students/student-financial-services/additional-scholarships/",
+   "srcKind": "program",
+   "checked": "2026-12-21",
+   "about": "Lerner College award for business and economics students.",
+   "note": "",
+   "active": true,
+   "id": "rhoda-sue-and-henri-l-bertuch-scholarship",
+   "state": "waiting",
+   "proof": "UD's page says these applications are closed until submissions reopen.",
+   "niche": false,
+   "check": {
+    "anchor": "Bertuch"
+   }
+  },
+  {
+   "name": "Alpha Gamma Rho Education Endowment Fund",
+   "sponsor": "University of Delaware",
+   "kind": "scholarship",
+   "amount": "Not stated",
+   "amountMin": 0,
+   "school": "udel",
+   "levels": [
+    "fr",
+    "so",
+    "jr"
+   ],
+   "fields": [],
+   "gpa": 2.7,
+   "cit": [],
+   "need": false,
+   "conds": [
+    {
+     "k": "agr",
+     "label": "Alpha Gamma Rho member"
+    }
+   ],
+   "selfCheck": [],
+   "prefer": "",
+   "deadline": "2027-04-15",
+   "dlKind": "recurring",
+   "dlNote": "The page lists April 15 each year.",
+   "materials": [
+    "Scholarship form",
+    "Essay on agriculture"
+   ],
+   "nominate": false,
+   "url": "https://www.udel.edu/content/dam/udelImages/sfs/forms/scholarship_apps/AlphaGammaRhoEducation.pdf",
+   "source": "https://www.udel.edu/students/student-financial-services/additional-scholarships/",
+   "srcKind": "program",
+   "checked": "2026-12-21",
+   "about": "College of Agriculture and Natural Resources award.",
+   "note": "",
+   "active": true,
+   "id": "alpha-gamma-rho-education-endowment-fund",
+   "state": "waiting",
+   "proof": "The form still opens, but the file dates from 2021. Email anr-academics@udel.edu to confirm it is current.",
+   "niche": true
+  },
+  {
+   "name": "Charles and Patricia Genuardi Scholarship",
+   "sponsor": "University of Delaware",
+   "kind": "scholarship",
+   "amount": "Not stated",
+   "amountMin": 0,
+   "school": "udel",
+   "levels": [
+    "fr",
+    "so",
+    "jr"
+   ],
+   "fields": [
+    "agbusiness"
+   ],
+   "gpa": 3.0,
+   "cit": [],
+   "need": false,
+   "conds": [],
+   "selfCheck": [],
+   "prefer": "",
+   "deadline": "2027-04-15",
+   "dlKind": "recurring",
+   "dlNote": "The page lists April 15 each year.",
+   "materials": [
+    "Scholarship form, emailed to anr-academics@udel.edu"
+   ],
+   "nominate": false,
+   "url": "https://www.udel.edu/content/dam/udelImages/sfs/forms/scholarship_apps/CharlesandPatGenuardi.pdf",
+   "source": "https://www.udel.edu/students/student-financial-services/additional-scholarships/",
+   "srcKind": "program",
+   "checked": "2026-12-21",
+   "about": "College of Agriculture and Natural Resources award.",
+   "note": "",
+   "active": true,
+   "id": "charles-and-patricia-genuardi-scholarship",
+   "state": "waiting",
+   "proof": "The form still opens, but the file dates from 2021. Email anr-academics@udel.edu to confirm it is current.",
+   "niche": false
+  },
+  {
+   "name": "Dr. B.V. Rao Scholarship",
+   "sponsor": "University of Delaware",
+   "kind": "scholarship",
+   "amount": "Not stated",
+   "amountMin": 0,
+   "school": "udel",
+   "levels": [
+    "so",
+    "jr"
+   ],
+   "fields": [
+    "animal"
+   ],
+   "gpa": 2.0,
+   "cit": [],
+   "need": true,
+   "conds": [],
+   "selfCheck": [],
+   "prefer": "",
+   "deadline": "2027-04-15",
+   "dlKind": "recurring",
+   "dlNote": "The page lists April 15 each year.",
+   "materials": [
+    "Scholarship form, emailed to anr-academics@udel.edu"
+   ],
+   "nominate": false,
+   "url": "https://www.udel.edu/content/dam/udelImages/sfs/forms/scholarship_apps/AGRAO.pdf",
+   "source": "https://www.udel.edu/students/student-financial-services/additional-scholarships/",
+   "srcKind": "program",
+   "checked": "2026-12-21",
+   "about": "College of Agriculture and Natural Resources award.",
+   "note": "For students focused on poultry.",
+   "active": true,
+   "id": "dr-b-v-rao-scholarship",
+   "state": "waiting",
+   "proof": "The form still opens, but the file dates from 2021. Email anr-academics@udel.edu to confirm it is current.",
+   "niche": false
+  },
+  {
+   "name": "Dr. Richard E. Fowler Scholarship",
+   "sponsor": "University of Delaware",
+   "kind": "scholarship",
+   "amount": "Not stated",
+   "amountMin": 0,
+   "school": "udel",
+   "levels": [
+    "fr",
+    "so",
+    "jr"
+   ],
+   "fields": [
+    "animal"
+   ],
+   "gpa": 3.0,
+   "cit": [],
+   "need": true,
+   "conds": [],
+   "selfCheck": [],
+   "prefer": "Out-of-state students",
+   "deadline": "2027-04-15",
+   "dlKind": "recurring",
+   "dlNote": "The page lists April 15 each year.",
+   "materials": [
+    "Scholarship form, emailed to anr-academics@udel.edu"
+   ],
+   "nominate": false,
+   "url": "https://www.udel.edu/content/dam/udelImages/sfs/forms/scholarship_apps/DrRichardEFowler.pdf",
+   "source": "https://www.udel.edu/students/student-financial-services/additional-scholarships/",
+   "srcKind": "program",
+   "checked": "2026-12-21",
+   "about": "College of Agriculture and Natural Resources award.",
+   "note": "",
+   "active": true,
+   "id": "dr-richard-e-fowler-scholarship",
+   "state": "waiting",
+   "proof": "The form still opens, but the file dates from 2021. Email anr-academics@udel.edu to confirm it is current.",
+   "niche": false
+  },
+  {
+   "name": "Dr. U. Carl Toensmeyer Scholarship",
+   "sponsor": "University of Delaware",
+   "kind": "scholarship",
+   "amount": "Not stated",
+   "amountMin": 0,
+   "school": "udel",
+   "levels": [
+    "fr",
+    "so",
+    "jr"
+   ],
+   "fields": [
+    "agbusiness"
+   ],
+   "gpa": 3.0,
+   "cit": [],
+   "need": false,
+   "conds": [],
+   "selfCheck": [],
+   "prefer": "Delaware residents",
+   "deadline": "2027-04-15",
+   "dlKind": "recurring",
+   "dlNote": "The page lists April 15 each year.",
+   "materials": [
+    "Scholarship form, emailed to anr-academics@udel.edu"
+   ],
+   "nominate": false,
+   "url": "https://www.udel.edu/content/dam/udelImages/sfs/forms/scholarship_apps/DrUCarlToensmeyer.pdf",
+   "source": "https://www.udel.edu/students/student-financial-services/additional-scholarships/",
+   "srcKind": "program",
+   "checked": "2026-12-21",
+   "about": "College of Agriculture and Natural Resources award.",
+   "note": "",
+   "active": true,
+   "id": "dr-u-carl-toensmeyer-scholarship",
+   "state": "waiting",
+   "proof": "The form still opens, but the file dates from 2021. Email anr-academics@udel.edu to confirm it is current.",
+   "niche": false
+  },
+  {
+   "name": "Edward E. and Mildred N. Butler Scholarship",
+   "sponsor": "University of Delaware",
+   "kind": "scholarship",
+   "amount": "Not stated",
+   "amountMin": 0,
+   "school": "udel",
+   "levels": [
+    "fr",
+    "so",
+    "jr"
+   ],
+   "fields": [
+    "plant"
+   ],
+   "gpa": 2.0,
+   "cit": [],
+   "need": false,
+   "conds": [],
+   "selfCheck": [],
+   "prefer": "",
+   "deadline": "2027-04-15",
+   "dlKind": "recurring",
+   "dlNote": "The page lists April 15 each year.",
+   "materials": [
+    "Scholarship form, emailed to anr-academics@udel.edu"
+   ],
+   "nominate": false,
+   "url": "https://www.udel.edu/content/dam/udelImages/sfs/forms/scholarship_apps/AGButler.pdf",
+   "source": "https://www.udel.edu/students/student-financial-services/additional-scholarships/",
+   "srcKind": "program",
+   "checked": "2026-12-21",
+   "about": "College of Agriculture and Natural Resources award.",
+   "note": "For plant pathology.",
+   "active": true,
+   "id": "edward-e-and-mildred-n-butler-scholarship",
+   "state": "waiting",
+   "proof": "The form still opens, but the file dates from 2021. Email anr-academics@udel.edu to confirm it is current.",
+   "niche": false
+  },
+  {
+   "name": "Elisha M. Rahn Memorial Scholarship",
+   "sponsor": "University of Delaware",
+   "kind": "scholarship",
+   "amount": "Not stated",
+   "amountMin": 0,
+   "school": "udel",
+   "levels": [
+    "fr",
+    "so",
+    "jr"
+   ],
+   "fields": [
+    "plant"
+   ],
+   "gpa": 2.0,
+   "cit": [],
+   "need": false,
+   "conds": [],
+   "selfCheck": [],
+   "prefer": "",
+   "deadline": "2027-04-15",
+   "dlKind": "recurring",
+   "dlNote": "The page lists April 15 each year.",
+   "materials": [
+    "Scholarship form, emailed to anr-academics@udel.edu"
+   ],
+   "nominate": false,
+   "url": "https://www.udel.edu/content/dam/udelImages/sfs/forms/scholarship_apps/AGRahn.pdf",
+   "source": "https://www.udel.edu/students/student-financial-services/additional-scholarships/",
+   "srcKind": "program",
+   "checked": "2026-12-21",
+   "about": "College of Agriculture and Natural Resources award.",
+   "note": "For weed or vegetable science.",
+   "active": true,
+   "id": "elisha-m-rahn-memorial-scholarship",
+   "state": "waiting",
+   "proof": "The form still opens, but the file dates from 2021. Email anr-academics@udel.edu to confirm it is current.",
+   "niche": false
+  },
+  {
+   "name": "Henry E. Bearman and Steven E. Hastings Scholarship",
+   "sponsor": "University of Delaware",
+   "kind": "scholarship",
+   "amount": "Not stated",
+   "amountMin": 0,
+   "school": "udel",
+   "levels": [
+    "so",
+    "jr",
+    "sr"
+   ],
+   "fields": [
+    "agriculture"
+   ],
+   "gpa": 3.0,
+   "cit": [],
+   "need": false,
+   "conds": [],
+   "selfCheck": [],
+   "prefer": "Natural resource management or environmental and resource economics",
+   "deadline": "2027-04-15",
+   "dlKind": "recurring",
+   "dlNote": "The page lists April 15 each year.",
+   "materials": [
+    "Scholarship form, emailed to anr-academics@udel.edu"
+   ],
+   "nominate": false,
+   "url": "https://www.udel.edu/content/dam/udelImages/sfs/forms/scholarship_apps/AGBearman.pdf",
+   "source": "https://www.udel.edu/students/student-financial-services/additional-scholarships/",
+   "srcKind": "program",
+   "checked": "2026-12-21",
+   "about": "College of Agriculture and Natural Resources award.",
+   "note": "",
+   "active": true,
+   "id": "henry-e-bearman-and-steven-e-hastings-scholarship",
+   "state": "waiting",
+   "proof": "The form still opens, but the file dates from 2021. Email anr-academics@udel.edu to confirm it is current.",
+   "niche": false
+  },
+  {
+   "name": "J.W. Heuberger Memorial Scholarship",
+   "sponsor": "University of Delaware",
+   "kind": "scholarship",
+   "amount": "Not stated",
+   "amountMin": 0,
+   "school": "udel",
+   "levels": [
+    "fr",
+    "so",
+    "jr"
+   ],
+   "fields": [
+    "agriculture"
+   ],
+   "gpa": 3.0,
+   "cit": [],
+   "need": false,
+   "conds": [],
+   "selfCheck": [],
+   "prefer": "Plant and soil sciences",
+   "deadline": "2027-04-15",
+   "dlKind": "recurring",
+   "dlNote": "The page lists April 15 each year.",
+   "materials": [
+    "Scholarship form, emailed to anr-academics@udel.edu"
+   ],
+   "nominate": false,
+   "url": "https://www.udel.edu/content/dam/udelImages/sfs/forms/scholarship_apps/JWHeuberger.pdf",
+   "source": "https://www.udel.edu/students/student-financial-services/additional-scholarships/",
+   "srcKind": "program",
+   "checked": "2026-12-21",
+   "about": "College of Agriculture and Natural Resources award.",
+   "note": "",
+   "active": true,
+   "id": "j-w-heuberger-memorial-scholarship",
+   "state": "waiting",
+   "proof": "The form still opens, but the file dates from 2021. Email anr-academics@udel.edu to confirm it is current.",
+   "niche": false
+  },
+  {
+   "name": "Joy Gooden Sparks Scholarship",
+   "sponsor": "University of Delaware",
+   "kind": "scholarship",
+   "amount": "Not stated",
+   "amountMin": 0,
+   "school": "udel",
+   "levels": [
+    "fr",
+    "so",
+    "jr"
+   ],
+   "fields": [
+    "agriculture"
+   ],
+   "gpa": 3.0,
+   "cit": [],
+   "need": true,
+   "conds": [
+    {
+     "k": "fourH",
+     "label": "4-H member"
+    }
+   ],
+   "selfCheck": [],
+   "prefer": "",
+   "deadline": "2027-04-15",
+   "dlKind": "recurring",
+   "dlNote": "The page lists April 15 each year.",
+   "materials": [
+    "Scholarship form, emailed to anr-academics@udel.edu"
+   ],
+   "nominate": false,
+   "url": "https://www.udel.edu/content/dam/udelImages/sfs/forms/scholarship_apps/JoyGoodenSparks.pdf",
+   "source": "https://www.udel.edu/students/student-financial-services/additional-scholarships/",
+   "srcKind": "program",
+   "checked": "2026-12-21",
+   "about": "College of Agriculture and Natural Resources award.",
+   "note": "",
+   "active": true,
+   "id": "joy-gooden-sparks-scholarship",
+   "state": "waiting",
+   "proof": "The form still opens, but the file dates from 2021. Email anr-academics@udel.edu to confirm it is current.",
+   "niche": true
+  },
+  {
+   "name": "Raymond C. Smith Memorial Scholarship",
+   "sponsor": "University of Delaware",
+   "kind": "scholarship",
+   "amount": "Not stated",
+   "amountMin": 0,
+   "school": "udel",
+   "levels": [
+    "fr",
+    "so",
+    "jr"
+   ],
+   "fields": [
+    "agbusiness"
+   ],
+   "gpa": 2.5,
+   "cit": [],
+   "need": true,
+   "conds": [],
+   "selfCheck": [],
+   "prefer": "",
+   "deadline": "2027-04-15",
+   "dlKind": "recurring",
+   "dlNote": "The page lists April 15 each year.",
+   "materials": [
+    "Scholarship form, emailed to anr-academics@udel.edu"
+   ],
+   "nominate": false,
+   "url": "https://www.udel.edu/content/dam/udelImages/sfs/forms/scholarship_apps/AGSmith.pdf",
+   "source": "https://www.udel.edu/students/student-financial-services/additional-scholarships/",
+   "srcKind": "program",
+   "checked": "2026-12-21",
+   "about": "College of Agriculture and Natural Resources award.",
+   "note": "For applied economics and statistics.",
+   "active": true,
+   "id": "raymond-c-smith-memorial-scholarship",
+   "state": "waiting",
+   "proof": "The form still opens, but the file dates from 2021. Email anr-academics@udel.edu to confirm it is current.",
+   "niche": false
+  },
+  {
+   "name": "The Dairy Scholarship Fund",
+   "sponsor": "University of Delaware",
+   "kind": "scholarship",
+   "amount": "Not stated",
+   "amountMin": 0,
+   "school": "udel",
+   "levels": [
+    "fr",
+    "so",
+    "jr"
+   ],
+   "fields": [
+    "animal"
+   ],
+   "gpa": 3.0,
+   "cit": [],
+   "need": false,
+   "conds": [],
+   "selfCheck": [],
+   "prefer": "FFA or 4-H members",
+   "deadline": "2027-04-15",
+   "dlKind": "recurring",
+   "dlNote": "The page lists April 15 each year.",
+   "materials": [
+    "Scholarship form, emailed to anr-academics@udel.edu"
+   ],
+   "nominate": false,
+   "url": "https://www.udel.edu/content/dam/udelImages/sfs/forms/scholarship_apps/AGDairy.pdf",
+   "source": "https://www.udel.edu/students/student-financial-services/additional-scholarships/",
+   "srcKind": "program",
+   "checked": "2026-12-21",
+   "about": "College of Agriculture and Natural Resources award.",
+   "note": "",
+   "active": true,
+   "id": "the-dairy-scholarship-fund",
+   "state": "waiting",
+   "proof": "The form still opens, but the file dates from 2021. Email anr-academics@udel.edu to confirm it is current.",
+   "niche": false
+  },
+  {
+   "name": "Delaware Agricultural Crop Protection Industry Scholarship",
+   "sponsor": "University of Delaware",
+   "kind": "scholarship",
+   "amount": "Not stated",
+   "amountMin": 0,
+   "school": "udel",
+   "levels": [
+    "fr",
+    "so",
+    "jr"
+   ],
+   "fields": [
+    "plant"
+   ],
+   "gpa": 3.0,
+   "cit": [],
+   "need": false,
+   "conds": [],
+   "selfCheck": [],
+   "prefer": "",
+   "deadline": "2027-04-15",
+   "dlKind": "recurring",
+   "dlNote": "The page lists April 15 each year.",
+   "materials": [
+    "Scholarship form, emailed to anr-academics@udel.edu"
+   ],
+   "nominate": false,
+   "url": "https://www.udel.edu/content/dam/udelImages/sfs/forms/scholarship_apps/AGCrop.pdf",
+   "source": "https://www.udel.edu/students/student-financial-services/additional-scholarships/",
+   "srcKind": "program",
+   "checked": "2026-12-21",
+   "about": "College of Agriculture and Natural Resources award.",
+   "note": "Also open to insect ecology and conservation.",
+   "active": true,
+   "id": "delaware-agricultural-crop-protection-industry-scholarship",
+   "state": "waiting",
+   "proof": "The form still opens, but the file dates from 2021. Email anr-academics@udel.edu to confirm it is current.",
+   "niche": false
+  },
+  {
+   "name": "Delaware Pest Control Association / Dale F. Bray Scholarship",
+   "sponsor": "University of Delaware",
+   "kind": "scholarship",
+   "amount": "Not stated",
+   "amountMin": 0,
+   "school": "udel",
+   "levels": [
+    "fr",
+    "so",
+    "jr"
+   ],
+   "fields": [
+    "wildlife"
+   ],
+   "gpa": 3.0,
+   "cit": [],
+   "need": true,
+   "conds": [],
+   "selfCheck": [],
+   "prefer": "Delaware residents",
+   "deadline": "2027-04-15",
+   "dlKind": "recurring",
+   "dlNote": "The page lists April 15 each year.",
+   "materials": [
+    "Scholarship form, emailed to anr-academics@udel.edu"
+   ],
+   "nominate": false,
+   "url": "https://www.udel.edu/content/dam/udelImages/sfs/forms/scholarship_apps/AGPest.pdf",
+   "source": "https://www.udel.edu/students/student-financial-services/additional-scholarships/",
+   "srcKind": "program",
+   "checked": "2026-12-21",
+   "about": "College of Agriculture and Natural Resources award.",
+   "note": "For structural entomology.",
+   "active": true,
+   "id": "delaware-pest-control-association-dale-f-bray-scholarship",
+   "state": "waiting",
+   "proof": "The form still opens, but the file dates from 2021. Email anr-academics@udel.edu to confirm it is current.",
+   "niche": false
+  },
+  {
+   "name": "Alfred I. DuPont Nursing Scholars Fund",
+   "sponsor": "University of Delaware",
+   "kind": "scholarship",
+   "amount": "Not stated",
+   "amountMin": 0,
+   "school": "udel",
+   "levels": [
+    "phd1",
+    "phd2"
+   ],
+   "fields": [
+    "nursing"
+   ],
+   "gpa": 3.0,
+   "cit": [],
+   "need": false,
+   "conds": [],
+   "selfCheck": [],
+   "prefer": "",
+   "deadline": "2027-08-01",
+   "dlKind": "recurring",
+   "dlNote": "The page lists August 1.",
+   "materials": [
+    "Application",
+    "Essay",
+    "Resume"
+   ],
+   "nominate": false,
+   "url": "https://www.udel.edu/academics/colleges/chs/departments/son/student-resources/scholarships/",
+   "source": "https://www.udel.edu/students/student-financial-services/additional-scholarships/",
+   "srcKind": "program",
+   "checked": "2026-12-21",
+   "about": "School of Nursing award. Applications were closed when checked.",
+   "note": "",
+   "active": true,
+   "id": "alfred-i-dupont-nursing-scholars-fund",
+   "state": "waiting",
+   "proof": "The nursing page lists the day but no year.",
+   "niche": false,
+   "check": {
+    "anchor": "Alfred I. DuPont"
+   }
+  },
+  {
+   "name": "Barton B. Rinehart Fellowship",
+   "sponsor": "University of Delaware",
+   "kind": "fellowship",
+   "amount": "Not stated",
+   "amountMin": 0,
+   "school": "udel",
+   "levels": [
+    "ma",
+    "phd1",
+    "phd2"
+   ],
+   "fields": [
+    "nursing"
+   ],
+   "gpa": 3.0,
+   "cit": [],
+   "need": false,
+   "conds": [],
+   "selfCheck": [],
+   "prefer": "",
+   "deadline": "2027-08-01",
+   "dlKind": "recurring",
+   "dlNote": "The page lists August 1.",
+   "materials": [],
+   "nominate": false,
+   "url": "https://www.udel.edu/academics/colleges/chs/departments/son/student-resources/scholarships/",
+   "source": "https://www.udel.edu/students/student-financial-services/additional-scholarships/",
+   "srcKind": "program",
+   "checked": "2026-12-21",
+   "about": "School of Nursing award. Applications were closed when checked.",
+   "note": "",
+   "active": true,
+   "id": "barton-b-rinehart-fellowship",
+   "state": "waiting",
+   "proof": "The nursing page lists the day but no year.",
+   "niche": false,
+   "check": {
+    "anchor": "Barton B. Rinehart"
+   }
+  },
+  {
+   "name": "Dr. Jeanne K. Buxbaum Scholarship",
+   "sponsor": "University of Delaware",
+   "kind": "scholarship",
+   "amount": "Not stated",
+   "amountMin": 0,
+   "school": "udel",
+   "levels": [],
+   "fields": [
+    "nursing"
+   ],
+   "gpa": 3.0,
+   "cit": [],
+   "need": false,
+   "conds": [
+    {
+     "k": "deResident",
+     "label": "Delaware resident"
+    }
+   ],
+   "selfCheck": [],
+   "prefer": "",
+   "deadline": "2027-05-15",
+   "dlKind": "recurring",
+   "dlNote": "The page lists May 15.",
+   "materials": [
+    "Application",
+    "Essay",
+    "Resume",
+    "Interview"
+   ],
+   "nominate": false,
+   "url": "https://www.udel.edu/academics/colleges/chs/departments/son/student-resources/scholarships/",
+   "source": "https://www.udel.edu/students/student-financial-services/additional-scholarships/",
+   "srcKind": "program",
+   "checked": "2026-12-21",
+   "about": "School of Nursing award. Applications were closed when checked.",
+   "note": "Full-time enrollment required.",
+   "active": true,
+   "id": "dr-jeanne-k-buxbaum-scholarship",
+   "state": "waiting",
+   "proof": "The nursing page lists the day but no year.",
+   "niche": false,
+   "check": {
+    "anchor": "Buxbaum"
+   }
+  },
+  {
+   "name": "Linda Brinton Harra Scholarship",
+   "sponsor": "University of Delaware",
+   "kind": "scholarship",
+   "amount": "Not stated",
+   "amountMin": 0,
+   "school": "udel",
+   "levels": [],
+   "fields": [
+    "nursing"
+   ],
+   "gpa": 3.0,
+   "cit": [],
+   "need": false,
+   "conds": [],
+   "selfCheck": [],
+   "prefer": "",
+   "deadline": "2027-08-01",
+   "dlKind": "recurring",
+   "dlNote": "The page lists August 1.",
+   "materials": [],
+   "nominate": false,
+   "url": "https://www.udel.edu/academics/colleges/chs/departments/son/student-resources/scholarships/",
+   "source": "https://www.udel.edu/students/student-financial-services/additional-scholarships/",
+   "srcKind": "program",
+   "checked": "2026-12-21",
+   "about": "School of Nursing award. Applications were closed when checked.",
+   "note": "For accelerated, RN to BSN/MSN, or nurse practitioner students.",
+   "active": true,
+   "id": "linda-brinton-harra-scholarship",
+   "state": "waiting",
+   "proof": "The nursing page lists the day but no year.",
+   "niche": false,
+   "check": {
+    "anchor": "Linda Brinton Harra"
+   }
+  },
+  {
+   "name": "Schultz Scholarship",
+   "sponsor": "University of Delaware",
+   "kind": "scholarship",
+   "amount": "Not stated",
+   "amountMin": 0,
+   "school": "udel",
+   "levels": [
+    "fr",
+    "so",
+    "jr",
+    "sr"
+   ],
+   "fields": [
+    "nursing"
+   ],
+   "gpa": 3.0,
+   "cit": [],
+   "need": false,
+   "conds": [
+    {
+     "k": "kentCounty",
+     "label": "Kent County, DE resident"
+    }
+   ],
+   "selfCheck": [],
+   "prefer": "",
+   "deadline": "2027-04-15",
+   "dlKind": "recurring",
+   "dlNote": "The page lists April 15.",
+   "materials": [],
+   "nominate": false,
+   "url": "https://www.udel.edu/academics/colleges/chs/departments/son/student-resources/scholarships/",
+   "source": "https://www.udel.edu/students/student-financial-services/additional-scholarships/",
+   "srcKind": "program",
+   "checked": "2026-12-21",
+   "about": "School of Nursing award. Applications were closed when checked.",
+   "note": "",
+   "active": true,
+   "id": "schultz-scholarship",
+   "state": "waiting",
+   "proof": "The nursing page lists the day but no year.",
+   "niche": true,
+   "check": {
+    "anchor": "Schultz"
+   }
+  },
+  {
+   "name": "African Violet Scholarship",
+   "sponsor": "University of Delaware",
+   "kind": "scholarship",
+   "amount": "Not stated",
+   "amountMin": 0,
+   "school": "udel",
+   "levels": [],
+   "fields": [],
+   "gpa": 2.0,
+   "cit": [],
+   "need": true,
+   "conds": [
+    {
+     "k": "dst",
+     "label": "Delta Sigma Theta (Mu Pi) member"
+    }
+   ],
+   "selfCheck": [],
+   "prefer": "",
+   "deadline": "",
+   "dlKind": "unknown",
+   "dlNote": "No deadline given. UD says these applications reopen between mid-April and June 15.",
+   "materials": [],
+   "nominate": false,
+   "url": "https://www.udel.edu/students/student-financial-services/additional-scholarships/",
+   "source": "https://www.udel.edu/students/student-financial-services/additional-scholarships/",
+   "srcKind": "program",
+   "checked": "2026-12-21",
+   "about": "UD donor scholarship with its own criteria.",
+   "note": "Any undergraduate may be considered if no member qualifies.",
+   "active": true,
+   "id": "african-violet-scholarship",
+   "state": "waiting",
+   "proof": "UD's page works, but no 2027 dates are posted.",
+   "niche": true
+  },
+  {
+   "name": "Clarice E. Wolf Education Scholarship",
+   "sponsor": "University of Delaware",
+   "kind": "scholarship",
+   "amount": "Not stated",
+   "amountMin": 0,
+   "school": "udel",
+   "levels": [
+    "fr",
+    "so",
+    "jr",
+    "sr"
+   ],
+   "fields": [
+    "education"
+   ],
+   "gpa": 2.0,
+   "cit": [],
+   "need": true,
+   "conds": [
+    {
+     "k": "deResident",
+     "label": "Delaware resident"
+    },
+    {
+     "k": "childVol",
+     "label": "Volunteers with children"
+    }
+   ],
+   "selfCheck": [],
+   "prefer": "",
+   "deadline": "",
+   "dlKind": "unknown",
+   "dlNote": "No deadline given. UD says these applications reopen between mid-April and June 15.",
+   "materials": [],
+   "nominate": false,
+   "url": "https://www.udel.edu/students/student-financial-services/additional-scholarships/",
+   "source": "https://www.udel.edu/students/student-financial-services/additional-scholarships/",
+   "srcKind": "program",
+   "checked": "2026-12-21",
+   "about": "UD donor scholarship with its own criteria.",
+   "note": "",
+   "active": true,
+   "id": "clarice-e-wolf-education-scholarship",
+   "state": "waiting",
+   "proof": "UD's page works, but no 2027 dates are posted.",
+   "niche": true
+  },
+  {
+   "name": "Crowe Family Scholarship",
+   "sponsor": "University of Delaware",
+   "kind": "scholarship",
+   "amount": "Not stated",
+   "amountMin": 0,
+   "school": "udel",
+   "levels": [
+    "fr",
+    "so",
+    "jr",
+    "sr"
+   ],
+   "fields": [
+    "cs"
+   ],
+   "gpa": 2.0,
+   "cit": [],
+   "need": false,
+   "conds": [],
+   "selfCheck": [
+    "Affected by pediatric cancer (need-based if no one qualifies)"
+   ],
+   "prefer": "",
+   "deadline": "",
+   "dlKind": "unknown",
+   "dlNote": "No deadline given. UD says these applications reopen between mid-April and June 15.",
+   "materials": [],
+   "nominate": false,
+   "url": "https://www.udel.edu/students/student-financial-services/additional-scholarships/",
+   "source": "https://www.udel.edu/students/student-financial-services/additional-scholarships/",
+   "srcKind": "program",
+   "checked": "2026-12-21",
+   "about": "UD donor scholarship with its own criteria.",
+   "note": "",
+   "active": true,
+   "id": "crowe-family-scholarship",
+   "state": "waiting",
+   "proof": "UD's page works, but no 2027 dates are posted.",
+   "niche": false
+  },
+  {
+   "name": "David G. Butler Residence Hall Leadership Scholarship",
+   "sponsor": "University of Delaware",
+   "kind": "scholarship",
+   "amount": "Not stated",
+   "amountMin": 0,
+   "school": "udel",
+   "levels": [
+    "so",
+    "jr",
+    "sr"
+   ],
+   "fields": [],
+   "gpa": 2.0,
+   "cit": [],
+   "need": false,
+   "conds": [
+    {
+     "k": "resHall",
+     "label": "Lives in a UD residence hall"
+    }
+   ],
+   "selfCheck": [],
+   "prefer": "",
+   "deadline": "",
+   "dlKind": "unknown",
+   "dlNote": "No deadline given. UD says these applications reopen between mid-April and June 15.",
+   "materials": [],
+   "nominate": false,
+   "url": "https://www.udel.edu/students/student-financial-services/additional-scholarships/",
+   "source": "https://www.udel.edu/students/student-financial-services/additional-scholarships/",
+   "srcKind": "program",
+   "checked": "2026-12-21",
+   "about": "UD donor scholarship with its own criteria.",
+   "note": "",
+   "active": true,
+   "id": "david-g-butler-residence-hall-leadership-scholarship",
+   "state": "waiting",
+   "proof": "UD's page works, but no 2027 dates are posted.",
+   "niche": false
+  },
+  {
+   "name": "Elmer E. Deaver Foundation Scholarship",
+   "sponsor": "University of Delaware",
+   "kind": "scholarship",
+   "amount": "Not stated",
+   "amountMin": 0,
+   "school": "udel",
+   "levels": [],
+   "fields": [],
+   "gpa": 3.0,
+   "cit": [],
+   "need": true,
+   "conds": [
+    {
+     "k": "quakerLife",
+     "label": "Related to a former Quaker Life Insurance employee"
+    }
+   ],
+   "selfCheck": [],
+   "prefer": "",
+   "deadline": "",
+   "dlKind": "unknown",
+   "dlNote": "No deadline given. UD says these applications reopen between mid-April and June 15.",
+   "materials": [],
+   "nominate": false,
+   "url": "https://www.udel.edu/students/student-financial-services/additional-scholarships/",
+   "source": "https://www.udel.edu/students/student-financial-services/additional-scholarships/",
+   "srcKind": "program",
+   "checked": "2026-12-21",
+   "about": "UD donor scholarship with its own criteria.",
+   "note": "",
+   "active": true,
+   "id": "elmer-e-deaver-foundation-scholarship",
+   "state": "waiting",
+   "proof": "UD's page works, but no 2027 dates are posted.",
+   "niche": true
+  },
+  {
+   "name": "Eppig Family Scholarship",
+   "sponsor": "University of Delaware",
+   "kind": "scholarship",
+   "amount": "Not stated",
+   "amountMin": 0,
+   "school": "udel",
+   "levels": [
+    "so",
+    "jr"
+   ],
+   "fields": [],
+   "gpa": 2.0,
+   "cit": [],
+   "need": false,
+   "conds": [
+    {
+     "k": "aap",
+     "label": "Moving from the Associate in Arts Program to junior year"
+    }
+   ],
+   "selfCheck": [],
+   "prefer": "",
+   "deadline": "",
+   "dlKind": "unknown",
+   "dlNote": "No deadline given. UD says these applications reopen between mid-April and June 15.",
+   "materials": [],
+   "nominate": false,
+   "url": "https://www.udel.edu/students/student-financial-services/additional-scholarships/",
+   "source": "https://www.udel.edu/students/student-financial-services/additional-scholarships/",
+   "srcKind": "program",
+   "checked": "2026-12-21",
+   "about": "UD donor scholarship with its own criteria.",
+   "note": "",
+   "active": true,
+   "id": "eppig-family-scholarship",
+   "state": "waiting",
+   "proof": "UD's page works, but no 2027 dates are posted.",
+   "niche": true
+  },
+  {
+   "name": "Evergreen Scholarship",
+   "sponsor": "University of Delaware",
+   "kind": "scholarship",
+   "amount": "Not stated",
+   "amountMin": 0,
+   "school": "udel",
+   "levels": [],
+   "fields": [],
+   "gpa": 3.0,
+   "cit": [],
+   "need": true,
+   "conds": [
+    {
+     "k": "employed",
+     "label": "Has a job (proof required)"
+    }
+   ],
+   "selfCheck": [],
+   "prefer": "",
+   "deadline": "",
+   "dlKind": "unknown",
+   "dlNote": "No deadline given. UD says these applications reopen between mid-April and June 15.",
+   "materials": [],
+   "nominate": false,
+   "url": "https://www.udel.edu/students/student-financial-services/additional-scholarships/",
+   "source": "https://www.udel.edu/students/student-financial-services/additional-scholarships/",
+   "srcKind": "program",
+   "checked": "2026-12-21",
+   "about": "UD donor scholarship with its own criteria.",
+   "note": "",
+   "active": true,
+   "id": "evergreen-scholarship",
+   "state": "waiting",
+   "proof": "UD's page works, but no 2027 dates are posted.",
+   "niche": false
+  },
+  {
+   "name": "Fine Family Scholarship",
+   "sponsor": "University of Delaware",
+   "kind": "scholarship",
+   "amount": "Not stated",
+   "amountMin": 0,
+   "school": "udel",
+   "levels": [
+    "fr",
+    "so",
+    "jr",
+    "sr"
+   ],
+   "fields": [
+    "education"
+   ],
+   "gpa": 3.0,
+   "cit": [],
+   "need": true,
+   "conds": [
+    {
+     "k": "deResident",
+     "label": "Delaware resident"
+    },
+    {
+     "k": "tot",
+     "label": "Teachers of Tomorrow participant"
+    }
+   ],
+   "selfCheck": [],
+   "prefer": "",
+   "deadline": "",
+   "dlKind": "unknown",
+   "dlNote": "No deadline given. UD says these applications reopen between mid-April and June 15.",
+   "materials": [],
+   "nominate": false,
+   "url": "https://www.udel.edu/students/student-financial-services/additional-scholarships/",
+   "source": "https://www.udel.edu/students/student-financial-services/additional-scholarships/",
+   "srcKind": "program",
+   "checked": "2026-12-21",
+   "about": "UD donor scholarship with its own criteria.",
+   "note": "Renewable.",
+   "active": true,
+   "id": "fine-family-scholarship",
+   "state": "waiting",
+   "proof": "UD's page works, but no 2027 dates are posted.",
+   "niche": true
+  },
+  {
+   "name": "Gene L. and George T. Singley Jr. '47 Mechanical Engineering Scholarship",
+   "sponsor": "University of Delaware",
+   "kind": "scholarship",
+   "amount": "Not stated",
+   "amountMin": 0,
+   "school": "udel",
+   "levels": [],
+   "fields": [
+    "meche"
+   ],
+   "gpa": 3.0,
+   "cit": [
+    "us",
+    "pr"
+   ],
+   "need": false,
+   "conds": [
+    {
+     "k": "militaryFamily",
+     "label": "ROTC or military service: self, parent or grandparent"
+    }
+   ],
+   "selfCheck": [],
+   "prefer": "",
+   "deadline": "",
+   "dlKind": "unknown",
+   "dlNote": "No deadline given. UD says these applications reopen between mid-April and June 15.",
+   "materials": [],
+   "nominate": false,
+   "url": "https://www.udel.edu/students/student-financial-services/additional-scholarships/",
+   "source": "https://www.udel.edu/students/student-financial-services/additional-scholarships/",
+   "srcKind": "program",
+   "checked": "2026-12-21",
+   "about": "UD donor scholarship with its own criteria.",
+   "note": "",
+   "active": true,
+   "id": "gene-l-and-george-t-singley-jr-47-mechanical-engineering-sch",
+   "state": "waiting",
+   "proof": "UD's page works, but no 2027 dates are posted.",
+   "niche": true
+  },
+  {
+   "name": "Gerard J. Frenze Scholarship",
+   "sponsor": "University of Delaware",
+   "kind": "scholarship",
+   "amount": "Not stated",
+   "amountMin": 0,
+   "school": "udel",
+   "levels": [],
+   "fields": [],
+   "gpa": 2.0,
+   "cit": [],
+   "need": false,
+   "conds": [],
+   "selfCheck": [
+    "Has faced a serious illness (need-based if no one qualifies)"
+   ],
+   "prefer": "",
+   "deadline": "",
+   "dlKind": "unknown",
+   "dlNote": "No deadline given. UD says these applications reopen between mid-April and June 15.",
+   "materials": [],
+   "nominate": false,
+   "url": "https://www.udel.edu/students/student-financial-services/additional-scholarships/",
+   "source": "https://www.udel.edu/students/student-financial-services/additional-scholarships/",
+   "srcKind": "program",
+   "checked": "2026-12-21",
+   "about": "UD donor scholarship with its own criteria.",
+   "note": "",
+   "active": true,
+   "id": "gerard-j-frenze-scholarship",
+   "state": "waiting",
+   "proof": "UD's page works, but no 2027 dates are posted.",
+   "niche": false
+  },
+  {
+   "name": "Gregory R. Baker '83 Scholarship Fund",
+   "sponsor": "University of Delaware",
+   "kind": "scholarship",
+   "amount": "Not stated",
+   "amountMin": 0,
+   "school": "udel",
+   "levels": [
+    "fr",
+    "so",
+    "jr",
+    "sr"
+   ],
+   "fields": [],
+   "gpa": 2.0,
+   "cit": [],
+   "need": true,
+   "conds": [
+    {
+     "k": "aaGrad",
+     "label": "Associate in Arts graduate"
+    },
+    {
+     "k": "sussexHS",
+     "label": "Graduated from a Sussex County, DE public high school"
+    }
+   ],
+   "selfCheck": [],
+   "prefer": "",
+   "deadline": "",
+   "dlKind": "unknown",
+   "dlNote": "No deadline given. UD says these applications reopen between mid-April and June 15.",
+   "materials": [],
+   "nominate": false,
+   "url": "https://www.udel.edu/students/student-financial-services/additional-scholarships/",
+   "source": "https://www.udel.edu/students/student-financial-services/additional-scholarships/",
+   "srcKind": "program",
+   "checked": "2026-12-21",
+   "about": "UD donor scholarship with its own criteria.",
+   "note": "",
+   "active": true,
+   "id": "gregory-r-baker-83-scholarship-fund",
+   "state": "waiting",
+   "proof": "UD's page works, but no 2027 dates are posted.",
+   "niche": true
+  },
+  {
+   "name": "Harker Family Scholarship",
+   "sponsor": "University of Delaware",
+   "kind": "scholarship",
+   "amount": "Not stated",
+   "amountMin": 0,
+   "school": "udel",
+   "levels": [
+    "fr",
+    "so",
+    "jr",
+    "sr"
+   ],
+   "fields": [
+    "business",
+    "engineering"
+   ],
+   "gpa": 2.0,
+   "cit": [],
+   "need": false,
+   "conds": [
+    {
+     "k": "firstGen",
+     "label": "First-generation college student"
+    }
+   ],
+   "selfCheck": [],
+   "prefer": "",
+   "deadline": "",
+   "dlKind": "unknown",
+   "dlNote": "No deadline given. UD says these applications reopen between mid-April and June 15.",
+   "materials": [],
+   "nominate": false,
+   "url": "https://www.udel.edu/students/student-financial-services/additional-scholarships/",
+   "source": "https://www.udel.edu/students/student-financial-services/additional-scholarships/",
+   "srcKind": "program",
+   "checked": "2026-12-21",
+   "about": "UD donor scholarship with its own criteria.",
+   "note": "",
+   "active": true,
+   "id": "harker-family-scholarship",
+   "state": "waiting",
+   "proof": "UD's page works, but no 2027 dates are posted.",
+   "niche": false
+  },
+  {
+   "name": "Jacobsen Scholarship",
+   "sponsor": "University of Delaware",
+   "kind": "scholarship",
+   "amount": "Not stated",
+   "amountMin": 0,
+   "school": "udel",
+   "levels": [
+    "fr",
+    "so",
+    "jr"
+   ],
+   "fields": [
+    "arts",
+    "humanities",
+    "social",
+    "life",
+    "physical",
+    "math"
+   ],
+   "gpa": 2.0,
+   "cit": [],
+   "need": false,
+   "conds": [
+    {
+     "k": "lawPlan",
+     "label": "Plans to earn a law degree"
+    }
+   ],
+   "selfCheck": [],
+   "prefer": "",
+   "deadline": "",
+   "dlKind": "unknown",
+   "dlNote": "No deadline given. UD says these applications reopen between mid-April and June 15.",
+   "materials": [],
+   "nominate": false,
+   "url": "https://www.udel.edu/students/student-financial-services/additional-scholarships/",
+   "source": "https://www.udel.edu/students/student-financial-services/additional-scholarships/",
+   "srcKind": "program",
+   "checked": "2026-12-21",
+   "about": "UD donor scholarship with its own criteria.",
+   "note": "For College of Arts and Sciences students.",
+   "active": true,
+   "id": "jacobsen-scholarship",
+   "state": "waiting",
+   "proof": "UD's page works, but no 2027 dates are posted.",
+   "niche": false
+  },
+  {
+   "name": "Jon Marc Finamore '11 Scholarship",
+   "sponsor": "University of Delaware",
+   "kind": "scholarship",
+   "amount": "Not stated",
+   "amountMin": 0,
+   "school": "udel",
+   "levels": [
+    "fr",
+    "so",
+    "jr",
+    "sr"
+   ],
+   "fields": [],
+   "gpa": 2.0,
+   "cit": [],
+   "need": true,
+   "conds": [
+    {
+     "k": "medPlan",
+     "label": "Plans to earn a medical degree"
+    }
+   ],
+   "selfCheck": [],
+   "prefer": "Students headed to Sidney Kimmel Medical College",
+   "deadline": "",
+   "dlKind": "unknown",
+   "dlNote": "No deadline given. UD says these applications reopen between mid-April and June 15.",
+   "materials": [],
+   "nominate": false,
+   "url": "https://www.udel.edu/students/student-financial-services/additional-scholarships/",
+   "source": "https://www.udel.edu/students/student-financial-services/additional-scholarships/",
+   "srcKind": "program",
+   "checked": "2026-12-21",
+   "about": "UD donor scholarship with its own criteria.",
+   "note": "",
+   "active": true,
+   "id": "jon-marc-finamore-11-scholarship",
+   "state": "waiting",
+   "proof": "UD's page works, but no 2027 dates are posted.",
+   "niche": false
+  },
+  {
+   "name": "Kappa Alpha Psi Scholarship",
+   "sponsor": "University of Delaware",
+   "kind": "scholarship",
+   "amount": "Not stated",
+   "amountMin": 0,
+   "school": "udel",
+   "levels": [],
+   "fields": [],
+   "gpa": 2.0,
+   "cit": [],
+   "need": false,
+   "conds": [
+    {
+     "k": "kap",
+     "label": "Active Kappa Alpha Psi member"
+    }
+   ],
+   "selfCheck": [],
+   "prefer": "",
+   "deadline": "",
+   "dlKind": "unknown",
+   "dlNote": "No deadline given. UD says these applications reopen between mid-April and June 15.",
+   "materials": [],
+   "nominate": false,
+   "url": "https://www.udel.edu/students/student-financial-services/additional-scholarships/",
+   "source": "https://www.udel.edu/students/student-financial-services/additional-scholarships/",
+   "srcKind": "program",
+   "checked": "2026-12-21",
+   "about": "UD donor scholarship with its own criteria.",
+   "note": "",
+   "active": true,
+   "id": "kappa-alpha-psi-scholarship",
+   "state": "waiting",
+   "proof": "UD's page works, but no 2027 dates are posted.",
+   "niche": true
+  },
+  {
+   "name": "Kappa Delta Rho Scholarship",
+   "sponsor": "University of Delaware",
+   "kind": "scholarship",
+   "amount": "Not stated",
+   "amountMin": 0,
+   "school": "udel",
+   "levels": [
+    "so"
+   ],
+   "fields": [],
+   "gpa": 3.0,
+   "cit": [],
+   "need": true,
+   "conds": [
+    {
+     "k": "kdr",
+     "label": "Active Kappa Delta Rho member"
+    }
+   ],
+   "selfCheck": [],
+   "prefer": "",
+   "deadline": "",
+   "dlKind": "unknown",
+   "dlNote": "No deadline given. UD says these applications reopen between mid-April and June 15.",
+   "materials": [],
+   "nominate": false,
+   "url": "https://www.udel.edu/students/student-financial-services/additional-scholarships/",
+   "source": "https://www.udel.edu/students/student-financial-services/additional-scholarships/",
+   "srcKind": "program",
+   "checked": "2026-12-21",
+   "about": "UD donor scholarship with its own criteria.",
+   "note": "Not renewable.",
+   "active": true,
+   "id": "kappa-delta-rho-scholarship",
+   "state": "waiting",
+   "proof": "UD's page works, but no 2027 dates are posted.",
+   "niche": true
+  },
+  {
+   "name": "Louis J. Capano Sr. Scholarship",
+   "sponsor": "University of Delaware",
+   "kind": "scholarship",
+   "amount": "Not stated",
+   "amountMin": 0,
+   "school": "udel",
+   "levels": [],
+   "fields": [],
+   "gpa": 3.0,
+   "cit": [],
+   "need": false,
+   "conds": [
+    {
+     "k": "deResident",
+     "label": "Delaware resident"
+    },
+    {
+     "k": "building",
+     "label": "Tie to the building industry"
+    }
+   ],
+   "selfCheck": [],
+   "prefer": "",
+   "deadline": "",
+   "dlKind": "unknown",
+   "dlNote": "No deadline given. UD says these applications reopen between mid-April and June 15.",
+   "materials": [],
+   "nominate": false,
+   "url": "https://www.udel.edu/students/student-financial-services/additional-scholarships/",
+   "source": "https://www.udel.edu/students/student-financial-services/additional-scholarships/",
+   "srcKind": "program",
+   "checked": "2026-12-21",
+   "about": "UD donor scholarship with its own criteria.",
+   "note": "",
+   "active": true,
+   "id": "louis-j-capano-sr-scholarship",
+   "state": "waiting",
+   "proof": "UD's page works, but no 2027 dates are posted.",
+   "niche": true
+  },
+  {
+   "name": "Men's Rugby Club Scholarship in Memory of Stephen McGowan",
+   "sponsor": "University of Delaware",
+   "kind": "scholarship",
+   "amount": "Not stated",
+   "amountMin": 0,
+   "school": "udel",
+   "levels": [
+    "fr"
+   ],
+   "fields": [],
+   "gpa": 2.5,
+   "cit": [],
+   "need": true,
+   "conds": [
+    {
+     "k": "rugby",
+     "label": "Played high school rugby and is active in UD men's rugby"
+    }
+   ],
+   "selfCheck": [],
+   "prefer": "",
+   "deadline": "",
+   "dlKind": "unknown",
+   "dlNote": "No deadline given. UD says these applications reopen between mid-April and June 15.",
+   "materials": [],
+   "nominate": false,
+   "url": "https://www.udel.edu/students/student-financial-services/additional-scholarships/",
+   "source": "https://www.udel.edu/students/student-financial-services/additional-scholarships/",
+   "srcKind": "program",
+   "checked": "2026-12-21",
+   "about": "UD donor scholarship with its own criteria.",
+   "note": "",
+   "active": true,
+   "id": "mens-rugby-club-scholarship-in-memory-of-stephen-mcgowan",
+   "state": "waiting",
+   "proof": "UD's page works, but no 2027 dates are posted.",
+   "niche": true
+  },
+  {
+   "name": "Michael Lee Scholarship",
+   "sponsor": "University of Delaware",
+   "kind": "scholarship",
+   "amount": "Not stated",
+   "amountMin": 0,
+   "school": "udel",
+   "levels": [],
+   "fields": [],
+   "gpa": 2.5,
+   "cit": [],
+   "need": true,
+   "conds": [],
+   "selfCheck": [
+    "Has faced social, economic or cultural challenges"
+   ],
+   "prefer": "",
+   "deadline": "",
+   "dlKind": "unknown",
+   "dlNote": "No deadline given. UD says these applications reopen between mid-April and June 15.",
+   "materials": [],
+   "nominate": false,
+   "url": "https://www.udel.edu/students/student-financial-services/additional-scholarships/",
+   "source": "https://www.udel.edu/students/student-financial-services/additional-scholarships/",
+   "srcKind": "program",
+   "checked": "2026-12-21",
+   "about": "UD donor scholarship with its own criteria.",
+   "note": "",
+   "active": true,
+   "id": "michael-lee-scholarship",
+   "state": "waiting",
+   "proof": "UD's page works, but no 2027 dates are posted.",
+   "niche": false
+  },
+  {
+   "name": "Milton L. Draper '22 Student-Alumni Relations Scholarship",
+   "sponsor": "University of Delaware",
+   "kind": "scholarship",
+   "amount": "Not stated",
+   "amountMin": 0,
+   "school": "udel",
+   "levels": [],
+   "fields": [],
+   "gpa": 2.0,
+   "cit": [],
+   "need": false,
+   "conds": [
+    {
+     "k": "alumniRel",
+     "label": "Active in student-alumni programs"
+    }
+   ],
+   "selfCheck": [],
+   "prefer": "",
+   "deadline": "",
+   "dlKind": "unknown",
+   "dlNote": "No deadline given. UD says these applications reopen between mid-April and June 15.",
+   "materials": [],
+   "nominate": false,
+   "url": "https://www.udel.edu/students/student-financial-services/additional-scholarships/",
+   "source": "https://www.udel.edu/students/student-financial-services/additional-scholarships/",
+   "srcKind": "program",
+   "checked": "2026-12-21",
+   "about": "UD donor scholarship with its own criteria.",
+   "note": "",
+   "active": true,
+   "id": "milton-l-draper-22-student-alumni-relations-scholarship",
+   "state": "waiting",
+   "proof": "UD's page works, but no 2027 dates are posted.",
+   "niche": true
+  },
+  {
+   "name": "Naudain Scholarship",
+   "sponsor": "University of Delaware",
+   "kind": "scholarship",
+   "amount": "Not stated",
+   "amountMin": 0,
+   "school": "udel",
+   "levels": [],
+   "fields": [
+    "arts"
+   ],
+   "gpa": 2.0,
+   "cit": [],
+   "need": true,
+   "conds": [],
+   "selfCheck": [],
+   "prefer": "",
+   "deadline": "",
+   "dlKind": "unknown",
+   "dlNote": "No deadline given. UD says these applications reopen between mid-April and June 15.",
+   "materials": [],
+   "nominate": false,
+   "url": "https://www.udel.edu/students/student-financial-services/additional-scholarships/",
+   "source": "https://www.udel.edu/students/student-financial-services/additional-scholarships/",
+   "srcKind": "program",
+   "checked": "2026-12-21",
+   "about": "UD donor scholarship with its own criteria.",
+   "note": "For art, music or theater. Not renewable.",
+   "active": true,
+   "id": "naudain-scholarship",
+   "state": "waiting",
+   "proof": "UD's page works, but no 2027 dates are posted.",
+   "niche": false
+  },
+  {
+   "name": "Paul and Gloria Fine Family Scholarship",
+   "sponsor": "University of Delaware",
+   "kind": "scholarship",
+   "amount": "Not stated",
+   "amountMin": 0,
+   "school": "udel",
+   "levels": [
+    "fr",
+    "so",
+    "jr",
+    "sr"
+   ],
+   "fields": [
+    "education"
+   ],
+   "gpa": 3.0,
+   "cit": [],
+   "need": true,
+   "conds": [
+    {
+     "k": "deResident",
+     "label": "Delaware resident"
+    },
+    {
+     "k": "tot",
+     "label": "Teachers of Tomorrow participant"
+    }
+   ],
+   "selfCheck": [],
+   "prefer": "",
+   "deadline": "",
+   "dlKind": "unknown",
+   "dlNote": "No deadline given. UD says these applications reopen between mid-April and June 15.",
+   "materials": [],
+   "nominate": false,
+   "url": "https://www.udel.edu/students/student-financial-services/additional-scholarships/",
+   "source": "https://www.udel.edu/students/student-financial-services/additional-scholarships/",
+   "srcKind": "program",
+   "checked": "2026-12-21",
+   "about": "UD donor scholarship with its own criteria.",
+   "note": "Not renewable.",
+   "active": true,
+   "id": "paul-and-gloria-fine-family-scholarship",
+   "state": "waiting",
+   "proof": "UD's page works, but no 2027 dates are posted.",
+   "niche": true
+  },
+  {
+   "name": "Pyeritz Family Scholarship",
+   "sponsor": "University of Delaware",
+   "kind": "scholarship",
+   "amount": "Not stated",
+   "amountMin": 0,
+   "school": "udel",
+   "levels": [
+    "hs"
+   ],
+   "fields": [
+    "physical",
+    "life"
+   ],
+   "gpa": 2.0,
+   "cit": [],
+   "need": true,
+   "conds": [
+    {
+     "k": "firstGen",
+     "label": "First-generation college student"
+    }
+   ],
+   "selfCheck": [],
+   "prefer": "",
+   "deadline": "",
+   "dlKind": "unknown",
+   "dlNote": "No deadline given. UD says these applications reopen between mid-April and June 15.",
+   "materials": [],
+   "nominate": false,
+   "url": "https://www.udel.edu/students/student-financial-services/additional-scholarships/",
+   "source": "https://www.udel.edu/students/student-financial-services/additional-scholarships/",
+   "srcKind": "program",
+   "checked": "2026-12-21",
+   "about": "UD donor scholarship with its own criteria.",
+   "note": "For incoming first-year chemistry, biology or biochemistry students.",
+   "active": true,
+   "id": "pyeritz-family-scholarship",
+   "state": "waiting",
+   "proof": "UD's page works, but no 2027 dates are posted.",
+   "niche": false
+  },
+  {
+   "name": "Ricky Barbour Memorial Scholarship",
+   "sponsor": "University of Delaware",
+   "kind": "scholarship",
+   "amount": "Not stated",
+   "amountMin": 0,
+   "school": "udel",
+   "levels": [
+    "jr"
+   ],
+   "fields": [],
+   "gpa": 2.0,
+   "cit": [],
+   "need": false,
+   "conds": [
+    {
+     "k": "lawPlan",
+     "label": "Plans to earn a law degree"
+    },
+    {
+     "k": "clubSports",
+     "label": "Plays or has played a club sport"
+    }
+   ],
+   "selfCheck": [],
+   "prefer": "",
+   "deadline": "",
+   "dlKind": "unknown",
+   "dlNote": "No deadline given. UD says these applications reopen between mid-April and June 15.",
+   "materials": [],
+   "nominate": false,
+   "url": "https://www.udel.edu/students/student-financial-services/additional-scholarships/",
+   "source": "https://www.udel.edu/students/student-financial-services/additional-scholarships/",
+   "srcKind": "program",
+   "checked": "2026-12-21",
+   "about": "UD donor scholarship with its own criteria.",
+   "note": "Other extracurriculars also count.",
+   "active": true,
+   "id": "ricky-barbour-memorial-scholarship",
+   "state": "waiting",
+   "proof": "UD's page works, but no 2027 dates are posted.",
+   "niche": false
+  },
+  {
+   "name": "Schimmel Memorial Scholarship",
+   "sponsor": "University of Delaware",
+   "kind": "scholarship",
+   "amount": "Not stated",
+   "amountMin": 0,
+   "school": "udel",
+   "levels": [],
+   "fields": [],
+   "gpa": 2.0,
+   "cit": [],
+   "need": false,
+   "conds": [
+    {
+     "k": "deLaw",
+     "label": "Child of a Delaware law enforcement officer"
+    }
+   ],
+   "selfCheck": [],
+   "prefer": "",
+   "deadline": "",
+   "dlKind": "unknown",
+   "dlNote": "No deadline given. UD says these applications reopen between mid-April and June 15.",
+   "materials": [],
+   "nominate": false,
+   "url": "https://www.udel.edu/students/student-financial-services/additional-scholarships/",
+   "source": "https://www.udel.edu/students/student-financial-services/additional-scholarships/",
+   "srcKind": "program",
+   "checked": "2026-12-21",
+   "about": "UD donor scholarship with its own criteria.",
+   "note": "",
+   "active": true,
+   "id": "schimmel-memorial-scholarship",
+   "state": "waiting",
+   "proof": "UD's page works, but no 2027 dates are posted.",
+   "niche": true
+  },
+  {
+   "name": "Sheetz Family Scholarship",
+   "sponsor": "University of Delaware",
+   "kind": "scholarship",
+   "amount": "Not stated",
+   "amountMin": 0,
+   "school": "udel",
+   "levels": [
+    "fr",
+    "so",
+    "jr",
+    "sr"
+   ],
+   "fields": [],
+   "gpa": 2.0,
+   "cit": [],
+   "need": true,
+   "conds": [],
+   "selfCheck": [],
+   "prefer": "First-generation students",
+   "deadline": "",
+   "dlKind": "unknown",
+   "dlNote": "No deadline given. UD says these applications reopen between mid-April and June 15.",
+   "materials": [],
+   "nominate": false,
+   "url": "https://www.udel.edu/students/student-financial-services/additional-scholarships/",
+   "source": "https://www.udel.edu/students/student-financial-services/additional-scholarships/",
+   "srcKind": "program",
+   "checked": "2026-12-21",
+   "about": "UD donor scholarship with its own criteria.",
+   "note": "",
+   "active": true,
+   "id": "sheetz-family-scholarship",
+   "state": "waiting",
+   "proof": "UD's page works, but no 2027 dates are posted.",
+   "niche": false
+  },
+  {
+   "name": "William and Marie Cotty Engineering Scholarship",
+   "sponsor": "University of Delaware",
+   "kind": "scholarship",
+   "amount": "Not stated",
+   "amountMin": 0,
+   "school": "udel",
+   "levels": [],
+   "fields": [
+    "engineering"
+   ],
+   "gpa": 2.0,
+   "cit": [],
+   "need": false,
+   "conds": [
+    {
+     "k": "wbc",
+     "label": "Current or former Wilmington Boys' Club member"
+    }
+   ],
+   "selfCheck": [],
+   "prefer": "",
+   "deadline": "",
+   "dlKind": "unknown",
+   "dlNote": "No deadline given. UD says these applications reopen between mid-April and June 15.",
+   "materials": [],
+   "nominate": false,
+   "url": "https://www.udel.edu/students/student-financial-services/additional-scholarships/",
+   "source": "https://www.udel.edu/students/student-financial-services/additional-scholarships/",
+   "srcKind": "program",
+   "checked": "2026-12-21",
+   "about": "UD donor scholarship with its own criteria.",
+   "note": "",
+   "active": true,
+   "id": "william-and-marie-cotty-engineering-scholarship",
+   "state": "waiting",
+   "proof": "UD's page works, but no 2027 dates are posted.",
+   "niche": true
+  },
+  {
+   "name": "Wilmington Trust Endowed Scholarship",
+   "sponsor": "University of Delaware",
+   "kind": "scholarship",
+   "amount": "Not stated",
+   "amountMin": 0,
+   "school": "udel",
+   "levels": [
+    "fr",
+    "so",
+    "jr",
+    "sr"
+   ],
+   "fields": [],
+   "gpa": 2.5,
+   "cit": [],
+   "need": true,
+   "conds": [
+    {
+     "k": "wtc",
+     "label": "Tie to Wilmington Trust or M&T Bank"
+    }
+   ],
+   "selfCheck": [],
+   "prefer": "",
+   "deadline": "2027-05-15",
+   "dlKind": "recurring",
+   "dlNote": "The page lists May 15.",
+   "materials": [],
+   "nominate": false,
+   "url": "https://www.udel.edu/students/student-financial-services/additional-scholarships/",
+   "source": "https://www.udel.edu/students/student-financial-services/additional-scholarships/",
+   "srcKind": "program",
+   "checked": "2026-12-21",
+   "about": "UD donor scholarship with its own criteria.",
+   "note": "",
+   "active": true,
+   "id": "wilmington-trust-endowed-scholarship",
+   "state": "waiting",
+   "proof": "UD's page works, but no 2027 dates are posted.",
+   "niche": true
+  },
+  {
+   "name": "UD endowed donor scholarships (via FAFSA)",
+   "sponsor": "University of Delaware",
+   "kind": "scholarship",
+   "amount": "Not stated",
+   "amountMin": 0,
+   "school": "udel",
+   "levels": [
+    "fr",
+    "so",
+    "jr"
+   ],
+   "fields": [],
+   "gpa": 0,
+   "cit": [],
+   "need": false,
+   "conds": [],
+   "selfCheck": [],
+   "prefer": "",
+   "deadline": "",
+   "dlKind": "rolling",
+   "dlNote": "File the FAFSA each year.",
+   "materials": [
+    "FAFSA"
+   ],
+   "nominate": false,
+   "url": "https://www.udel.edu/content/udel/en/students/student-financial-services/undergraduate",
+   "source": "https://www.udel.edu/content/udel/en/students/student-financial-services/undergraduate",
+   "srcKind": "program",
+   "checked": "2026-12-21",
+   "about": "Returning undergraduates who file the FAFSA are considered automatically. No separate form.",
+   "note": "",
+   "active": true,
+   "id": "ud-endowed-donor-scholarships-via-fafsa",
+   "state": "current",
+   "proof": "UD's aid page is updated for the 2026-27 FAFSA.",
+   "niche": false,
+   "check": {
+    "keep": "20\\d\\d-20\\d\\d FAFSA"
+   }
+  },
+  {
+   "name": "Blue Hen Success Grant",
+   "sponsor": "University of Delaware",
+   "kind": "grant",
+   "amount": "Not stated",
+   "amountMin": 0,
+   "school": "udel",
+   "levels": [
+    "jr",
+    "sr"
+   ],
+   "fields": [],
+   "gpa": 0,
+   "cit": [],
+   "need": true,
+   "conds": [],
+   "selfCheck": [],
+   "prefer": "",
+   "deadline": "",
+   "dlKind": "unknown",
+   "dlNote": "Ask UD Student Financial Services.",
+   "materials": [],
+   "nominate": false,
+   "url": "https://sites.udel.edu/successgrant/",
+   "source": "https://sites.udel.edu/successgrant/",
+   "srcKind": "program",
+   "checked": "2026-12-21",
+   "about": "Usually one-time help when a small money problem could stop a junior or senior from finishing.",
+   "note": "",
+   "active": true,
+   "id": "blue-hen-success-grant",
+   "state": "waiting",
+   "proof": "The page now needs a UD sign-in, so I could not confirm it.",
+   "niche": false
+  },
+  {
+   "name": "Doctoral Fellowship for Excellence",
+   "sponsor": "University of Delaware",
+   "kind": "fellowship",
+   "amount": "Not stated",
+   "amountMin": 0,
+   "school": "udel",
+   "levels": [
+    "phd1",
+    "phd2"
+   ],
+   "fields": [],
+   "gpa": 0,
+   "cit": [],
+   "need": false,
+   "conds": [],
+   "selfCheck": [],
+   "prefer": "",
+   "deadline": "2027-01-19",
+   "dlKind": "exact",
+   "dlNote": "Noon. Decisions by March 23.",
+   "materials": [],
+   "nominate": true,
+   "url": "https://delaware.ca1.qualtrics.com/jfe/form/SV_aXWMvuIvmZvJv5s",
+   "source": "https://www.udel.edu/academics/colleges/grad/current-students/funding/",
+   "srcKind": "program",
+   "checked": "2026-12-21",
+   "about": "One-year award, renewable once, for scholarship, teaching or service. Your program nominates you.",
+   "note": "",
+   "active": true,
+   "id": "doctoral-fellowship-for-excellence",
+   "state": "current",
+   "proof": "UD's graduate funding page lists this 2027 deadline. The nomination form is for 2027-28.",
+   "niche": false,
+   "check": {
+    "anywhere": true,
+    "url": "https://www.udel.edu/academics/colleges/grad/current-students/funding/"
+   }
+  },
+  {
+   "name": "Summer Doctoral Fellowship",
+   "sponsor": "University of Delaware",
+   "kind": "fellowship",
+   "amount": "$9,000",
+   "amountMin": 9000,
+   "school": "udel",
+   "levels": [
+    "phd1",
+    "phd2"
+   ],
+   "fields": [],
+   "gpa": 0,
+   "cit": [],
+   "need": false,
+   "conds": [],
+   "selfCheck": [],
+   "prefer": "",
+   "deadline": "2027-03-31",
+   "dlKind": "exact",
+   "dlNote": "Noon. Decisions by April 30.",
+   "materials": [],
+   "nominate": false,
+   "url": "https://www.udel.edu/academics/colleges/grad/current-students/funding/",
+   "source": "https://www.udel.edu/academics/colleges/grad/current-students/funding/",
+   "srcKind": "program",
+   "checked": "2026-12-21",
+   "about": "Summer support for doctoral students with little or no summer 2027 funding.",
+   "note": "",
+   "active": true,
+   "id": "summer-doctoral-fellowship",
+   "state": "current",
+   "proof": "UD's graduate funding page lists this 2027 deadline.",
+   "niche": false,
+   "check": {
+    "anywhere": true,
+    "url": "https://www.udel.edu/academics/colleges/grad/current-students/funding/"
+   }
+  },
+  {
+   "name": "Unidel Distinguished Graduate Scholar Award",
+   "sponsor": "University of Delaware",
+   "kind": "fellowship",
+   "amount": "Not stated",
+   "amountMin": 0,
+   "school": "",
+   "levels": [
+    "sr",
+    "ma",
+    "alum"
+   ],
+   "fields": [],
+   "gpa": 0,
+   "cit": [],
+   "need": false,
+   "conds": [
+    {
+     "k": "udPhd",
+     "label": "Newly admitted to a UD doctoral program"
+    }
+   ],
+   "selfCheck": [],
+   "prefer": "",
+   "deadline": "2027-02-22",
+   "dlKind": "exact",
+   "dlNote": "First round January 19; second round February 22.",
+   "materials": [],
+   "nominate": true,
+   "url": "https://delaware.ca1.qualtrics.com/jfe/form/SV_3sbiqizHfMu6Gto",
+   "source": "https://www.udel.edu/academics/colleges/grad/current-students/funding/",
+   "srcKind": "program",
+   "checked": "2026-12-21",
+   "about": "Recruitment award for newly admitted doctoral students from diverse backgrounds. UD nominates.",
+   "note": "",
+   "active": true,
+   "id": "unidel-distinguished-graduate-scholar-award",
+   "state": "current",
+   "proof": "UD's graduate funding page lists this 2027 deadline. The form is for fall 2027 entry.",
+   "niche": true,
+   "check": {
+    "anywhere": true,
+    "url": "https://www.udel.edu/academics/colleges/grad/current-students/funding/"
+   }
+  },
+  {
+   "name": "University Graduate Scholar Award",
+   "sponsor": "University of Delaware",
+   "kind": "fellowship",
+   "amount": "Not stated",
+   "amountMin": 0,
+   "school": "",
+   "levels": [
+    "sr",
+    "ma",
+    "alum",
+    "phd1",
+    "phd2"
+   ],
+   "fields": [],
+   "gpa": 0,
+   "cit": [],
+   "need": false,
+   "conds": [
+    {
+     "k": "udPhd",
+     "label": "Newly admitted to a UD doctoral program"
+    }
+   ],
+   "selfCheck": [
+    "Limited prior access to higher education, or significant hardship"
+   ],
+   "prefer": "",
+   "deadline": "2027-02-22",
+   "dlKind": "exact",
+   "dlNote": "Early round January 19; final February 22 at noon.",
+   "materials": [],
+   "nominate": true,
+   "url": "https://delaware.ca1.qualtrics.com/jfe/form/SV_dhBP1U7AhctJSbc",
+   "source": "https://www.udel.edu/academics/colleges/grad/current-students/funding/",
+   "srcKind": "program",
+   "checked": "2026-12-21",
+   "about": "For high-achieving students who overcame barriers. UD nominates.",
+   "note": "",
+   "active": true,
+   "id": "university-graduate-scholar-award",
+   "state": "current",
+   "proof": "UD's graduate funding page lists this 2027 deadline.",
+   "niche": true,
+   "check": {
+    "anywhere": true,
+    "url": "https://www.udel.edu/academics/colleges/grad/current-students/funding/"
+   }
+  },
+  {
+   "name": "Allan P. Colburn Doctoral Dissertation Award",
+   "sponsor": "University of Delaware",
+   "kind": "prize",
+   "amount": "Not stated",
+   "amountMin": 0,
+   "school": "udel",
+   "levels": [
+    "phd2"
+   ],
+   "fields": [
+    "engineering",
+    "math"
+   ],
+   "gpa": 0,
+   "cit": [],
+   "need": false,
+   "conds": [
+    {
+     "k": "defended",
+     "label": "Finished the dissertation this year"
+    }
+   ],
+   "selfCheck": [],
+   "prefer": "",
+   "deadline": "2027-04-20",
+   "dlKind": "recurring",
+   "dlNote": "The page lists April 20.",
+   "materials": [],
+   "nominate": true,
+   "url": "https://grad-admissions.udel.edu/register/dissertation-prize-nomination",
+   "source": "https://www.udel.edu/academics/colleges/grad/current-students/funding/",
+   "srcKind": "program",
+   "checked": "2026-12-21",
+   "about": "Prize for the best dissertation in engineering or mathematical sciences.",
+   "note": "",
+   "active": true,
+   "id": "allan-p-colburn-doctoral-dissertation-award",
+   "state": "waiting",
+   "proof": "The nomination form is closed, and the page still describes the 2025-26 round.",
+   "niche": true
+  },
+  {
+   "name": "Theodore Wolf Doctoral Dissertation Award",
+   "sponsor": "University of Delaware",
+   "kind": "prize",
+   "amount": "Not stated",
+   "amountMin": 0,
+   "school": "udel",
+   "levels": [
+    "phd2"
+   ],
+   "fields": [
+    "physical",
+    "life"
+   ],
+   "gpa": 0,
+   "cit": [],
+   "need": false,
+   "conds": [
+    {
+     "k": "defended",
+     "label": "Finished the dissertation this year"
+    }
+   ],
+   "selfCheck": [],
+   "prefer": "",
+   "deadline": "2027-04-20",
+   "dlKind": "recurring",
+   "dlNote": "The page lists April 20.",
+   "materials": [],
+   "nominate": true,
+   "url": "https://grad-admissions.udel.edu/register/dissertation-prize-nomination",
+   "source": "https://www.udel.edu/academics/colleges/grad/current-students/funding/",
+   "srcKind": "program",
+   "checked": "2026-12-21",
+   "about": "Prize for the best dissertation in physical or life sciences.",
+   "note": "",
+   "active": true,
+   "id": "theodore-wolf-doctoral-dissertation-award",
+   "state": "waiting",
+   "proof": "The nomination form is closed, and the page still describes the 2025-26 round.",
+   "niche": true
+  },
+  {
+   "name": "UD Graduate Student Travel Award",
+   "sponsor": "University of Delaware",
+   "kind": "grant",
+   "amount": "Up to $1,500 in total",
+   "amountMin": 1500,
+   "school": "udel",
+   "levels": [
+    "ma",
+    "phd1",
+    "phd2"
+   ],
+   "fields": [],
+   "gpa": 0,
+   "cit": [],
+   "need": false,
+   "conds": [
+    {
+     "k": "presenting",
+     "label": "Presenting at a conference"
+    }
+   ],
+   "selfCheck": [],
+   "prefer": "",
+   "deadline": "",
+   "dlKind": "rolling",
+   "dlNote": "Check the page for how early to apply before a conference.",
+   "materials": [],
+   "nominate": false,
+   "url": "https://www.udel.edu/academics/colleges/grad/research/graduate-student-travel-award/",
+   "source": "https://www.udel.edu/academics/colleges/grad/current-students/funding/",
+   "srcKind": "program",
+   "checked": "2026-12-21",
+   "about": "Helps graduate students present at professional conferences.",
+   "note": "",
+   "active": true,
+   "id": "ud-graduate-student-travel-award",
+   "state": "current",
+   "proof": "The page is active, with December 2026 award posts.",
+   "niche": false
+  },
+  {
+   "name": "Center for Plastics Innovation summer research",
+   "sponsor": "University of Delaware",
+   "kind": "research",
+   "amount": "$6,000",
+   "amountMin": 6000,
+   "school": "",
+   "levels": [
+    "fr",
+    "so",
+    "jr"
+   ],
+   "fields": [
+    "stem"
+   ],
+   "gpa": 0,
+   "cit": [
+    "us",
+    "pr"
+   ],
+   "need": false,
+   "conds": [],
+   "selfCheck": [],
+   "prefer": "",
+   "deadline": "2027-02-15",
+   "dlKind": "exact",
+   "dlNote": "Priority date.",
+   "materials": [],
+   "nominate": false,
+   "url": "https://cpi.udel.edu/research-undergraduate-2/",
+   "source": "https://cpi.udel.edu/research-undergraduate-2/",
+   "srcKind": "program",
+   "checked": "2026-12-21",
+   "about": "Ten full-time weeks on polymers, catalysis, enzyme engineering or data science.",
+   "note": "",
+   "active": true,
+   "id": "center-for-plastics-innovation-summer-research",
+   "state": "current",
+   "proof": "The page says 2027 applications are open.",
+   "niche": false
+  },
+  {
+   "name": "Center for Composite Materials summer research",
+   "sponsor": "University of Delaware",
+   "kind": "research",
+   "amount": "Not stated",
+   "amountMin": 0,
+   "school": "",
+   "levels": [
+    "fr",
+    "so",
+    "jr"
+   ],
+   "fields": [
+    "stem"
+   ],
+   "gpa": 0,
+   "cit": [],
+   "need": false,
+   "conds": [],
+   "selfCheck": [],
+   "prefer": "",
+   "deadline": "2027-04-30",
+   "dlKind": "recurring",
+   "dlNote": "The page lists April 30.",
+   "materials": [],
+   "nominate": false,
+   "url": "https://engr.udel.edu/research/undergraduate-research/",
+   "source": "https://engr.udel.edu/research/undergraduate-research/",
+   "srcKind": "program",
+   "checked": "2026-12-21",
+   "about": "Twelve full-time weeks, with a chance to continue year-round.",
+   "note": "",
+   "active": true,
+   "id": "center-for-composite-materials-summer-research",
+   "state": "waiting",
+   "proof": "The page lists April 30 but no year.",
+   "niche": false
+  },
+  {
+   "name": "Marine Sciences Summer REU",
+   "sponsor": "University of Delaware",
+   "kind": "research",
+   "amount": "$8,150 plus housing",
+   "amountMin": 8150,
+   "school": "",
+   "levels": [
+    "fr",
+    "so",
+    "jr"
+   ],
+   "fields": [
+    "stem"
+   ],
+   "gpa": 0,
+   "cit": [
+    "us",
+    "pr"
+   ],
+   "need": false,
+   "conds": [],
+   "selfCheck": [],
+   "prefer": "",
+   "deadline": "2027-02-19",
+   "dlKind": "exact",
+   "dlNote": "",
+   "materials": [
+    "Application form (NSF ETAP)",
+    "Short essays",
+    "Unofficial transcript",
+    "1 reference letter"
+   ],
+   "nominate": false,
+   "url": "https://www.udel.edu/academics/colleges/ceoe/research/marine-sciences-summer-program/",
+   "source": "https://www.udel.edu/academics/colleges/ceoe/research/marine-sciences-summer-program/",
+   "srcKind": "program",
+   "checked": "2026-12-21",
+   "about": "Ten weeks in Lewes, June 7 to August 13, 2027.",
+   "note": "",
+   "active": true,
+   "id": "marine-sciences-summer-reu",
+   "state": "current",
+   "proof": "The page lists the summer 2027 program and this deadline.",
+   "niche": false
+  },
+  {
+   "name": "CHARM materials science REU",
+   "sponsor": "University of Delaware",
+   "kind": "research",
+   "amount": "$6,000",
+   "amountMin": 6000,
+   "school": "",
+   "levels": [
+    "so",
+    "jr"
+   ],
+   "fields": [
+    "stem"
+   ],
+   "gpa": 3.0,
+   "cit": [
+    "us",
+    "pr"
+   ],
+   "need": false,
+   "conds": [],
+   "selfCheck": [],
+   "prefer": "",
+   "deadline": "",
+   "dlKind": "unknown",
+   "dlNote": "2027 dates were not posted. The page still showed summer 2026.",
+   "materials": [],
+   "nominate": false,
+   "url": "https://mrsec.udel.edu/undergraduate-education-and-outreach/reu/",
+   "source": "https://mrsec.udel.edu/undergraduate-education-and-outreach/reu/",
+   "srcKind": "program",
+   "checked": "2026-12-21",
+   "about": "Summer research on soft and hard materials, experimental or computational.",
+   "note": "",
+   "active": true,
+   "id": "charm-materials-science-reu",
+   "state": "waiting",
+   "proof": "The page still shows summer 2026, which is closed.",
+   "niche": false
+  },
+  {
+   "name": "UD Summer Scholars",
+   "sponsor": "University of Delaware",
+   "kind": "research",
+   "amount": "Not stated",
+   "amountMin": 0,
+   "school": "udel",
+   "levels": [
+    "fr",
+    "so",
+    "jr"
+   ],
+   "fields": [],
+   "gpa": 0,
+   "cit": [],
+   "need": false,
+   "conds": [],
+   "selfCheck": [],
+   "prefer": "",
+   "deadline": "",
+   "dlKind": "unknown",
+   "dlNote": "Not on the page read. Check with the Undergraduate Research Program.",
+   "materials": [],
+   "nominate": false,
+   "url": "https://www.urp.udel.edu/summer-programs/summer-scholars/",
+   "source": "https://www.urp.udel.edu/summer-programs/",
+   "srcKind": "program",
+   "checked": "2026-12-21",
+   "about": "Ten full-time weeks of research with a UD faculty mentor.",
+   "note": "",
+   "active": true,
+   "id": "ud-summer-scholars",
+   "state": "waiting",
+   "proof": "The page still links to the 2026 calendar.",
+   "niche": false
+  },
+  {
+   "name": "UD Summer Fellows",
+   "sponsor": "University of Delaware",
+   "kind": "research",
+   "amount": "$300 to $1,500",
+   "amountMin": 300,
+   "school": "udel",
+   "levels": [
+    "fr",
+    "so",
+    "jr"
+   ],
+   "fields": [],
+   "gpa": 0,
+   "cit": [],
+   "need": false,
+   "conds": [],
+   "selfCheck": [],
+   "prefer": "",
+   "deadline": "",
+   "dlKind": "unknown",
+   "dlNote": "See the program calendar.",
+   "materials": [],
+   "nominate": false,
+   "url": "https://www.urp.udel.edu/summer-fellows/",
+   "source": "https://www.urp.udel.edu/summer-fellows/",
+   "srcKind": "program",
+   "checked": "2026-12-21",
+   "about": "Shorter, flexible summer research that can sit beside classes or a job.",
+   "note": "Cannot be combined with other UD-funded summer research.",
+   "active": true,
+   "id": "ud-summer-fellows",
+   "state": "waiting",
+   "proof": "The page still links to the 2026 calendar.",
+   "niche": false
+  },
+  {
+   "name": "Delaware INBRE summer research",
+   "sponsor": "University of Delaware",
+   "kind": "research",
+   "amount": "Not stated",
+   "amountMin": 0,
+   "school": "",
+   "levels": [
+    "fr",
+    "so",
+    "jr"
+   ],
+   "fields": [
+    "life",
+    "physical",
+    "engineering"
+   ],
+   "gpa": 0,
+   "cit": [
+    "us",
+    "pr"
+   ],
+   "need": false,
+   "conds": [],
+   "selfCheck": [],
+   "prefer": "",
+   "deadline": "2027-03-01",
+   "dlKind": "exact",
+   "dlNote": "Applications open January 15. Recommendations are due the same day.",
+   "materials": [
+    "Application",
+    "Recommendations"
+   ],
+   "nominate": false,
+   "url": "https://de-inbre.org/dissp/",
+   "source": "https://de-inbre.org/dissp/",
+   "srcKind": "program",
+   "checked": "2026-12-21",
+   "about": "Summer research program listed by UD's Undergraduate Research Program.",
+   "note": "",
+   "active": true,
+   "id": "delaware-inbre-summer-research",
+   "state": "current",
+   "proof": "The page lists the summer 2027 dates.",
+   "niche": false
+  },
+  {
+   "name": "DOE Computational Science Graduate Fellowship",
+   "sponsor": "U.S. Department of Energy",
+   "kind": "fellowship",
+   "amount": "$45,000 a year plus tuition",
+   "amountMin": 45000,
+   "school": "",
+   "levels": [
+    "sr",
+    "phd1"
+   ],
+   "fields": [
+    "stem"
+   ],
+   "gpa": 0,
+   "cit": [
+    "us",
+    "pr"
+   ],
+   "need": false,
+   "conds": [
+    {
+     "k": "phdPlan",
+     "label": "Plans to earn a PhD"
+    },
+    {
+     "k": "hpc",
+     "label": "Research uses high-performance computing"
+    }
+   ],
+   "selfCheck": [],
+   "prefer": "",
+   "deadline": "2027-01-07",
+   "dlKind": "exact",
+   "dlNote": "5 p.m. Central, transcripts and letters included.",
+   "materials": [
+    "Online application",
+    "Transcripts",
+    "Reference letters"
+   ],
+   "nominate": false,
+   "url": "https://www.krellinst.org/csgf/how-apply",
+   "source": "https://www.krellinst.org/csgf/",
+   "srcKind": "program",
+   "checked": "2026-12-21",
+   "about": "Up to four years of doctoral funding in fields that use high-performance computing.",
+   "note": "",
+   "active": true,
+   "id": "doe-computational-science-graduate-fellowship",
+   "state": "current",
+   "proof": "The page gives the deadline for the 2027-28 class.",
+   "niche": false
+  },
+  {
+   "name": "DOE SULI, summer 2027",
+   "sponsor": "U.S. Department of Energy",
+   "kind": "research",
+   "amount": "Not stated",
+   "amountMin": 0,
+   "school": "",
+   "levels": [
+    "fr",
+    "so",
+    "jr",
+    "sr",
+    "alum"
+   ],
+   "fields": [
+    "stem"
+   ],
+   "gpa": 3.0,
+   "cit": [
+    "us",
+    "pr"
+   ],
+   "need": false,
+   "conds": [],
+   "selfCheck": [],
+   "prefer": "",
+   "deadline": "2027-01-06",
+   "dlKind": "exact",
+   "dlNote": "5 p.m. Eastern. DOE calls its dates tentative.",
+   "materials": [],
+   "nominate": false,
+   "url": "https://science.osti.gov/wdts/suli/Key-Dates",
+   "source": "https://science.osti.gov/wdts/suli/Key-Dates",
+   "srcKind": "program",
+   "checked": "2026-12-21",
+   "about": "Paid research internship at a national laboratory.",
+   "note": "You need one finished semester, 6 STEM credits and 12 credits overall. Graduates have up to two years.",
+   "active": true,
+   "id": "doe-suli-summer-2027",
+   "state": "current",
+   "proof": "DOE's dates page lists summer 2027.",
+   "niche": false
+  },
+  {
+   "name": "Goldwater Scholarship",
+   "sponsor": "Barry Goldwater Foundation",
+   "kind": "scholarship",
+   "amount": "$7,500",
+   "amountMin": 7500,
+   "school": "",
+   "levels": [
+    "so",
+    "jr"
+   ],
+   "fields": [
+    "stem"
+   ],
+   "gpa": 0,
+   "cit": [],
+   "need": false,
+   "conds": [
+    {
+     "k": "researchPlan",
+     "label": "Plans a research career"
+    }
+   ],
+   "selfCheck": [],
+   "prefer": "",
+   "deadline": "2027-01-29",
+   "dlKind": "exact",
+   "dlNote": "5 p.m. Central, national. UD's own deadline is earlier, so contact UD first.",
+   "materials": [],
+   "nominate": true,
+   "url": "https://goldwaterscholarship.gov/",
+   "source": "https://goldwaterscholarship.gov/",
+   "srcKind": "program",
+   "checked": "2026-12-21",
+   "about": "For sophomores and juniors headed for research in science, math or engineering.",
+   "note": "",
+   "active": true,
+   "id": "goldwater-scholarship",
+   "state": "current",
+   "proof": "The rule on the page, the last Friday in January, gives January 29, 2027.",
+   "niche": false,
+   "check": {
+    "rule": "last-friday-january",
+    "keep": "last friday in january"
+   }
+  },
+  {
+   "name": "SWE Collegiate and Graduate Scholarships",
+   "sponsor": "Society of Women Engineers",
+   "kind": "scholarship",
+   "amount": "Varies",
+   "amountMin": 0,
+   "school": "",
+   "levels": [
+    "fr",
+    "so",
+    "jr",
+    "sr",
+    "ma",
+    "phd1",
+    "phd2"
+   ],
+   "fields": [
+    "engineering",
+    "cs"
+   ],
+   "gpa": 3.0,
+   "cit": [],
+   "need": false,
+   "conds": [
+    {
+     "k": "women",
+     "label": "Woman in engineering or technology"
+    }
+   ],
+   "selfCheck": [],
+   "prefer": "",
+   "deadline": "2027-02-01",
+   "dlKind": "exact",
+   "dlNote": "",
+   "materials": [],
+   "nominate": false,
+   "url": "https://swe.org/apply-for-a-swe-scholarship/",
+   "source": "https://swe.org/apply-for-a-swe-scholarship/",
+   "srcKind": "program",
+   "checked": "2026-12-21",
+   "about": "One application covers many awards. Undergraduates need an ABET-accredited program.",
+   "note": "",
+   "active": true,
+   "id": "swe-collegiate-and-graduate-scholarships",
+   "state": "current",
+   "proof": "The page gives this 2027 deadline.",
+   "niche": false,
+   "check": {
+    "keep": "deadline: february 1, 2027"
+   }
+  },
+  {
+   "name": "Tau Beta Pi Fellowship",
+   "sponsor": "Tau Beta Pi",
+   "kind": "fellowship",
+   "amount": "$10,000",
+   "amountMin": 10000,
+   "school": "",
+   "levels": [
+    "sr",
+    "ma",
+    "phd1",
+    "phd2"
+   ],
+   "fields": [
+    "engineering"
+   ],
+   "gpa": 0,
+   "cit": [],
+   "need": false,
+   "conds": [
+    {
+     "k": "tbp",
+     "label": "Tau Beta Pi member"
+    }
+   ],
+   "selfCheck": [],
+   "prefer": "",
+   "deadline": "2027-02-01",
+   "dlKind": "recurring",
+   "dlNote": "Letters are due February 8.",
+   "materials": [],
+   "nominate": false,
+   "url": "https://www.tbp.org/fellowships.cfm",
+   "source": "https://www.tbp.org/fellowships.cfm",
+   "srcKind": "program",
+   "checked": "2026-12-21",
+   "about": "At least 30 awards a year for members going on to graduate study.",
+   "note": "376 people applied in 2025 and 31 received one.",
+   "active": true,
+   "id": "tau-beta-pi-fellowship",
+   "state": "waiting",
+   "proof": "Tau Beta Pi's page says February 1 but still shows last year's opening date.",
+   "niche": false
+  },
+  {
+   "name": "Tau Beta Pi Scholarship",
+   "sponsor": "Tau Beta Pi",
+   "kind": "scholarship",
+   "amount": "$2,000",
+   "amountMin": 2000,
+   "school": "",
+   "levels": [
+    "jr"
+   ],
+   "fields": [
+    "engineering"
+   ],
+   "gpa": 0,
+   "cit": [],
+   "need": false,
+   "conds": [
+    {
+     "k": "tbp",
+     "label": "Tau Beta Pi member"
+    }
+   ],
+   "selfCheck": [],
+   "prefer": "",
+   "deadline": "2027-04-01",
+   "dlKind": "recurring",
+   "dlNote": "Letters are due April 8.",
+   "materials": [
+    "Application",
+    "1 recommendation letter"
+   ],
+   "nominate": false,
+   "url": "https://www.tbp.org/scholarships.cfm",
+   "source": "https://www.tbp.org/static/docs/ScholarInfoSheet26.pdf",
+   "srcKind": "program",
+   "checked": "2026-12-21",
+   "about": "For members entering their senior year.",
+   "note": "",
+   "active": true,
+   "id": "tau-beta-pi-scholarship",
+   "state": "waiting",
+   "proof": "The page says April 1 but still describes the 2026-27 round.",
+   "niche": false
+  },
+  {
+   "name": "Othmer Scholarship Award",
+   "sponsor": "AIChE",
+   "kind": "scholarship",
+   "amount": "$1,000",
+   "amountMin": 1000,
+   "school": "",
+   "levels": [
+    "fr",
+    "so",
+    "jr",
+    "sr"
+   ],
+   "fields": [
+    "cheme"
+   ],
+   "gpa": 0,
+   "cit": [],
+   "need": false,
+   "conds": [
+    {
+     "k": "aiche",
+     "label": "AIChE student member"
+    }
+   ],
+   "selfCheck": [],
+   "prefer": "",
+   "deadline": "2026-06-15",
+   "dlKind": "exact",
+   "dlNote": "",
+   "materials": [
+    "Nomination",
+    "Career statement, 300 words at most"
+   ],
+   "nominate": true,
+   "url": "https://www.aiche.org/community/awards/donald-f-mildred-topp-othmer-scholarship-awards",
+   "source": "https://www.aiche.org/community/awards/donald-f-mildred-topp-othmer-scholarship-awards",
+   "srcKind": "program",
+   "checked": "2026-12-21",
+   "about": "For achievement and student chapter involvement.",
+   "note": "",
+   "active": true,
+   "id": "othmer-scholarship-award",
+   "state": "closed",
+   "proof": "The page shows the 2026 round, which closed June 15, 2026.",
+   "niche": false
+  },
+  {
+   "name": "John J. McKetta Undergraduate Scholarship",
+   "sponsor": "AIChE",
+   "kind": "scholarship",
+   "amount": "Not stated",
+   "amountMin": 0,
+   "school": "",
+   "levels": [
+    "so",
+    "jr"
+   ],
+   "fields": [
+    "cheme"
+   ],
+   "gpa": 0,
+   "cit": [],
+   "need": false,
+   "conds": [
+    {
+     "k": "aiche",
+     "label": "AIChE student member"
+    }
+   ],
+   "selfCheck": [],
+   "prefer": "",
+   "deadline": "2026-06-15",
+   "dlKind": "exact",
+   "dlNote": "",
+   "materials": [],
+   "nominate": true,
+   "url": "https://www.aiche.org/community/awards/john-j-mcketta-undergraduate-scholarship",
+   "source": "https://www.aiche.org/community/awards/john-j-mcketta-undergraduate-scholarship",
+   "srcKind": "program",
+   "checked": "2026-12-21",
+   "about": "For students entering their third or final year who aim to work in the process industries.",
+   "note": "",
+   "active": true,
+   "id": "john-j-mcketta-undergraduate-scholarship",
+   "state": "closed",
+   "proof": "The page shows the 2026 round, which closed June 15, 2026.",
+   "niche": false
+  },
+  {
+   "name": "AIChE Minority Affairs Community scholarship",
+   "sponsor": "AIChE",
+   "kind": "scholarship",
+   "amount": "Not stated",
+   "amountMin": 0,
+   "school": "",
+   "levels": [
+    "fr",
+    "so",
+    "jr",
+    "sr"
+   ],
+   "fields": [
+    "cheme"
+   ],
+   "gpa": 0,
+   "cit": [],
+   "need": false,
+   "conds": [
+    {
+     "k": "aicheMac",
+     "label": "AIChE MAC Community member"
+    }
+   ],
+   "selfCheck": [],
+   "prefer": "",
+   "deadline": "2026-06-15",
+   "dlKind": "exact",
+   "dlNote": "",
+   "materials": [],
+   "nominate": false,
+   "url": "https://www.aiche.org/community/awards/minority-affairs-committees-minority-scholarship-awards-college-students",
+   "source": "https://www.aiche.org/community/awards/minority-affairs-committees-minority-scholarship-awards-college-students",
+   "srcKind": "program",
+   "checked": "2026-12-21",
+   "about": "For chemical engineering undergraduates who have served the community.",
+   "note": "",
+   "active": true,
+   "id": "aiche-minority-affairs-community-scholarship",
+   "state": "closed",
+   "proof": "The page shows the 2026 round, which closed June 15, 2026.",
+   "niche": true
+  },
+  {
+   "name": "Graduate Fellowships for STEM Development (GFSD)",
+   "sponsor": "GFSD",
+   "kind": "fellowship",
+   "amount": "Not stated",
+   "amountMin": 0,
+   "school": "",
+   "levels": [
+    "sr",
+    "ma",
+    "phd1",
+    "phd2"
+   ],
+   "fields": [
+    "stem"
+   ],
+   "gpa": 0,
+   "cit": [],
+   "need": false,
+   "conds": [
+    {
+     "k": "phdPlan",
+     "label": "Plans to earn a PhD"
+    }
+   ],
+   "selfCheck": [],
+   "prefer": "",
+   "deadline": "2027-01-31",
+   "dlKind": "exact",
+   "dlNote": "",
+   "materials": [],
+   "nominate": false,
+   "url": "https://stemfellowships.org/",
+   "source": "https://stemfellowships.org/",
+   "srcKind": "program",
+   "checked": "2026-12-21",
+   "about": "Graduate funding for STEM students.",
+   "note": "",
+   "active": true,
+   "id": "graduate-fellowships-for-stem-diversity",
+   "state": "current",
+   "proof": "The site gives the 2027 deadline.",
+   "niche": false
+  },
+  {
+   "name": "Boren Fellowship",
+   "sponsor": "National Security Education Program",
+   "kind": "fellowship",
+   "amount": "Up to $25,000",
+   "amountMin": 25000,
+   "school": "",
+   "levels": [
+    "ma",
+    "phd1",
+    "phd2",
+    "sr"
+   ],
+   "fields": [],
+   "gpa": 0,
+   "cit": [
+    "us"
+   ],
+   "need": false,
+   "conds": [
+    {
+     "k": "langStudy",
+     "label": "Wants to study a language abroad"
+    }
+   ],
+   "selfCheck": [],
+   "prefer": "",
+   "deadline": "2027-01-20",
+   "dlKind": "exact",
+   "dlNote": "Campus deadlines may be earlier.",
+   "materials": [],
+   "nominate": false,
+   "url": "https://www.borenawards.org/",
+   "source": "https://www.borenawards.org/",
+   "srcKind": "program",
+   "checked": "2026-12-21",
+   "about": "Language study and research abroad for graduate students, with a federal service requirement.",
+   "note": "",
+   "active": true,
+   "id": "boren-fellowship",
+   "state": "current",
+   "proof": "The site gives this 2027 deadline.",
+   "niche": false,
+   "check": {
+    "anywhere": true
+   }
+  },
+  {
+   "name": "Boren Scholarship",
+   "sponsor": "National Security Education Program",
+   "kind": "scholarship",
+   "amount": "Not stated",
+   "amountMin": 0,
+   "school": "",
+   "levels": [
+    "fr",
+    "so",
+    "jr"
+   ],
+   "fields": [],
+   "gpa": 0,
+   "cit": [
+    "us"
+   ],
+   "need": false,
+   "conds": [
+    {
+     "k": "langStudy",
+     "label": "Wants to study a language abroad"
+    }
+   ],
+   "selfCheck": [],
+   "prefer": "",
+   "deadline": "2027-01-27",
+   "dlKind": "exact",
+   "dlNote": "National date. UD's own deadline is earlier.",
+   "materials": [],
+   "nominate": true,
+   "url": "https://www.borenawards.org/",
+   "source": "https://www.borenawards.org/",
+   "srcKind": "program",
+   "checked": "2026-12-21",
+   "about": "Language study abroad for undergraduates.",
+   "note": "",
+   "active": true,
+   "id": "boren-scholarship",
+   "state": "current",
+   "proof": "The site gives this 2027 deadline.",
+   "niche": false,
+   "check": {
+    "anywhere": true
+   }
+  },
+  {
+   "name": "Truman Scholarship",
+   "sponsor": "Harry S. Truman Foundation",
+   "kind": "scholarship",
+   "amount": "Not stated",
+   "amountMin": 0,
+   "school": "",
+   "levels": [
+    "jr"
+   ],
+   "fields": [],
+   "gpa": 0,
+   "cit": [],
+   "need": false,
+   "conds": [
+    {
+     "k": "publicService",
+     "label": "Plans a career in public service"
+    }
+   ],
+   "selfCheck": [],
+   "prefer": "",
+   "deadline": "2027-02-02",
+   "dlKind": "exact",
+   "dlNote": "National date. Needs a UD nomination first.",
+   "materials": [],
+   "nominate": true,
+   "url": "https://www.truman.gov/apply/applying/important-dates",
+   "source": "https://www.truman.gov/apply/applying/important-dates",
+   "srcKind": "program",
+   "checked": "2026-12-21",
+   "about": "Graduate school support for juniors headed for public service.",
+   "note": "",
+   "active": true,
+   "id": "truman-scholarship",
+   "state": "current",
+   "proof": "The dates page gives this 2027 deadline.",
+   "niche": false
+  },
+  {
+   "name": "Udall Scholarship",
+   "sponsor": "Udall Foundation",
+   "kind": "scholarship",
+   "amount": "$7,500",
+   "amountMin": 7500,
+   "school": "",
+   "levels": [
+    "so",
+    "jr"
+   ],
+   "fields": [],
+   "gpa": 0,
+   "cit": [],
+   "need": false,
+   "conds": [
+    {
+     "k": "envCareer",
+     "label": "Works on the environment or Native American policy or health"
+    }
+   ],
+   "selfCheck": [],
+   "prefer": "",
+   "deadline": "2027-03-04",
+   "dlKind": "exact",
+   "dlNote": "Your campus nominates you, and its deadline is earlier.",
+   "materials": [],
+   "nominate": true,
+   "url": "https://www.udall.gov/OurPrograms/Scholarship/ImportantDates",
+   "source": "https://www.udall.gov/OurPrograms/Scholarship/ImportantDates",
+   "srcKind": "program",
+   "checked": "2026-12-21",
+   "about": "For sophomores and juniors committed to the environment or tribal communities.",
+   "note": "",
+   "active": true,
+   "id": "udall-scholarship",
+   "state": "current",
+   "proof": "The dates page lists the 2027 round.",
+   "niche": false
+  },
+  {
+   "name": "NOAA Hollings Undergraduate Scholarship",
+   "sponsor": "NOAA",
+   "kind": "scholarship",
+   "amount": "Up to $9,500 a year, plus paid internship",
+   "amountMin": 9500,
+   "school": "",
+   "levels": [
+    "so"
+   ],
+   "fields": [
+    "stem"
+   ],
+   "gpa": 0,
+   "cit": [],
+   "need": false,
+   "conds": [],
+   "selfCheck": [],
+   "prefer": "",
+   "deadline": "2027-01-31",
+   "dlKind": "exact",
+   "dlNote": "11:59 p.m. Eastern.",
+   "materials": [],
+   "nominate": false,
+   "url": "https://www.noaa.gov/office-education/hollings-scholarship",
+   "source": "https://www.noaa.gov/office-education/hollings-scholarship",
+   "srcKind": "program",
+   "checked": "2026-12-21",
+   "about": "Support and a paid NOAA internship for students in ocean, atmospheric and related sciences.",
+   "note": "Confirm class year and field rules on the program site.",
+   "active": true,
+   "id": "noaa-hollings-undergraduate-scholarship",
+   "state": "current",
+   "proof": "The page says 2027 applications are open.",
+   "niche": false
+  },
+  {
+   "name": "NIH Summer Internship Program",
+   "sponsor": "National Institutes of Health",
+   "kind": "research",
+   "amount": "Not stated",
+   "amountMin": 0,
+   "school": "",
+   "levels": [
+    "fr",
+    "so",
+    "jr",
+    "sr",
+    "ma",
+    "phd1",
+    "phd2"
+   ],
+   "fields": [
+    "life",
+    "physical",
+    "engineering",
+    "cs",
+    "nursing"
+   ],
+   "gpa": 0,
+   "cit": [
+    "us",
+    "pr"
+   ],
+   "need": false,
+   "conds": [],
+   "selfCheck": [],
+   "prefer": "",
+   "deadline": "2027-01-26",
+   "dlKind": "exact",
+   "dlNote": "Noon Eastern. Letters are due February 2.",
+   "materials": [],
+   "nominate": false,
+   "url": "https://www.training.nih.gov/research-training/pb/sip/",
+   "source": "https://www.training.nih.gov/research-training/pb/sip/",
+   "srcKind": "program",
+   "checked": "2026-12-21",
+   "about": "Summer biomedical research at NIH.",
+   "note": "",
+   "active": true,
+   "id": "nih-summer-internship-program",
+   "state": "current",
+   "proof": "The page says 2027 applications are open.",
+   "niche": false
+  },
+  {
+   "name": "Amgen Scholars",
+   "sponsor": "Amgen Foundation",
+   "kind": "research",
+   "amount": "Not stated",
+   "amountMin": 0,
+   "school": "",
+   "levels": [
+    "so",
+    "jr"
+   ],
+   "fields": [
+    "stem"
+   ],
+   "gpa": 0,
+   "cit": [],
+   "need": false,
+   "conds": [],
+   "selfCheck": [],
+   "prefer": "",
+   "deadline": "2027-02-01",
+   "dlKind": "recurring",
+   "dlNote": "Host schools set their own dates. At least one lists February 1, 2027.",
+   "materials": [],
+   "nominate": false,
+   "url": "https://amgenscholars.com/us-program/",
+   "source": "https://amgenscholars.com/us-program/",
+   "srcKind": "program",
+   "checked": "2026-12-21",
+   "about": "Funded summer science and biotech research at host universities.",
+   "note": "",
+   "active": true,
+   "id": "amgen-scholars",
+   "state": "current",
+   "proof": "The page lists summer 2027 programs.",
+   "niche": false,
+   "check": {
+    "keep": "february 1, 2027"
+   }
+  },
+  {
+   "name": "Astronaut Scholarship",
+   "sponsor": "Astronaut Scholarship Foundation",
+   "kind": "scholarship",
+   "amount": "Not stated",
+   "amountMin": 0,
+   "school": "",
+   "levels": [
+    "so",
+    "jr"
+   ],
+   "fields": [
+    "stem"
+   ],
+   "gpa": 0,
+   "cit": [],
+   "need": false,
+   "conds": [],
+   "selfCheck": [],
+   "prefer": "",
+   "deadline": "",
+   "dlKind": "unknown",
+   "dlNote": "The last round closed March 30, 2026.",
+   "materials": [],
+   "nominate": true,
+   "url": "https://www.astronautscholarship.org/universities/",
+   "source": "https://www.astronautscholarship.org/universities/",
+   "srcKind": "list",
+   "checked": "2026-12-21",
+   "about": "For undergraduates in STEM with research promise.",
+   "note": "",
+   "active": true,
+   "id": "astronaut-scholarship",
+   "state": "waiting",
+   "proof": "The old program page is gone, and no 2027 date is posted.",
+   "niche": false
+  },
+  {
+   "name": "NSF Research Experiences for Undergraduates",
+   "sponsor": "National Science Foundation",
+   "kind": "research",
+   "amount": "Not stated",
+   "amountMin": 0,
+   "school": "",
+   "levels": [
+    "fr",
+    "so",
+    "jr",
+    "sr"
+   ],
+   "fields": [
+    "stem"
+   ],
+   "gpa": 0,
+   "cit": [],
+   "need": false,
+   "conds": [],
+   "selfCheck": [],
+   "prefer": "",
+   "deadline": "",
+   "dlKind": "varies",
+   "dlNote": "Each site sets its own date, mostly January to March.",
+   "materials": [],
+   "nominate": false,
+   "url": "https://www.nsf.gov/funding/initiatives/reu/students",
+   "source": "https://www.nsf.gov/funding/initiatives/reu/students",
+   "srcKind": "program",
+   "checked": "2026-12-21",
+   "about": "Paid summer research at universities across the country.",
+   "note": "",
+   "active": true,
+   "id": "nsf-research-experiences-for-undergraduates",
+   "state": "current",
+   "proof": "NSF's student page is live.",
+   "niche": false,
+   "check": {
+    "keep": "REU"
+   }
+  },
+  {
+   "name": "NSF REU Plastics, University of Rhode Island",
+   "sponsor": "University of Rhode Island",
+   "kind": "research",
+   "amount": "Not stated",
+   "amountMin": 0,
+   "school": "",
+   "levels": [
+    "fr",
+    "so",
+    "jr"
+   ],
+   "fields": [
+    "stem"
+   ],
+   "gpa": 0,
+   "cit": [],
+   "need": false,
+   "conds": [],
+   "selfCheck": [],
+   "prefer": "",
+   "deadline": "2027-02-04",
+   "dlKind": "exact",
+   "dlNote": "The page prints \"2026\" but labels it the 2027 program. Letters are due February 9.",
+   "materials": [
+    "NSF ETAP application",
+    "2 recommendation letters"
+   ],
+   "nominate": false,
+   "url": "https://web.uri.edu/plastics-reu/apply-now/",
+   "source": "https://web.uri.edu/plastics-reu/apply-now/",
+   "srcKind": "program",
+   "checked": "2026-12-21",
+   "about": "Summer research on plastics for STEM students.",
+   "note": "",
+   "active": true,
+   "id": "nsf-reu-plastics-university-of-rhode-island",
+   "state": "current",
+   "proof": "The page labels this the 2027 program. February 4 is a Thursday in 2027, which matches it.",
+   "niche": false,
+   "check": {
+    "keep": "2027 program is"
+   }
+  },
+  {
+   "name": "Pat Tillman Scholarship",
+   "sponsor": "Pat Tillman Foundation",
+   "kind": "scholarship",
+   "amount": "About $10,000 a year",
+   "amountMin": 10000,
+   "school": "",
+   "levels": [
+    "fr",
+    "so",
+    "jr",
+    "sr",
+    "ma",
+    "phd1",
+    "phd2"
+   ],
+   "fields": [],
+   "gpa": 0,
+   "cit": [],
+   "need": false,
+   "conds": [
+    {
+     "k": "military",
+     "label": "Service member, veteran or military spouse"
+    }
+   ],
+   "selfCheck": [],
+   "prefer": "",
+   "deadline": "2027-02-01",
+   "dlKind": "exact",
+   "dlNote": "",
+   "materials": [],
+   "nominate": false,
+   "url": "https://pattillmanfoundation.org/apply-2027/",
+   "source": "https://pattillmanfoundation.org/apply-2027/",
+   "srcKind": "program",
+   "checked": "2026-12-21",
+   "about": "For military-connected students with a record of leadership and service.",
+   "note": "",
+   "active": true,
+   "id": "pat-tillman-scholarship",
+   "state": "current",
+   "proof": "The page says 2027 applications are open.",
+   "niche": true
+  },
+  {
+   "name": "DAR Scholarships",
+   "sponsor": "Daughters of the American Revolution",
+   "kind": "scholarship",
+   "amount": "Varies",
+   "amountMin": 0,
+   "school": "",
+   "levels": [
+    "hs",
+    "fr",
+    "so",
+    "jr",
+    "sr",
+    "ma",
+    "phd1",
+    "phd2"
+   ],
+   "fields": [],
+   "gpa": 0,
+   "cit": [],
+   "need": false,
+   "conds": [],
+   "selfCheck": [],
+   "prefer": "",
+   "deadline": "2027-01-31",
+   "dlKind": "recurring",
+   "dlNote": "January 31 comes from a directory, so confirm it in the portal.",
+   "materials": [],
+   "nominate": false,
+   "url": "https://www.dar.org/national-society/scholarships",
+   "source": "https://www.dar.org/national-society/scholarships",
+   "srcKind": "program",
+   "checked": "2026-12-21",
+   "about": "A group of scholarships across many fields. Most need no DAR tie.",
+   "note": "Confirm the rules for each scholarship in the portal.",
+   "active": true,
+   "id": "dar-scholarships",
+   "state": "current",
+   "proof": "The page says the portal is open.",
+   "niche": false,
+   "check": {
+    "keep": "portal is now open"
+   }
+  },
+  {
+   "name": "Kosciuszko Foundation Tuition Scholarships",
+   "sponsor": "Kosciuszko Foundation",
+   "kind": "scholarship",
+   "amount": "Varies",
+   "amountMin": 0,
+   "school": "",
+   "levels": [
+    "fr",
+    "so",
+    "jr",
+    "sr",
+    "ma",
+    "phd1",
+    "phd2"
+   ],
+   "fields": [],
+   "gpa": 0,
+   "cit": [],
+   "need": false,
+   "conds": [
+    {
+     "k": "polish",
+     "label": "American of Polish descent"
+    }
+   ],
+   "selfCheck": [],
+   "prefer": "",
+   "deadline": "2027-02-01",
+   "dlKind": "exact",
+   "dlNote": "Letters are due February 15.",
+   "materials": [],
+   "nominate": false,
+   "url": "https://thekf.org/scholarship/tuition-scholarships/",
+   "source": "https://thekf.org/scholarship/tuition-scholarships/",
+   "srcKind": "program",
+   "checked": "2026-12-21",
+   "about": "Tuition support at U.S. schools.",
+   "note": "",
+   "active": true,
+   "id": "kosciuszko-foundation-tuition-scholarships",
+   "state": "current",
+   "proof": "The page gives the 2027-28 deadline.",
+   "niche": true
+  },
+  {
+   "name": "American Council of the Blind Scholarships",
+   "sponsor": "American Council of the Blind",
+   "kind": "scholarship",
+   "amount": "$2,000 to $7,500",
+   "amountMin": 2000,
+   "school": "",
+   "levels": [
+    "fr",
+    "so",
+    "jr",
+    "sr",
+    "ma",
+    "phd1",
+    "phd2"
+   ],
+   "fields": [],
+   "gpa": 3.0,
+   "cit": [],
+   "need": false,
+   "conds": [],
+   "selfCheck": [
+    "Legally blind"
+   ],
+   "prefer": "",
+   "deadline": "2027-02-05",
+   "dlKind": "exact",
+   "dlNote": "11:59 p.m. Central.",
+   "materials": [],
+   "nominate": false,
+   "url": "https://www.acb.org/scholarships",
+   "source": "https://www.acb.org/scholarships",
+   "srcKind": "program",
+   "checked": "2026-12-21",
+   "about": "For legally blind students at U.S. schools.",
+   "note": "",
+   "active": true,
+   "id": "american-council-of-the-blind-scholarships",
+   "state": "current",
+   "proof": "The page gives the 2027-28 dates.",
+   "niche": false
+  },
+  {
+   "name": "Erasmus Mundus joint masters",
+   "sponsor": "European Union",
+   "kind": "fellowship",
+   "amount": "Not stated",
+   "amountMin": 0,
+   "school": "",
+   "levels": [
+    "sr",
+    "alum"
+   ],
+   "fields": [],
+   "gpa": 0,
+   "cit": [],
+   "need": false,
+   "conds": [
+    {
+     "k": "abroad",
+     "label": "Open to graduate study abroad"
+    }
+   ],
+   "selfCheck": [],
+   "prefer": "",
+   "deadline": "",
+   "dlKind": "unknown",
+   "dlNote": "Mostly October to January, by program.",
+   "materials": [],
+   "nominate": false,
+   "url": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
+   "source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
+   "srcKind": "list",
+   "checked": "2026-12-21",
+   "about": "Fully funded master's degrees taught across several European countries.",
+   "note": "",
+   "active": true,
+   "id": "erasmus-mundus-joint-masters",
+   "state": "waiting",
+   "proof": "The catalogue is live. Each program sets its own dates.",
+   "niche": false
+  },
+  {
+   "name": "NSF Graduate Research Fellowship",
+   "sponsor": "National Science Foundation",
+   "kind": "fellowship",
+   "amount": "$37,000 a year for 3 years",
+   "amountMin": 37000,
+   "school": "",
+   "levels": [
+    "sr",
+    "ma",
+    "phd1"
+   ],
+   "fields": [
+    "stem"
+   ],
+   "gpa": 0,
+   "cit": [],
+   "need": false,
+   "conds": [],
+   "selfCheck": [],
+   "prefer": "",
+   "deadline": "2026-10-23",
+   "dlKind": "exact",
+   "dlNote": "Closed October 19 to 23, 2026, by field.",
+   "materials": [],
+   "nominate": false,
+   "url": "https://www.nsf.gov/funding/initiatives/grfp",
+   "source": "https://www.nsf.gov/funding/initiatives/grfp",
+   "srcKind": "program",
+   "checked": "2026-12-21",
+   "about": "Three years of support for research-based master's and doctoral students.",
+   "note": "Confirm year and citizenship rules on the \"Am I Eligible?\" page.",
+   "active": true,
+   "id": "nsf-graduate-research-fellowship",
+   "state": "closed",
+   "proof": "The page marks the 2027 round closed.",
+   "niche": false
+  },
+  {
+   "name": "Hertz Fellowship",
+   "sponsor": "Fannie and John Hertz Foundation",
+   "kind": "fellowship",
+   "amount": "Up to $250,000 over 5 years",
+   "amountMin": 50000,
+   "school": "",
+   "levels": [
+    "sr",
+    "phd1"
+   ],
+   "fields": [
+    "stem"
+   ],
+   "gpa": 0,
+   "cit": [
+    "us",
+    "pr"
+   ],
+   "need": false,
+   "conds": [
+    {
+     "k": "phdPlan",
+     "label": "Plans to earn a PhD"
+    }
+   ],
+   "selfCheck": [],
+   "prefer": "",
+   "deadline": "2026-10-30",
+   "dlKind": "exact",
+   "dlNote": "",
+   "materials": [],
+   "nominate": false,
+   "url": "https://www.hertzfoundation.org/hertz-fellowship/",
+   "source": "https://www.hertzfoundation.org/hertz-fellowship/",
+   "srcKind": "program",
+   "checked": "2026-12-21",
+   "about": "Five years of doctoral funding in applied science, engineering and math.",
+   "note": "",
+   "active": true,
+   "id": "hertz-fellowship",
+   "state": "closed",
+   "proof": "The round closed October 30, 2026, by fellowship office listings.",
+   "niche": false
+  },
+  {
+   "name": "SMART Scholarship",
+   "sponsor": "U.S. Department of Defense",
+   "kind": "scholarship",
+   "amount": "Full tuition plus stipend",
+   "amountMin": 30000,
+   "school": "",
+   "levels": [
+    "fr",
+    "so",
+    "jr",
+    "sr",
+    "ma",
+    "phd1",
+    "phd2"
+   ],
+   "fields": [
+    "stem"
+   ],
+   "gpa": 0,
+   "cit": [],
+   "need": false,
+   "conds": [],
+   "selfCheck": [],
+   "prefer": "",
+   "deadline": "2026-12-04",
+   "dlKind": "exact",
+   "dlNote": "Reopens August 1, 2027.",
+   "materials": [],
+   "nominate": false,
+   "url": "https://www.smartscholarship.org/smart",
+   "source": "https://www.smartscholarship.org/smart",
+   "srcKind": "program",
+   "checked": "2026-12-21",
+   "about": "Full funding in exchange for working at a Defense Department lab after graduation.",
+   "note": "Confirm citizenship and GPA rules on the program site.",
+   "active": true,
+   "id": "smart-scholarship",
+   "state": "closed",
+   "proof": "The site says applications reopen August 1, 2027.",
+   "niche": false
+  },
+  {
+   "name": "NDSEG Fellowship",
+   "sponsor": "U.S. Department of Defense",
+   "kind": "fellowship",
+   "amount": "Not stated",
+   "amountMin": 0,
+   "school": "",
+   "levels": [
+    "sr",
+    "ma",
+    "phd1"
+   ],
+   "fields": [
+    "stem"
+   ],
+   "gpa": 0,
+   "cit": [],
+   "need": false,
+   "conds": [
+    {
+     "k": "phdPlan",
+     "label": "Plans to earn a PhD"
+    }
+   ],
+   "selfCheck": [],
+   "prefer": "",
+   "deadline": "2026-10-30",
+   "dlKind": "exact",
+   "dlNote": "",
+   "materials": [],
+   "nominate": false,
+   "url": "https://ndseg.sysplus.com/",
+   "source": "https://ndseg.sysplus.com/",
+   "srcKind": "program",
+   "checked": "2026-12-21",
+   "about": "Doctoral funding in fields of interest to the Defense Department.",
+   "note": "",
+   "active": true,
+   "id": "ndseg-fellowship",
+   "state": "closed",
+   "proof": "The site lists August 3 to October 30, 2026.",
+   "niche": false
+  },
+  {
+   "name": "Soros Fellowship for New Americans",
+   "sponsor": "Paul and Daisy Soros Fellowships",
+   "kind": "fellowship",
+   "amount": "Not stated",
+   "amountMin": 0,
+   "school": "",
+   "levels": [
+    "sr",
+    "alum",
+    "ma",
+    "phd1"
+   ],
+   "fields": [],
+   "gpa": 0,
+   "cit": [],
+   "need": false,
+   "conds": [
+    {
+     "k": "newAmerican",
+     "label": "Immigrant or child of immigrants"
+    }
+   ],
+   "selfCheck": [],
+   "prefer": "",
+   "deadline": "2026-10-29",
+   "dlKind": "exact",
+   "dlNote": "The 2028 application opens in April 2027.",
+   "materials": [],
+   "nominate": false,
+   "url": "https://pdsoros.org/application-process/",
+   "source": "https://pdsoros.org/application-process/",
+   "srcKind": "program",
+   "checked": "2026-12-21",
+   "about": "Two years of graduate funding for immigrants and children of immigrants.",
+   "note": "",
+   "active": true,
+   "id": "soros-fellowship-for-new-americans",
+   "state": "closed",
+   "proof": "The site says the next application opens in April.",
+   "niche": false
+  },
+  {
+   "name": "GEM Fellowship",
+   "sponsor": "National GEM Consortium",
+   "kind": "fellowship",
+   "amount": "Not stated",
+   "amountMin": 0,
+   "school": "",
+   "levels": [
+    "sr",
+    "ma"
+   ],
+   "fields": [
+    "stem"
+   ],
+   "gpa": 0,
+   "cit": [],
+   "need": false,
+   "conds": [],
+   "selfCheck": [],
+   "prefer": "",
+   "deadline": "2026-11-13",
+   "dlKind": "exact",
+   "dlNote": "",
+   "materials": [],
+   "nominate": false,
+   "url": "https://www.gemfellowship.org/",
+   "source": "https://www.gemfellowship.org/",
+   "srcKind": "program",
+   "checked": "2026-12-21",
+   "about": "Graduate funding paired with industry internships in science and engineering.",
+   "note": "",
+   "active": true,
+   "id": "gem-fellowship",
+   "state": "closed",
+   "proof": "The round closed November 13, 2026, by fellowship office listings.",
+   "niche": false
+  },
+  {
+   "name": "Knight-Hennessy Scholars",
+   "sponsor": "Stanford University",
+   "kind": "fellowship",
+   "amount": "Not stated",
+   "amountMin": 0,
+   "school": "",
+   "levels": [
+    "sr",
+    "alum"
+   ],
+   "fields": [],
+   "gpa": 0,
+   "cit": [],
+   "need": false,
+   "conds": [
+    {
+     "k": "stanford",
+     "label": "Applying to a Stanford graduate program"
+    }
+   ],
+   "selfCheck": [],
+   "prefer": "",
+   "deadline": "2026-10-06",
+   "dlKind": "exact",
+   "dlNote": "Reopens June 2027.",
+   "materials": [],
+   "nominate": false,
+   "url": "https://knight-hennessy.stanford.edu/admission",
+   "source": "https://knight-hennessy.stanford.edu/admission",
+   "srcKind": "program",
+   "checked": "2026-12-21",
+   "about": "Full funding for any Stanford graduate program.",
+   "note": "",
+   "active": true,
+   "id": "knight-hennessy-scholars",
+   "state": "closed",
+   "proof": "The site says the next application opens in June 2027.",
+   "niche": false
+  },
+  {
+   "name": "Churchill Scholarship",
+   "sponsor": "Winston Churchill Foundation",
+   "kind": "fellowship",
+   "amount": "Not stated",
+   "amountMin": 0,
+   "school": "",
+   "levels": [
+    "sr",
+    "alum"
+   ],
+   "fields": [
+    "stem"
+   ],
+   "gpa": 0,
+   "cit": [
+    "us"
+   ],
+   "need": false,
+   "conds": [
+    {
+     "k": "abroad",
+     "label": "Open to graduate study abroad"
+    }
+   ],
+   "selfCheck": [],
+   "prefer": "",
+   "deadline": "2026-11-02",
+   "dlKind": "exact",
+   "dlNote": "",
+   "materials": [],
+   "nominate": true,
+   "url": "https://www.churchillscholarship.org/",
+   "source": "https://www.churchillscholarship.org/",
+   "srcKind": "program",
+   "checked": "2026-12-21",
+   "about": "One-year STEM master's at Cambridge.",
+   "note": "",
+   "active": true,
+   "id": "churchill-scholarship",
+   "state": "closed",
+   "proof": "The site gives a November 2, 2026 deadline.",
+   "niche": false
+  },
+  {
+   "name": "Gates Cambridge Scholarship",
+   "sponsor": "Gates Cambridge Trust",
+   "kind": "fellowship",
+   "amount": "Not stated",
+   "amountMin": 0,
+   "school": "",
+   "levels": [
+    "sr",
+    "alum",
+    "ma"
+   ],
+   "fields": [],
+   "gpa": 0,
+   "cit": [],
+   "need": false,
+   "conds": [
+    {
+     "k": "abroad",
+     "label": "Open to graduate study abroad"
+    }
+   ],
+   "selfCheck": [],
+   "prefer": "",
+   "deadline": "2026-10-14",
+   "dlKind": "exact",
+   "dlNote": "",
+   "materials": [],
+   "nominate": false,
+   "url": "https://www.gatescambridge.org/apply/timeline/",
+   "source": "https://www.gatescambridge.org/apply/timeline/",
+   "srcKind": "program",
+   "checked": "2026-12-21",
+   "about": "Full funding for a graduate degree at Cambridge.",
+   "note": "",
+   "active": true,
+   "id": "gates-cambridge-scholarship",
+   "state": "closed",
+   "proof": "The timeline gives an October 14, 2026 deadline.",
+   "niche": false
+  },
+  {
+   "name": "Marshall Scholarship",
+   "sponsor": "Marshall Aid Commemoration Commission",
+   "kind": "fellowship",
+   "amount": "Not stated",
+   "amountMin": 0,
+   "school": "",
+   "levels": [
+    "sr",
+    "alum"
+   ],
+   "fields": [],
+   "gpa": 0,
+   "cit": [
+    "us"
+   ],
+   "need": false,
+   "conds": [
+    {
+     "k": "abroad",
+     "label": "Open to graduate study abroad"
+    }
+   ],
+   "selfCheck": [],
+   "prefer": "",
+   "deadline": "2026-09-29",
+   "dlKind": "exact",
+   "dlNote": "",
+   "materials": [],
+   "nominate": true,
+   "url": "https://www.marshallscholarship.org/",
+   "source": "https://www.marshallscholarship.org/",
+   "srcKind": "program",
+   "checked": "2026-12-21",
+   "about": "Graduate study in the UK.",
+   "note": "",
+   "active": true,
+   "id": "marshall-scholarship",
+   "state": "closed",
+   "proof": "The 2027 finalists have been announced.",
+   "niche": false
+  },
+  {
+   "name": "Rhodes Scholarship",
+   "sponsor": "Rhodes Trust",
+   "kind": "fellowship",
+   "amount": "Not stated",
+   "amountMin": 0,
+   "school": "",
+   "levels": [
+    "sr",
+    "alum"
+   ],
+   "fields": [],
+   "gpa": 0,
+   "cit": [],
+   "need": false,
+   "conds": [
+    {
+     "k": "abroad",
+     "label": "Open to graduate study abroad"
+    }
+   ],
+   "selfCheck": [],
+   "prefer": "",
+   "deadline": "2026-10-07",
+   "dlKind": "exact",
+   "dlNote": "Reopens in 2027.",
+   "materials": [],
+   "nominate": true,
+   "url": "https://www.rhodeshouse.ox.ac.uk/scholarships/the-rhodes-scholarship/",
+   "source": "https://www.rhodeshouse.ox.ac.uk/scholarships/the-rhodes-scholarship/",
+   "srcKind": "program",
+   "checked": "2026-12-21",
+   "about": "Graduate study at Oxford.",
+   "note": "",
+   "active": true,
+   "id": "rhodes-scholarship",
+   "state": "closed",
+   "proof": "The site says applications reopen in 2027.",
+   "niche": false
+  },
+  {
+   "name": "Fulbright U.S. Student Program",
+   "sponsor": "U.S. Department of State",
+   "kind": "fellowship",
+   "amount": "Not stated",
+   "amountMin": 0,
+   "school": "",
+   "levels": [
+    "sr",
+    "alum",
+    "ma",
+    "phd1",
+    "phd2"
+   ],
+   "fields": [],
+   "gpa": 0,
+   "cit": [
+    "us"
+   ],
+   "need": false,
+   "conds": [
+    {
+     "k": "abroad",
+     "label": "Open to graduate study abroad"
+    }
+   ],
+   "selfCheck": [],
+   "prefer": "",
+   "deadline": "2026-10-06",
+   "dlKind": "exact",
+   "dlNote": "The next round launches in spring 2027.",
+   "materials": [],
+   "nominate": true,
+   "url": "https://us.fulbrightonline.org/",
+   "source": "https://us.fulbrightonline.org/",
+   "srcKind": "program",
+   "checked": "2026-12-21",
+   "about": "A year of research, study or English teaching abroad.",
+   "note": "",
+   "active": true,
+   "id": "fulbright-u-s-student-program",
+   "state": "closed",
+   "proof": "The site says the 2027-28 round is closed.",
+   "niche": false
+  },
+  {
+   "name": "Critical Language Scholarship",
+   "sponsor": "U.S. Department of State",
+   "kind": "scholarship",
+   "amount": "Not stated",
+   "amountMin": 0,
+   "school": "",
+   "levels": [
+    "fr",
+    "so",
+    "jr",
+    "sr",
+    "ma",
+    "phd1",
+    "phd2"
+   ],
+   "fields": [],
+   "gpa": 0,
+   "cit": [
+    "us"
+   ],
+   "need": false,
+   "conds": [
+    {
+     "k": "langStudy",
+     "label": "Wants to study a language abroad"
+    }
+   ],
+   "selfCheck": [],
+   "prefer": "",
+   "deadline": "2026-11-17",
+   "dlKind": "exact",
+   "dlNote": "",
+   "materials": [],
+   "nominate": false,
+   "url": "https://clscholarship.org/",
+   "source": "https://clscholarship.org/",
+   "srcKind": "program",
+   "checked": "2026-12-21",
+   "about": "Funded summer language study abroad.",
+   "note": "",
+   "active": true,
+   "id": "critical-language-scholarship",
+   "state": "closed",
+   "proof": "The round closed November 17, 2026, by fellowship office listings.",
+   "niche": false
+  },
+  {
+   "name": "Delaware Scholarship Incentive Program (ScIP)",
+   "sponsor": "Delaware Higher Education Office",
+   "kind": "scholarship",
+   "amount": "$1,000",
+   "amountMin": 1000,
+   "school": "",
+   "levels": [
+    "hs",
+    "fr",
+    "so",
+    "jr",
+    "sr",
+    "ma",
+    "phd1",
+    "phd2"
+   ],
+   "fields": [],
+   "gpa": 0,
+   "cit": [],
+   "need": true,
+   "conds": [
+    {
+     "k": "deResident",
+     "label": "Delaware resident"
+    }
+   ],
+   "selfCheck": [],
+   "prefer": "",
+   "deadline": "2027-05-17",
+   "dlKind": "exact",
+   "dlNote": "Opened December 1, 2026.",
+   "materials": [],
+   "nominate": false,
+   "url": "https://education.delaware.gov/families/college-career-life/college-scholarship-financial-aid/scholarships-and-financial-aid-resources/dheo-scholarships/",
+   "source": "https://education.delaware.gov/families/college-career-life/college-scholarship-financial-aid/scholarships-and-financial-aid-resources/dheo-scholarships/",
+   "srcKind": "program",
+   "checked": "2026-12-21",
+   "about": "Need-based state aid for full-time students, mostly at Delaware schools.",
+   "note": "",
+   "active": true,
+   "id": "delaware-scip",
+   "state": "current",
+   "proof": "Delaware's scholarship table lists the current round.",
+   "niche": false,
+   "check": {
+    "anchor": "Scholarship Incentive Programs"
+   }
+  },
+  {
+   "name": "Delaware Career-Based Scholarship",
+   "sponsor": "Delaware Higher Education Office",
+   "kind": "scholarship",
+   "amount": "Set by July 1, 2027",
+   "amountMin": 0,
+   "school": "",
+   "levels": [
+    "hs",
+    "fr",
+    "so",
+    "jr",
+    "sr"
+   ],
+   "fields": [],
+   "gpa": 0,
+   "cit": [],
+   "need": false,
+   "conds": [
+    {
+     "k": "deResident",
+     "label": "Delaware resident"
+    }
+   ],
+   "selfCheck": [
+    "Your major is on the state's high-need list"
+   ],
+   "prefer": "",
+   "deadline": "2027-05-17",
+   "dlKind": "exact",
+   "dlNote": "Opened December 1, 2026.",
+   "materials": [],
+   "nominate": false,
+   "url": "https://education.delaware.gov/families/college-career-life/college-scholarship-financial-aid/scholarships-and-financial-aid-resources/dheo-scholarships/",
+   "source": "https://education.delaware.gov/families/college-career-life/college-scholarship-financial-aid/scholarships-and-financial-aid-resources/dheo-scholarships/",
+   "srcKind": "program",
+   "checked": "2026-12-21",
+   "about": "For full-time students at a Delaware college in a major tied to a high-need field.",
+   "note": "",
+   "active": true,
+   "id": "delaware-career-based",
+   "state": "current",
+   "proof": "Delaware's scholarship table lists the current round.",
+   "niche": false,
+   "check": {
+    "anchor": "Career-Based Scholarship"
+   }
+  },
+  {
+   "name": "Delaware Educator Support Scholarship",
+   "sponsor": "Delaware Higher Education Office",
+   "kind": "scholarship",
+   "amount": "Set by July 1, 2027",
+   "amountMin": 0,
+   "school": "",
+   "levels": [
+    "hs",
+    "fr",
+    "so",
+    "jr",
+    "sr"
+   ],
+   "fields": [
+    "education"
+   ],
+   "gpa": 0,
+   "cit": [],
+   "need": false,
+   "conds": [
+    {
+     "k": "deResident",
+     "label": "Delaware resident"
+    }
+   ],
+   "selfCheck": [],
+   "prefer": "",
+   "deadline": "2027-05-17",
+   "dlKind": "exact",
+   "dlNote": "Opened December 1, 2026.",
+   "materials": [],
+   "nominate": false,
+   "url": "https://education.delaware.gov/families/college-career-life/college-scholarship-financial-aid/scholarships-and-financial-aid-resources/dheo-scholarships/",
+   "source": "https://education.delaware.gov/families/college-career-life/college-scholarship-financial-aid/scholarships-and-financial-aid-resources/dheo-scholarships/",
+   "srcKind": "program",
+   "checked": "2026-12-21",
+   "about": "For future teachers and school specialists at Delaware colleges.",
+   "note": "",
+   "active": true,
+   "id": "delaware-educator-support",
+   "state": "current",
+   "proof": "Delaware's scholarship table lists the current round.",
+   "niche": false,
+   "check": {
+    "anchor": "Educator Support Scholarship"
+   }
+  },
+  {
+   "name": "Charles L. Hebner Memorial Scholarship",
+   "sponsor": "Delaware Higher Education Office",
+   "kind": "scholarship",
+   "amount": "$1,250",
+   "amountMin": 1250,
+   "school": "",
+   "levels": [
+    "hs"
+   ],
+   "fields": [],
+   "gpa": 3.0,
+   "cit": [],
+   "need": false,
+   "conds": [
+    {
+     "k": "deResident",
+     "label": "Delaware resident"
+    }
+   ],
+   "selfCheck": [
+    "SAT of at least 1290, or the ACT equivalent"
+   ],
+   "prefer": "",
+   "deadline": "2027-02-26",
+   "dlKind": "exact",
+   "dlNote": "Opened December 1, 2026.",
+   "materials": [],
+   "nominate": false,
+   "url": "https://education.delaware.gov/families/college-career-life/college-scholarship-financial-aid/scholarships-and-financial-aid-resources/dheo-scholarships/",
+   "source": "https://education.delaware.gov/families/college-career-life/college-scholarship-financial-aid/scholarships-and-financial-aid-resources/dheo-scholarships/",
+   "srcKind": "program",
+   "checked": "2026-12-21",
+   "about": "Merit scholarship for Delaware high school seniors.",
+   "note": "",
+   "active": true,
+   "id": "delaware-hebner",
+   "state": "current",
+   "proof": "Delaware's scholarship table lists the current round.",
+   "niche": false,
+   "check": {
+    "anchor": "Charles L. Hebner"
+   }
+  }
+ ]
+}
