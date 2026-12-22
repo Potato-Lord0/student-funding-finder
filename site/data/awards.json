@@ -1,5 +1,7 @@
 {
- "lastCheck": "2026-12-21",
+ "lastCheck": "2026-12-22",
+ "pagesRead": 61,
+ "pagesTotal": 69,
  "awards": [
   {
    "name": "Donald J. Puglisi Scholarship Award",
@@ -32,7 +34,7 @@
    "url": "https://www.udel.edu/students/student-financial-services/additional-scholarships/",
    "source": "https://www.udel.edu/students/student-financial-services/additional-scholarships/",
    "srcKind": "program",
-   "checked": "2026-12-21",
+   "checked": "2026-12-22",
    "about": "Lerner College award for business and economics students.",
    "note": "",
    "active": true,
@@ -42,7 +44,8 @@
    "niche": false,
    "check": {
     "anchor": "Donald J. Puglisi"
-   }
+   },
+   "misses": 0
   },
   {
    "name": "Finance Faculty Junior Scholarship",
@@ -57,7 +60,7 @@
    "fields": [
     "finance"
    ],
-   "gpa": 3.0,
+   "gpa": 3,
    "cit": [],
    "need": false,
    "conds": [],
@@ -75,14 +78,15 @@
    "url": "https://www.udel.edu/students/student-financial-services/additional-scholarships/",
    "source": "https://www.udel.edu/students/student-financial-services/additional-scholarships/",
    "srcKind": "program",
-   "checked": "2026-12-21",
+   "checked": "2026-12-22",
    "about": "Lerner College award for business and economics students.",
    "note": "",
    "active": true,
    "id": "finance-faculty-junior-scholarship",
    "state": "waiting",
    "proof": "UD's page says these applications are closed until submissions reopen.",
-   "niche": false
+   "niche": false,
+   "misses": 0
   },
   {
    "name": "Howard H. and Arlene M. Simon Scholarship",
@@ -99,7 +103,7 @@
    "fields": [
     "business"
    ],
-   "gpa": 3.0,
+   "gpa": 3,
    "cit": [],
    "need": false,
    "conds": [],
@@ -117,14 +121,15 @@
    "url": "https://www.udel.edu/students/student-financial-services/additional-scholarships/",
    "source": "https://www.udel.edu/students/student-financial-services/additional-scholarships/",
    "srcKind": "program",
-   "checked": "2026-12-21",
+   "checked": "2026-12-22",
    "about": "Lerner College award for business and economics students.",
    "note": "",
    "active": true,
    "id": "howard-h-and-arlene-m-simon-scholarship",
    "state": "waiting",
    "proof": "UD's page says these applications are closed until submissions reopen.",
-   "niche": false
+   "niche": false,
+   "misses": 0
   },
   {
    "name": "John F. Puglisi Scholarship Award",
@@ -139,7 +144,7 @@
    "fields": [
     "business"
    ],
-   "gpa": 3.0,
+   "gpa": 3,
    "cit": [],
    "need": false,
    "conds": [],
@@ -157,14 +162,15 @@
    "url": "https://www.udel.edu/students/student-financial-services/additional-scholarships/",
    "source": "https://www.udel.edu/students/student-financial-services/additional-scholarships/",
    "srcKind": "program",
-   "checked": "2026-12-21",
+   "checked": "2026-12-22",
    "about": "Lerner College award for business and economics students.",
    "note": "Open to accounting, finance, international business, management, marketing, operations, sport management and MIS.",
    "active": true,
    "id": "john-f-puglisi-scholarship-award",
    "state": "waiting",
    "proof": "UD's page says these applications are closed until submissions reopen.",
-   "niche": false
+   "niche": false,
+   "misses": 0
   },
   {
    "name": "Robert L. Schweitzer Memorial Scholarship",
@@ -179,7 +185,7 @@
    "fields": [
     "business"
    ],
-   "gpa": 3.0,
+   "gpa": 3,
    "cit": [],
    "need": true,
    "conds": [
@@ -206,14 +212,15 @@
    "url": "https://www.udel.edu/students/student-financial-services/additional-scholarships/",
    "source": "https://www.udel.edu/students/student-financial-services/additional-scholarships/",
    "srcKind": "program",
-   "checked": "2026-12-21",
+   "checked": "2026-12-22",
    "about": "Lerner College award for business and economics students.",
    "note": "",
    "active": true,
    "id": "robert-l-schweitzer-memorial-scholarship",
    "state": "waiting",
    "proof": "UD's page says these applications are closed until submissions reopen.",
-   "niche": false
+   "niche": false,
+   "misses": 0
   },
   {
    "name": "Rudolph E. and Mabel A. D'Souza Scholarship Award",
@@ -228,7 +235,7 @@
    "fields": [
     "finance"
    ],
-   "gpa": 3.0,
+   "gpa": 3,
    "cit": [],
    "need": false,
    "conds": [],
@@ -246,14 +253,15 @@
    "url": "https://www.udel.edu/students/student-financial-services/additional-scholarships/",
    "source": "https://www.udel.edu/students/student-financial-services/additional-scholarships/",
    "srcKind": "program",
-   "checked": "2026-12-21",
+   "checked": "2026-12-22",
    "about": "Lerner College award for business and economics students.",
    "note": "",
    "active": true,
    "id": "rudolph-e-and-mabel-a-dsouza-scholarship-award",
    "state": "waiting",
    "proof": "UD's page says these applications are closed until submissions reopen.",
-   "niche": false
+   "niche": false,
+   "misses": 0
   },
   {
    "name": "Leon and Margaret Slocomb Outstanding Student Recognition Award",
@@ -286,14 +294,15 @@
    "url": "https://www.udel.edu/students/student-financial-services/additional-scholarships/",
    "source": "https://www.udel.edu/students/student-financial-services/additional-scholarships/",
    "srcKind": "program",
-   "checked": "2026-12-21",
+   "checked": "2026-12-22",
    "about": "Lerner College award for business and economics students.",
    "note": "",
    "active": true,
    "id": "leon-and-margaret-slocomb-outstanding-student-recognition-aw",
    "state": "waiting",
    "proof": "UD's page says these applications are closed until submissions reopen.",
-   "niche": false
+   "niche": false,
+   "misses": 0
   },
   {
    "name": "Scot Flewelling '86 Memorial Scholarship",
@@ -332,14 +341,15 @@
    "url": "https://www.udel.edu/students/student-financial-services/additional-scholarships/",
    "source": "https://www.udel.edu/students/student-financial-services/additional-scholarships/",
    "srcKind": "program",
-   "checked": "2026-12-21",
+   "checked": "2026-12-22",
    "about": "Lerner College award for business and economics students.",
    "note": "",
    "active": true,
    "id": "scot-flewelling-86-memorial-scholarship",
    "state": "waiting",
    "proof": "UD's page says these applications are closed until submissions reopen.",
-   "niche": true
+   "niche": true,
+   "misses": 0
   },
   {
    "name": "Victor Giardini Award",
@@ -373,14 +383,15 @@
    "url": "https://www.udel.edu/students/student-financial-services/additional-scholarships/",
    "source": "https://www.udel.edu/students/student-financial-services/additional-scholarships/",
    "srcKind": "program",
-   "checked": "2026-12-21",
+   "checked": "2026-12-22",
    "about": "Lerner College award for business and economics students.",
    "note": "",
    "active": true,
    "id": "victor-giardini-award",
    "state": "waiting",
    "proof": "UD's page says these applications are closed until submissions reopen.",
-   "niche": false
+   "niche": false,
+   "misses": 0
   },
   {
    "name": "Rhoda Sue and Henri L. Bertuch Scholarship",
@@ -393,7 +404,7 @@
    "fields": [
     "business"
    ],
-   "gpa": 3.0,
+   "gpa": 3,
    "cit": [],
    "need": true,
    "conds": [],
@@ -411,7 +422,7 @@
    "url": "https://www.udel.edu/students/student-financial-services/additional-scholarships/",
    "source": "https://www.udel.edu/students/student-financial-services/additional-scholarships/",
    "srcKind": "program",
-   "checked": "2026-12-21",
+   "checked": "2026-12-22",
    "about": "Lerner College award for business and economics students.",
    "note": "",
    "active": true,
@@ -421,7 +432,8 @@
    "niche": false,
    "check": {
     "anchor": "Bertuch"
-   }
+   },
+   "misses": 0
   },
   {
    "name": "Alpha Gamma Rho Education Endowment Fund",
@@ -458,14 +470,15 @@
    "url": "https://www.udel.edu/content/dam/udelImages/sfs/forms/scholarship_apps/AlphaGammaRhoEducation.pdf",
    "source": "https://www.udel.edu/students/student-financial-services/additional-scholarships/",
    "srcKind": "program",
-   "checked": "2026-12-21",
+   "checked": "2026-12-22",
    "about": "College of Agriculture and Natural Resources award.",
    "note": "",
    "active": true,
    "id": "alpha-gamma-rho-education-endowment-fund",
    "state": "waiting",
    "proof": "The form still opens, but the file dates from 2021. Email anr-academics@udel.edu to confirm it is current.",
-   "niche": true
+   "niche": true,
+   "misses": 0
   },
   {
    "name": "Charles and Patricia Genuardi Scholarship",
@@ -482,7 +495,7 @@
    "fields": [
     "agbusiness"
    ],
-   "gpa": 3.0,
+   "gpa": 3,
    "cit": [],
    "need": false,
    "conds": [],
@@ -498,14 +511,15 @@
    "url": "https://www.udel.edu/content/dam/udelImages/sfs/forms/scholarship_apps/CharlesandPatGenuardi.pdf",
    "source": "https://www.udel.edu/students/student-financial-services/additional-scholarships/",
    "srcKind": "program",
-   "checked": "2026-12-21",
+   "checked": "2026-12-22",
    "about": "College of Agriculture and Natural Resources award.",
    "note": "",
    "active": true,
    "id": "charles-and-patricia-genuardi-scholarship",
    "state": "waiting",
    "proof": "The form still opens, but the file dates from 2021. Email anr-academics@udel.edu to confirm it is current.",
-   "niche": false
+   "niche": false,
+   "misses": 0
   },
   {
    "name": "Dr. B.V. Rao Scholarship",
@@ -521,7 +535,7 @@
    "fields": [
     "animal"
    ],
-   "gpa": 2.0,
+   "gpa": 2,
    "cit": [],
    "need": true,
    "conds": [],
@@ -537,14 +551,15 @@
    "url": "https://www.udel.edu/content/dam/udelImages/sfs/forms/scholarship_apps/AGRAO.pdf",
    "source": "https://www.udel.edu/students/student-financial-services/additional-scholarships/",
    "srcKind": "program",
-   "checked": "2026-12-21",
+   "checked": "2026-12-22",
    "about": "College of Agriculture and Natural Resources award.",
    "note": "For students focused on poultry.",
    "active": true,
    "id": "dr-b-v-rao-scholarship",
    "state": "waiting",
    "proof": "The form still opens, but the file dates from 2021. Email anr-academics@udel.edu to confirm it is current.",
-   "niche": false
+   "niche": false,
+   "misses": 0
   },
   {
    "name": "Dr. Richard E. Fowler Scholarship",
@@ -561,7 +576,7 @@
    "fields": [
     "animal"
    ],
-   "gpa": 3.0,
+   "gpa": 3,
    "cit": [],
    "need": true,
    "conds": [],
@@ -577,14 +592,15 @@
    "url": "https://www.udel.edu/content/dam/udelImages/sfs/forms/scholarship_apps/DrRichardEFowler.pdf",
    "source": "https://www.udel.edu/students/student-financial-services/additional-scholarships/",
    "srcKind": "program",
-   "checked": "2026-12-21",
+   "checked": "2026-12-22",
    "about": "College of Agriculture and Natural Resources award.",
    "note": "",
    "active": true,
    "id": "dr-richard-e-fowler-scholarship",
    "state": "waiting",
    "proof": "The form still opens, but the file dates from 2021. Email anr-academics@udel.edu to confirm it is current.",
-   "niche": false
+   "niche": false,
+   "misses": 0
   },
   {
    "name": "Dr. U. Carl Toensmeyer Scholarship",
@@ -601,7 +617,7 @@
    "fields": [
     "agbusiness"
    ],
-   "gpa": 3.0,
+   "gpa": 3,
    "cit": [],
    "need": false,
    "conds": [],
@@ -617,14 +633,15 @@
    "url": "https://www.udel.edu/content/dam/udelImages/sfs/forms/scholarship_apps/DrUCarlToensmeyer.pdf",
    "source": "https://www.udel.edu/students/student-financial-services/additional-scholarships/",
    "srcKind": "program",
-   "checked": "2026-12-21",
+   "checked": "2026-12-22",
    "about": "College of Agriculture and Natural Resources award.",
    "note": "",
    "active": true,
    "id": "dr-u-carl-toensmeyer-scholarship",
    "state": "waiting",
    "proof": "The form still opens, but the file dates from 2021. Email anr-academics@udel.edu to confirm it is current.",
-   "niche": false
+   "niche": false,
+   "misses": 0
   },
   {
    "name": "Edward E. and Mildred N. Butler Scholarship",
@@ -641,7 +658,7 @@
    "fields": [
     "plant"
    ],
-   "gpa": 2.0,
+   "gpa": 2,
    "cit": [],
    "need": false,
    "conds": [],
@@ -657,14 +674,15 @@
    "url": "https://www.udel.edu/content/dam/udelImages/sfs/forms/scholarship_apps/AGButler.pdf",
    "source": "https://www.udel.edu/students/student-financial-services/additional-scholarships/",
    "srcKind": "program",
-   "checked": "2026-12-21",
+   "checked": "2026-12-22",
    "about": "College of Agriculture and Natural Resources award.",
    "note": "For plant pathology.",
    "active": true,
    "id": "edward-e-and-mildred-n-butler-scholarship",
    "state": "waiting",
    "proof": "The form still opens, but the file dates from 2021. Email anr-academics@udel.edu to confirm it is current.",
-   "niche": false
+   "niche": false,
+   "misses": 0
   },
   {
    "name": "Elisha M. Rahn Memorial Scholarship",
@@ -681,7 +699,7 @@
    "fields": [
     "plant"
    ],
-   "gpa": 2.0,
+   "gpa": 2,
    "cit": [],
    "need": false,
    "conds": [],
@@ -697,14 +715,15 @@
    "url": "https://www.udel.edu/content/dam/udelImages/sfs/forms/scholarship_apps/AGRahn.pdf",
    "source": "https://www.udel.edu/students/student-financial-services/additional-scholarships/",
    "srcKind": "program",
-   "checked": "2026-12-21",
+   "checked": "2026-12-22",
    "about": "College of Agriculture and Natural Resources award.",
    "note": "For weed or vegetable science.",
    "active": true,
    "id": "elisha-m-rahn-memorial-scholarship",
    "state": "waiting",
    "proof": "The form still opens, but the file dates from 2021. Email anr-academics@udel.edu to confirm it is current.",
-   "niche": false
+   "niche": false,
+   "misses": 0
   },
   {
    "name": "Henry E. Bearman and Steven E. Hastings Scholarship",
@@ -721,7 +740,7 @@
    "fields": [
     "agriculture"
    ],
-   "gpa": 3.0,
+   "gpa": 3,
    "cit": [],
    "need": false,
    "conds": [],
@@ -737,14 +756,15 @@
    "url": "https://www.udel.edu/content/dam/udelImages/sfs/forms/scholarship_apps/AGBearman.pdf",
    "source": "https://www.udel.edu/students/student-financial-services/additional-scholarships/",
    "srcKind": "program",
-   "checked": "2026-12-21",
+   "checked": "2026-12-22",
    "about": "College of Agriculture and Natural Resources award.",
    "note": "",
    "active": true,
    "id": "henry-e-bearman-and-steven-e-hastings-scholarship",
    "state": "waiting",
    "proof": "The form still opens, but the file dates from 2021. Email anr-academics@udel.edu to confirm it is current.",
-   "niche": false
+   "niche": false,
+   "misses": 0
   },
   {
    "name": "J.W. Heuberger Memorial Scholarship",
@@ -761,7 +781,7 @@
    "fields": [
     "agriculture"
    ],
-   "gpa": 3.0,
+   "gpa": 3,
    "cit": [],
    "need": false,
    "conds": [],
@@ -777,14 +797,15 @@
    "url": "https://www.udel.edu/content/dam/udelImages/sfs/forms/scholarship_apps/JWHeuberger.pdf",
    "source": "https://www.udel.edu/students/student-financial-services/additional-scholarships/",
    "srcKind": "program",
-   "checked": "2026-12-21",
+   "checked": "2026-12-22",
    "about": "College of Agriculture and Natural Resources award.",
    "note": "",
    "active": true,
    "id": "j-w-heuberger-memorial-scholarship",
    "state": "waiting",
    "proof": "The form still opens, but the file dates from 2021. Email anr-academics@udel.edu to confirm it is current.",
-   "niche": false
+   "niche": false,
+   "misses": 0
   },
   {
    "name": "Joy Gooden Sparks Scholarship",
@@ -801,7 +822,7 @@
    "fields": [
     "agriculture"
    ],
-   "gpa": 3.0,
+   "gpa": 3,
    "cit": [],
    "need": true,
    "conds": [
@@ -822,14 +843,15 @@
    "url": "https://www.udel.edu/content/dam/udelImages/sfs/forms/scholarship_apps/JoyGoodenSparks.pdf",
    "source": "https://www.udel.edu/students/student-financial-services/additional-scholarships/",
    "srcKind": "program",
-   "checked": "2026-12-21",
+   "checked": "2026-12-22",
    "about": "College of Agriculture and Natural Resources award.",
    "note": "",
    "active": true,
    "id": "joy-gooden-sparks-scholarship",
    "state": "waiting",
    "proof": "The form still opens, but the file dates from 2021. Email anr-academics@udel.edu to confirm it is current.",
-   "niche": true
+   "niche": true,
+   "misses": 0
   },
   {
    "name": "Raymond C. Smith Memorial Scholarship",
@@ -862,14 +884,15 @@
    "url": "https://www.udel.edu/content/dam/udelImages/sfs/forms/scholarship_apps/AGSmith.pdf",
    "source": "https://www.udel.edu/students/student-financial-services/additional-scholarships/",
    "srcKind": "program",
-   "checked": "2026-12-21",
+   "checked": "2026-12-22",
    "about": "College of Agriculture and Natural Resources award.",
    "note": "For applied economics and statistics.",
    "active": true,
    "id": "raymond-c-smith-memorial-scholarship",
    "state": "waiting",
    "proof": "The form still opens, but the file dates from 2021. Email anr-academics@udel.edu to confirm it is current.",
-   "niche": false
+   "niche": false,
+   "misses": 0
   },
   {
    "name": "The Dairy Scholarship Fund",
@@ -886,7 +909,7 @@
    "fields": [
     "animal"
    ],
-   "gpa": 3.0,
+   "gpa": 3,
    "cit": [],
    "need": false,
    "conds": [],
@@ -902,14 +925,15 @@
    "url": "https://www.udel.edu/content/dam/udelImages/sfs/forms/scholarship_apps/AGDairy.pdf",
    "source": "https://www.udel.edu/students/student-financial-services/additional-scholarships/",
    "srcKind": "program",
-   "checked": "2026-12-21",
+   "checked": "2026-12-22",
    "about": "College of Agriculture and Natural Resources award.",
    "note": "",
    "active": true,
    "id": "the-dairy-scholarship-fund",
    "state": "waiting",
    "proof": "The form still opens, but the file dates from 2021. Email anr-academics@udel.edu to confirm it is current.",
-   "niche": false
+   "niche": false,
+   "misses": 0
   },
   {
    "name": "Delaware Agricultural Crop Protection Industry Scholarship",
@@ -926,7 +950,7 @@
    "fields": [
     "plant"
    ],
-   "gpa": 3.0,
+   "gpa": 3,
    "cit": [],
    "need": false,
    "conds": [],
@@ -942,14 +966,15 @@
    "url": "https://www.udel.edu/content/dam/udelImages/sfs/forms/scholarship_apps/AGCrop.pdf",
    "source": "https://www.udel.edu/students/student-financial-services/additional-scholarships/",
    "srcKind": "program",
-   "checked": "2026-12-21",
+   "checked": "2026-12-22",
    "about": "College of Agriculture and Natural Resources award.",
    "note": "Also open to insect ecology and conservation.",
    "active": true,
    "id": "delaware-agricultural-crop-protection-industry-scholarship",
    "state": "waiting",
    "proof": "The form still opens, but the file dates from 2021. Email anr-academics@udel.edu to confirm it is current.",
-   "niche": false
+   "niche": false,
+   "misses": 0
   },
   {
    "name": "Delaware Pest Control Association / Dale F. Bray Scholarship",
@@ -966,7 +991,7 @@
    "fields": [
     "wildlife"
    ],
-   "gpa": 3.0,
+   "gpa": 3,
    "cit": [],
    "need": true,
    "conds": [],
@@ -982,14 +1007,15 @@
    "url": "https://www.udel.edu/content/dam/udelImages/sfs/forms/scholarship_apps/AGPest.pdf",
    "source": "https://www.udel.edu/students/student-financial-services/additional-scholarships/",
    "srcKind": "program",
-   "checked": "2026-12-21",
+   "checked": "2026-12-22",
    "about": "College of Agriculture and Natural Resources award.",
    "note": "For structural entomology.",
    "active": true,
    "id": "delaware-pest-control-association-dale-f-bray-scholarship",
    "state": "waiting",
    "proof": "The form still opens, but the file dates from 2021. Email anr-academics@udel.edu to confirm it is current.",
-   "niche": false
+   "niche": false,
+   "misses": 0
   },
   {
    "name": "Alfred I. DuPont Nursing Scholars Fund",
@@ -1005,7 +1031,7 @@
    "fields": [
     "nursing"
    ],
-   "gpa": 3.0,
+   "gpa": 3,
    "cit": [],
    "need": false,
    "conds": [],
@@ -1023,7 +1049,7 @@
    "url": "https://www.udel.edu/academics/colleges/chs/departments/son/student-resources/scholarships/",
    "source": "https://www.udel.edu/students/student-financial-services/additional-scholarships/",
    "srcKind": "program",
-   "checked": "2026-12-21",
+   "checked": "2026-12-22",
    "about": "School of Nursing award. Applications were closed when checked.",
    "note": "",
    "active": true,
@@ -1033,7 +1059,8 @@
    "niche": false,
    "check": {
     "anchor": "Alfred I. DuPont"
-   }
+   },
+   "misses": 0
   },
   {
    "name": "Barton B. Rinehart Fellowship",
@@ -1050,7 +1077,7 @@
    "fields": [
     "nursing"
    ],
-   "gpa": 3.0,
+   "gpa": 3,
    "cit": [],
    "need": false,
    "conds": [],
@@ -1064,7 +1091,7 @@
    "url": "https://www.udel.edu/academics/colleges/chs/departments/son/student-resources/scholarships/",
    "source": "https://www.udel.edu/students/student-financial-services/additional-scholarships/",
    "srcKind": "program",
-   "checked": "2026-12-21",
+   "checked": "2026-12-22",
    "about": "School of Nursing award. Applications were closed when checked.",
    "note": "",
    "active": true,
@@ -1074,7 +1101,8 @@
    "niche": false,
    "check": {
     "anchor": "Barton B. Rinehart"
-   }
+   },
+   "misses": 0
   },
   {
    "name": "Dr. Jeanne K. Buxbaum Scholarship",
@@ -1087,7 +1115,7 @@
    "fields": [
     "nursing"
    ],
-   "gpa": 3.0,
+   "gpa": 3,
    "cit": [],
    "need": false,
    "conds": [
@@ -1111,7 +1139,7 @@
    "url": "https://www.udel.edu/academics/colleges/chs/departments/son/student-resources/scholarships/",
    "source": "https://www.udel.edu/students/student-financial-services/additional-scholarships/",
    "srcKind": "program",
-   "checked": "2026-12-21",
+   "checked": "2026-12-22",
    "about": "School of Nursing award. Applications were closed when checked.",
    "note": "Full-time enrollment required.",
    "active": true,
@@ -1121,7 +1149,8 @@
    "niche": false,
    "check": {
     "anchor": "Buxbaum"
-   }
+   },
+   "misses": 0
   },
   {
    "name": "Linda Brinton Harra Scholarship",
@@ -1134,7 +1163,7 @@
    "fields": [
     "nursing"
    ],
-   "gpa": 3.0,
+   "gpa": 3,
    "cit": [],
    "need": false,
    "conds": [],
@@ -1148,7 +1177,7 @@
    "url": "https://www.udel.edu/academics/colleges/chs/departments/son/student-resources/scholarships/",
    "source": "https://www.udel.edu/students/student-financial-services/additional-scholarships/",
    "srcKind": "program",
-   "checked": "2026-12-21",
+   "checked": "2026-12-22",
    "about": "School of Nursing award. Applications were closed when checked.",
    "note": "For accelerated, RN to BSN/MSN, or nurse practitioner students.",
    "active": true,
@@ -1158,7 +1187,8 @@
    "niche": false,
    "check": {
     "anchor": "Linda Brinton Harra"
-   }
+   },
+   "misses": 0
   },
   {
    "name": "Schultz Scholarship",
@@ -1176,7 +1206,7 @@
    "fields": [
     "nursing"
    ],
-   "gpa": 3.0,
+   "gpa": 3,
    "cit": [],
    "need": false,
    "conds": [
@@ -1195,7 +1225,7 @@
    "url": "https://www.udel.edu/academics/colleges/chs/departments/son/student-resources/scholarships/",
    "source": "https://www.udel.edu/students/student-financial-services/additional-scholarships/",
    "srcKind": "program",
-   "checked": "2026-12-21",
+   "checked": "2026-12-22",
    "about": "School of Nursing award. Applications were closed when checked.",
    "note": "",
    "active": true,
@@ -1205,7 +1235,8 @@
    "niche": true,
    "check": {
     "anchor": "Schultz"
-   }
+   },
+   "misses": 0
   },
   {
    "name": "African Violet Scholarship",
@@ -1216,7 +1247,7 @@
    "school": "udel",
    "levels": [],
    "fields": [],
-   "gpa": 2.0,
+   "gpa": 2,
    "cit": [],
    "need": true,
    "conds": [
@@ -1235,14 +1266,15 @@
    "url": "https://www.udel.edu/students/student-financial-services/additional-scholarships/",
    "source": "https://www.udel.edu/students/student-financial-services/additional-scholarships/",
    "srcKind": "program",
-   "checked": "2026-12-21",
+   "checked": "2026-12-22",
    "about": "UD donor scholarship with its own criteria.",
    "note": "Any undergraduate may be considered if no member qualifies.",
    "active": true,
    "id": "african-violet-scholarship",
    "state": "waiting",
    "proof": "UD's page works, but no 2027 dates are posted.",
-   "niche": true
+   "niche": true,
+   "misses": 0
   },
   {
    "name": "Clarice E. Wolf Education Scholarship",
@@ -1260,7 +1292,7 @@
    "fields": [
     "education"
    ],
-   "gpa": 2.0,
+   "gpa": 2,
    "cit": [],
    "need": true,
    "conds": [
@@ -1283,14 +1315,15 @@
    "url": "https://www.udel.edu/students/student-financial-services/additional-scholarships/",
    "source": "https://www.udel.edu/students/student-financial-services/additional-scholarships/",
    "srcKind": "program",
-   "checked": "2026-12-21",
+   "checked": "2026-12-22",
    "about": "UD donor scholarship with its own criteria.",
    "note": "",
    "active": true,
    "id": "clarice-e-wolf-education-scholarship",
    "state": "waiting",
    "proof": "UD's page works, but no 2027 dates are posted.",
-   "niche": true
+   "niche": true,
+   "misses": 0
   },
   {
    "name": "Crowe Family Scholarship",
@@ -1308,7 +1341,7 @@
    "fields": [
     "cs"
    ],
-   "gpa": 2.0,
+   "gpa": 2,
    "cit": [],
    "need": false,
    "conds": [],
@@ -1324,14 +1357,15 @@
    "url": "https://www.udel.edu/students/student-financial-services/additional-scholarships/",
    "source": "https://www.udel.edu/students/student-financial-services/additional-scholarships/",
    "srcKind": "program",
-   "checked": "2026-12-21",
+   "checked": "2026-12-22",
    "about": "UD donor scholarship with its own criteria.",
    "note": "",
    "active": true,
    "id": "crowe-family-scholarship",
    "state": "waiting",
    "proof": "UD's page works, but no 2027 dates are posted.",
-   "niche": false
+   "niche": false,
+   "misses": 0
   },
   {
    "name": "David G. Butler Residence Hall Leadership Scholarship",
@@ -1346,7 +1380,7 @@
     "sr"
    ],
    "fields": [],
-   "gpa": 2.0,
+   "gpa": 2,
    "cit": [],
    "need": false,
    "conds": [
@@ -1365,14 +1399,15 @@
    "url": "https://www.udel.edu/students/student-financial-services/additional-scholarships/",
    "source": "https://www.udel.edu/students/student-financial-services/additional-scholarships/",
    "srcKind": "program",
-   "checked": "2026-12-21",
+   "checked": "2026-12-22",
    "about": "UD donor scholarship with its own criteria.",
    "note": "",
    "active": true,
    "id": "david-g-butler-residence-hall-leadership-scholarship",
    "state": "waiting",
    "proof": "UD's page works, but no 2027 dates are posted.",
-   "niche": false
+   "niche": false,
+   "misses": 0
   },
   {
    "name": "Elmer E. Deaver Foundation Scholarship",
@@ -1383,7 +1418,7 @@
    "school": "udel",
    "levels": [],
    "fields": [],
-   "gpa": 3.0,
+   "gpa": 3,
    "cit": [],
    "need": true,
    "conds": [
@@ -1402,14 +1437,15 @@
    "url": "https://www.udel.edu/students/student-financial-services/additional-scholarships/",
    "source": "https://www.udel.edu/students/student-financial-services/additional-scholarships/",
    "srcKind": "program",
-   "checked": "2026-12-21",
+   "checked": "2026-12-22",
    "about": "UD donor scholarship with its own criteria.",
    "note": "",
    "active": true,
    "id": "elmer-e-deaver-foundation-scholarship",
    "state": "waiting",
    "proof": "UD's page works, but no 2027 dates are posted.",
-   "niche": true
+   "niche": true,
+   "misses": 0
   },
   {
    "name": "Eppig Family Scholarship",
@@ -1423,7 +1459,7 @@
     "jr"
    ],
    "fields": [],
-   "gpa": 2.0,
+   "gpa": 2,
    "cit": [],
    "need": false,
    "conds": [
@@ -1442,14 +1478,15 @@
    "url": "https://www.udel.edu/students/student-financial-services/additional-scholarships/",
    "source": "https://www.udel.edu/students/student-financial-services/additional-scholarships/",
    "srcKind": "program",
-   "checked": "2026-12-21",
+   "checked": "2026-12-22",
    "about": "UD donor scholarship with its own criteria.",
    "note": "",
    "active": true,
    "id": "eppig-family-scholarship",
    "state": "waiting",
    "proof": "UD's page works, but no 2027 dates are posted.",
-   "niche": true
+   "niche": true,
+   "misses": 0
   },
   {
    "name": "Evergreen Scholarship",
@@ -1460,7 +1497,7 @@
    "school": "udel",
    "levels": [],
    "fields": [],
-   "gpa": 3.0,
+   "gpa": 3,
    "cit": [],
    "need": true,
    "conds": [
@@ -1479,14 +1516,15 @@
    "url": "https://www.udel.edu/students/student-financial-services/additional-scholarships/",
    "source": "https://www.udel.edu/students/student-financial-services/additional-scholarships/",
    "srcKind": "program",
-   "checked": "2026-12-21",
+   "checked": "2026-12-22",
    "about": "UD donor scholarship with its own criteria.",
    "note": "",
    "active": true,
    "id": "evergreen-scholarship",
    "state": "waiting",
    "proof": "UD's page works, but no 2027 dates are posted.",
-   "niche": false
+   "niche": false,
+   "misses": 0
   },
   {
    "name": "Fine Family Scholarship",
@@ -1504,7 +1542,7 @@
    "fields": [
     "education"
    ],
-   "gpa": 3.0,
+   "gpa": 3,
    "cit": [],
    "need": true,
    "conds": [
@@ -1527,14 +1565,15 @@
    "url": "https://www.udel.edu/students/student-financial-services/additional-scholarships/",
    "source": "https://www.udel.edu/students/student-financial-services/additional-scholarships/",
    "srcKind": "program",
-   "checked": "2026-12-21",
+   "checked": "2026-12-22",
    "about": "UD donor scholarship with its own criteria.",
    "note": "Renewable.",
    "active": true,
    "id": "fine-family-scholarship",
    "state": "waiting",
    "proof": "UD's page works, but no 2027 dates are posted.",
-   "niche": true
+   "niche": true,
+   "misses": 0
   },
   {
    "name": "Gene L. and George T. Singley Jr. '47 Mechanical Engineering Scholarship",
@@ -1547,7 +1586,7 @@
    "fields": [
     "meche"
    ],
-   "gpa": 3.0,
+   "gpa": 3,
    "cit": [
     "us",
     "pr"
@@ -1569,14 +1608,15 @@
    "url": "https://www.udel.edu/students/student-financial-services/additional-scholarships/",
    "source": "https://www.udel.edu/students/student-financial-services/additional-scholarships/",
    "srcKind": "program",
-   "checked": "2026-12-21",
+   "checked": "2026-12-22",
    "about": "UD donor scholarship with its own criteria.",
    "note": "",
    "active": true,
    "id": "gene-l-and-george-t-singley-jr-47-mechanical-engineering-sch",
    "state": "waiting",
    "proof": "UD's page works, but no 2027 dates are posted.",
-   "niche": true
+   "niche": true,
+   "misses": 0
   },
   {
    "name": "Gerard J. Frenze Scholarship",
@@ -1587,7 +1627,7 @@
    "school": "udel",
    "levels": [],
    "fields": [],
-   "gpa": 2.0,
+   "gpa": 2,
    "cit": [],
    "need": false,
    "conds": [],
@@ -1603,14 +1643,15 @@
    "url": "https://www.udel.edu/students/student-financial-services/additional-scholarships/",
    "source": "https://www.udel.edu/students/student-financial-services/additional-scholarships/",
    "srcKind": "program",
-   "checked": "2026-12-21",
+   "checked": "2026-12-22",
    "about": "UD donor scholarship with its own criteria.",
    "note": "",
    "active": true,
    "id": "gerard-j-frenze-scholarship",
    "state": "waiting",
    "proof": "UD's page works, but no 2027 dates are posted.",
-   "niche": false
+   "niche": false,
+   "misses": 0
   },
   {
    "name": "Gregory R. Baker '83 Scholarship Fund",
@@ -1626,7 +1667,7 @@
     "sr"
    ],
    "fields": [],
-   "gpa": 2.0,
+   "gpa": 2,
    "cit": [],
    "need": true,
    "conds": [
@@ -1649,14 +1690,15 @@
    "url": "https://www.udel.edu/students/student-financial-services/additional-scholarships/",
    "source": "https://www.udel.edu/students/student-financial-services/additional-scholarships/",
    "srcKind": "program",
-   "checked": "2026-12-21",
+   "checked": "2026-12-22",
    "about": "UD donor scholarship with its own criteria.",
    "note": "",
    "active": true,
    "id": "gregory-r-baker-83-scholarship-fund",
    "state": "waiting",
    "proof": "UD's page works, but no 2027 dates are posted.",
-   "niche": true
+   "niche": true,
+   "misses": 0
   },
   {
    "name": "Harker Family Scholarship",
@@ -1675,7 +1717,7 @@
     "business",
     "engineering"
    ],
-   "gpa": 2.0,
+   "gpa": 2,
    "cit": [],
    "need": false,
    "conds": [
@@ -1694,14 +1736,15 @@
    "url": "https://www.udel.edu/students/student-financial-services/additional-scholarships/",
    "source": "https://www.udel.edu/students/student-financial-services/additional-scholarships/",
    "srcKind": "program",
-   "checked": "2026-12-21",
+   "checked": "2026-12-22",
    "about": "UD donor scholarship with its own criteria.",
    "note": "",
    "active": true,
    "id": "harker-family-scholarship",
    "state": "waiting",
    "proof": "UD's page works, but no 2027 dates are posted.",
-   "niche": false
+   "niche": false,
+   "misses": 0
   },
   {
    "name": "Jacobsen Scholarship",
@@ -1723,7 +1766,7 @@
     "physical",
     "math"
    ],
-   "gpa": 2.0,
+   "gpa": 2,
    "cit": [],
    "need": false,
    "conds": [
@@ -1742,14 +1785,15 @@
    "url": "https://www.udel.edu/students/student-financial-services/additional-scholarships/",
    "source": "https://www.udel.edu/students/student-financial-services/additional-scholarships/",
    "srcKind": "program",
-   "checked": "2026-12-21",
+   "checked": "2026-12-22",
    "about": "UD donor scholarship with its own criteria.",
    "note": "For College of Arts and Sciences students.",
    "active": true,
    "id": "jacobsen-scholarship",
    "state": "waiting",
    "proof": "UD's page works, but no 2027 dates are posted.",
-   "niche": false
+   "niche": false,
+   "misses": 0
   },
   {
    "name": "Jon Marc Finamore '11 Scholarship",
@@ -1765,7 +1809,7 @@
     "sr"
    ],
    "fields": [],
-   "gpa": 2.0,
+   "gpa": 2,
    "cit": [],
    "need": true,
    "conds": [
@@ -1784,14 +1828,15 @@
    "url": "https://www.udel.edu/students/student-financial-services/additional-scholarships/",
    "source": "https://www.udel.edu/students/student-financial-services/additional-scholarships/",
    "srcKind": "program",
-   "checked": "2026-12-21",
+   "checked": "2026-12-22",
    "about": "UD donor scholarship with its own criteria.",
    "note": "",
    "active": true,
    "id": "jon-marc-finamore-11-scholarship",
    "state": "waiting",
    "proof": "UD's page works, but no 2027 dates are posted.",
-   "niche": false
+   "niche": false,
+   "misses": 0
   },
   {
    "name": "Kappa Alpha Psi Scholarship",
@@ -1802,7 +1847,7 @@
    "school": "udel",
    "levels": [],
    "fields": [],
-   "gpa": 2.0,
+   "gpa": 2,
    "cit": [],
    "need": false,
    "conds": [
@@ -1821,14 +1866,15 @@
    "url": "https://www.udel.edu/students/student-financial-services/additional-scholarships/",
    "source": "https://www.udel.edu/students/student-financial-services/additional-scholarships/",
    "srcKind": "program",
-   "checked": "2026-12-21",
+   "checked": "2026-12-22",
    "about": "UD donor scholarship with its own criteria.",
    "note": "",
    "active": true,
    "id": "kappa-alpha-psi-scholarship",
    "state": "waiting",
    "proof": "UD's page works, but no 2027 dates are posted.",
-   "niche": true
+   "niche": true,
+   "misses": 0
   },
   {
    "name": "Kappa Delta Rho Scholarship",
@@ -1841,7 +1887,7 @@
     "so"
    ],
    "fields": [],
-   "gpa": 3.0,
+   "gpa": 3,
    "cit": [],
    "need": true,
    "conds": [
@@ -1860,14 +1906,15 @@
    "url": "https://www.udel.edu/students/student-financial-services/additional-scholarships/",
    "source": "https://www.udel.edu/students/student-financial-services/additional-scholarships/",
    "srcKind": "program",
-   "checked": "2026-12-21",
+   "checked": "2026-12-22",
    "about": "UD donor scholarship with its own criteria.",
    "note": "Not renewable.",
    "active": true,
    "id": "kappa-delta-rho-scholarship",
    "state": "waiting",
    "proof": "UD's page works, but no 2027 dates are posted.",
-   "niche": true
+   "niche": true,
+   "misses": 0
   },
   {
    "name": "Louis J. Capano Sr. Scholarship",
@@ -1878,7 +1925,7 @@
    "school": "udel",
    "levels": [],
    "fields": [],
-   "gpa": 3.0,
+   "gpa": 3,
    "cit": [],
    "need": false,
    "conds": [
@@ -1901,14 +1948,15 @@
    "url": "https://www.udel.edu/students/student-financial-services/additional-scholarships/",
    "source": "https://www.udel.edu/students/student-financial-services/additional-scholarships/",
    "srcKind": "program",
-   "checked": "2026-12-21",
+   "checked": "2026-12-22",
    "about": "UD donor scholarship with its own criteria.",
    "note": "",
    "active": true,
    "id": "louis-j-capano-sr-scholarship",
    "state": "waiting",
    "proof": "UD's page works, but no 2027 dates are posted.",
-   "niche": true
+   "niche": true,
+   "misses": 0
   },
   {
    "name": "Men's Rugby Club Scholarship in Memory of Stephen McGowan",
@@ -1940,14 +1988,15 @@
    "url": "https://www.udel.edu/students/student-financial-services/additional-scholarships/",
    "source": "https://www.udel.edu/students/student-financial-services/additional-scholarships/",
    "srcKind": "program",
-   "checked": "2026-12-21",
+   "checked": "2026-12-22",
    "about": "UD donor scholarship with its own criteria.",
    "note": "",
    "active": true,
    "id": "mens-rugby-club-scholarship-in-memory-of-stephen-mcgowan",
    "state": "waiting",
    "proof": "UD's page works, but no 2027 dates are posted.",
-   "niche": true
+   "niche": true,
+   "misses": 0
   },
   {
    "name": "Michael Lee Scholarship",
@@ -1974,14 +2023,15 @@
    "url": "https://www.udel.edu/students/student-financial-services/additional-scholarships/",
    "source": "https://www.udel.edu/students/student-financial-services/additional-scholarships/",
    "srcKind": "program",
-   "checked": "2026-12-21",
+   "checked": "2026-12-22",
    "about": "UD donor scholarship with its own criteria.",
    "note": "",
    "active": true,
    "id": "michael-lee-scholarship",
    "state": "waiting",
    "proof": "UD's page works, but no 2027 dates are posted.",
-   "niche": false
+   "niche": false,
+   "misses": 0
   },
   {
    "name": "Milton L. Draper '22 Student-Alumni Relations Scholarship",
@@ -1992,7 +2042,7 @@
    "school": "udel",
    "levels": [],
    "fields": [],
-   "gpa": 2.0,
+   "gpa": 2,
    "cit": [],
    "need": false,
    "conds": [
@@ -2011,14 +2061,15 @@
    "url": "https://www.udel.edu/students/student-financial-services/additional-scholarships/",
    "source": "https://www.udel.edu/students/student-financial-services/additional-scholarships/",
    "srcKind": "program",
-   "checked": "2026-12-21",
+   "checked": "2026-12-22",
    "about": "UD donor scholarship with its own criteria.",
    "note": "",
    "active": true,
    "id": "milton-l-draper-22-student-alumni-relations-scholarship",
    "state": "waiting",
    "proof": "UD's page works, but no 2027 dates are posted.",
-   "niche": true
+   "niche": true,
+   "misses": 0
   },
   {
    "name": "Naudain Scholarship",
@@ -2031,7 +2082,7 @@
    "fields": [
     "arts"
    ],
-   "gpa": 2.0,
+   "gpa": 2,
    "cit": [],
    "need": true,
    "conds": [],
@@ -2045,14 +2096,15 @@
    "url": "https://www.udel.edu/students/student-financial-services/additional-scholarships/",
    "source": "https://www.udel.edu/students/student-financial-services/additional-scholarships/",
    "srcKind": "program",
-   "checked": "2026-12-21",
+   "checked": "2026-12-22",
    "about": "UD donor scholarship with its own criteria.",
    "note": "For art, music or theater. Not renewable.",
    "active": true,
    "id": "naudain-scholarship",
    "state": "waiting",
    "proof": "UD's page works, but no 2027 dates are posted.",
-   "niche": false
+   "niche": false,
+   "misses": 0
   },
   {
    "name": "Paul and Gloria Fine Family Scholarship",
@@ -2070,7 +2122,7 @@
    "fields": [
     "education"
    ],
-   "gpa": 3.0,
+   "gpa": 3,
    "cit": [],
    "need": true,
    "conds": [
@@ -2093,14 +2145,15 @@
    "url": "https://www.udel.edu/students/student-financial-services/additional-scholarships/",
    "source": "https://www.udel.edu/students/student-financial-services/additional-scholarships/",
    "srcKind": "program",
-   "checked": "2026-12-21",
+   "checked": "2026-12-22",
    "about": "UD donor scholarship with its own criteria.",
    "note": "Not renewable.",
    "active": true,
    "id": "paul-and-gloria-fine-family-scholarship",
    "state": "waiting",
    "proof": "UD's page works, but no 2027 dates are posted.",
-   "niche": true
+   "niche": true,
+   "misses": 0
   },
   {
    "name": "Pyeritz Family Scholarship",
@@ -2116,7 +2169,7 @@
     "physical",
     "life"
    ],
-   "gpa": 2.0,
+   "gpa": 2,
    "cit": [],
    "need": true,
    "conds": [
@@ -2135,14 +2188,15 @@
    "url": "https://www.udel.edu/students/student-financial-services/additional-scholarships/",
    "source": "https://www.udel.edu/students/student-financial-services/additional-scholarships/",
    "srcKind": "program",
-   "checked": "2026-12-21",
+   "checked": "2026-12-22",
    "about": "UD donor scholarship with its own criteria.",
    "note": "For incoming first-year chemistry, biology or biochemistry students.",
    "active": true,
    "id": "pyeritz-family-scholarship",
    "state": "waiting",
    "proof": "UD's page works, but no 2027 dates are posted.",
-   "niche": false
+   "niche": false,
+   "misses": 0
   },
   {
    "name": "Ricky Barbour Memorial Scholarship",
@@ -2155,7 +2209,7 @@
     "jr"
    ],
    "fields": [],
-   "gpa": 2.0,
+   "gpa": 2,
    "cit": [],
    "need": false,
    "conds": [
@@ -2178,14 +2232,15 @@
    "url": "https://www.udel.edu/students/student-financial-services/additional-scholarships/",
    "source": "https://www.udel.edu/students/student-financial-services/additional-scholarships/",
    "srcKind": "program",
-   "checked": "2026-12-21",
+   "checked": "2026-12-22",
    "about": "UD donor scholarship with its own criteria.",
    "note": "Other extracurriculars also count.",
    "active": true,
    "id": "ricky-barbour-memorial-scholarship",
    "state": "waiting",
    "proof": "UD's page works, but no 2027 dates are posted.",
-   "niche": false
+   "niche": false,
+   "misses": 0
   },
   {
    "name": "Schimmel Memorial Scholarship",
@@ -2196,7 +2251,7 @@
    "school": "udel",
    "levels": [],
    "fields": [],
-   "gpa": 2.0,
+   "gpa": 2,
    "cit": [],
    "need": false,
    "conds": [
@@ -2215,14 +2270,15 @@
    "url": "https://www.udel.edu/students/student-financial-services/additional-scholarships/",
    "source": "https://www.udel.edu/students/student-financial-services/additional-scholarships/",
    "srcKind": "program",
-   "checked": "2026-12-21",
+   "checked": "2026-12-22",
    "about": "UD donor scholarship with its own criteria.",
    "note": "",
    "active": true,
    "id": "schimmel-memorial-scholarship",
    "state": "waiting",
    "proof": "UD's page works, but no 2027 dates are posted.",
-   "niche": true
+   "niche": true,
+   "misses": 0
   },
   {
    "name": "Sheetz Family Scholarship",
@@ -2238,7 +2294,7 @@
     "sr"
    ],
    "fields": [],
-   "gpa": 2.0,
+   "gpa": 2,
    "cit": [],
    "need": true,
    "conds": [],
@@ -2252,14 +2308,15 @@
    "url": "https://www.udel.edu/students/student-financial-services/additional-scholarships/",
    "source": "https://www.udel.edu/students/student-financial-services/additional-scholarships/",
    "srcKind": "program",
-   "checked": "2026-12-21",
+   "checked": "2026-12-22",
    "about": "UD donor scholarship with its own criteria.",
    "note": "",
    "active": true,
    "id": "sheetz-family-scholarship",
    "state": "waiting",
    "proof": "UD's page works, but no 2027 dates are posted.",
-   "niche": false
+   "niche": false,
+   "misses": 0
   },
   {
    "name": "William and Marie Cotty Engineering Scholarship",
@@ -2272,7 +2329,7 @@
    "fields": [
     "engineering"
    ],
-   "gpa": 2.0,
+   "gpa": 2,
    "cit": [],
    "need": false,
    "conds": [
@@ -2291,14 +2348,15 @@
    "url": "https://www.udel.edu/students/student-financial-services/additional-scholarships/",
    "source": "https://www.udel.edu/students/student-financial-services/additional-scholarships/",
    "srcKind": "program",
-   "checked": "2026-12-21",
+   "checked": "2026-12-22",
    "about": "UD donor scholarship with its own criteria.",
    "note": "",
    "active": true,
    "id": "william-and-marie-cotty-engineering-scholarship",
    "state": "waiting",
    "proof": "UD's page works, but no 2027 dates are posted.",
-   "niche": true
+   "niche": true,
+   "misses": 0
   },
   {
    "name": "Wilmington Trust Endowed Scholarship",
@@ -2333,14 +2391,15 @@
    "url": "https://www.udel.edu/students/student-financial-services/additional-scholarships/",
    "source": "https://www.udel.edu/students/student-financial-services/additional-scholarships/",
    "srcKind": "program",
-   "checked": "2026-12-21",
+   "checked": "2026-12-22",
    "about": "UD donor scholarship with its own criteria.",
    "note": "",
    "active": true,
    "id": "wilmington-trust-endowed-scholarship",
    "state": "waiting",
    "proof": "UD's page works, but no 2027 dates are posted.",
-   "niche": true
+   "niche": true,
+   "misses": 0
   },
   {
    "name": "UD endowed donor scholarships (via FAFSA)",
@@ -2371,7 +2430,7 @@
    "url": "https://www.udel.edu/content/udel/en/students/student-financial-services/undergraduate",
    "source": "https://www.udel.edu/content/udel/en/students/student-financial-services/undergraduate",
    "srcKind": "program",
-   "checked": "2026-12-21",
+   "checked": "2026-12-22",
    "about": "Returning undergraduates who file the FAFSA are considered automatically. No separate form.",
    "note": "",
    "active": true,
@@ -2381,7 +2440,8 @@
    "niche": false,
    "check": {
     "keep": "20\\d\\d-20\\d\\d FAFSA"
-   }
+   },
+   "misses": 0
   },
   {
    "name": "Blue Hen Success Grant",
@@ -2416,7 +2476,8 @@
    "id": "blue-hen-success-grant",
    "state": "waiting",
    "proof": "The page now needs a UD sign-in, so I could not confirm it.",
-   "niche": false
+   "niche": false,
+   "misses": 1
   },
   {
    "name": "Doctoral Fellowship for Excellence",
@@ -2444,7 +2505,7 @@
    "url": "https://delaware.ca1.qualtrics.com/jfe/form/SV_aXWMvuIvmZvJv5s",
    "source": "https://www.udel.edu/academics/colleges/grad/current-students/funding/",
    "srcKind": "program",
-   "checked": "2026-12-21",
+   "checked": "2026-12-22",
    "about": "One-year award, renewable once, for scholarship, teaching or service. Your program nominates you.",
    "note": "",
    "active": true,
@@ -2455,7 +2516,8 @@
    "check": {
     "anywhere": true,
     "url": "https://www.udel.edu/academics/colleges/grad/current-students/funding/"
-   }
+   },
+   "misses": 0
   },
   {
    "name": "Summer Doctoral Fellowship",
@@ -2483,7 +2545,7 @@
    "url": "https://www.udel.edu/academics/colleges/grad/current-students/funding/",
    "source": "https://www.udel.edu/academics/colleges/grad/current-students/funding/",
    "srcKind": "program",
-   "checked": "2026-12-21",
+   "checked": "2026-12-22",
    "about": "Summer support for doctoral students with little or no summer 2027 funding.",
    "note": "",
    "active": true,
@@ -2494,7 +2556,8 @@
    "check": {
     "anywhere": true,
     "url": "https://www.udel.edu/academics/colleges/grad/current-students/funding/"
-   }
+   },
+   "misses": 0
   },
   {
    "name": "Unidel Distinguished Graduate Scholar Award",
@@ -2528,7 +2591,7 @@
    "url": "https://delaware.ca1.qualtrics.com/jfe/form/SV_3sbiqizHfMu6Gto",
    "source": "https://www.udel.edu/academics/colleges/grad/current-students/funding/",
    "srcKind": "program",
-   "checked": "2026-12-21",
+   "checked": "2026-12-22",
    "about": "Recruitment award for newly admitted doctoral students from diverse backgrounds. UD nominates.",
    "note": "",
    "active": true,
@@ -2539,7 +2602,8 @@
    "check": {
     "anywhere": true,
     "url": "https://www.udel.edu/academics/colleges/grad/current-students/funding/"
-   }
+   },
+   "misses": 0
   },
   {
    "name": "University Graduate Scholar Award",
@@ -2577,7 +2641,7 @@
    "url": "https://delaware.ca1.qualtrics.com/jfe/form/SV_dhBP1U7AhctJSbc",
    "source": "https://www.udel.edu/academics/colleges/grad/current-students/funding/",
    "srcKind": "program",
-   "checked": "2026-12-21",
+   "checked": "2026-12-22",
    "about": "For high-achieving students who overcame barriers. UD nominates.",
    "note": "",
    "active": true,
@@ -2588,7 +2652,8 @@
    "check": {
     "anywhere": true,
     "url": "https://www.udel.edu/academics/colleges/grad/current-students/funding/"
-   }
+   },
+   "misses": 0
   },
   {
    "name": "Allan P. Colburn Doctoral Dissertation Award",
@@ -2713,7 +2778,8 @@
    "id": "ud-graduate-student-travel-award",
    "state": "current",
    "proof": "The page is active, with December 2026 award posts.",
-   "niche": false
+   "niche": false,
+   "misses": 1
   },
   {
    "name": "Center for Plastics Innovation summer research",
@@ -2747,14 +2813,15 @@
    "url": "https://cpi.udel.edu/research-undergraduate-2/",
    "source": "https://cpi.udel.edu/research-undergraduate-2/",
    "srcKind": "program",
-   "checked": "2026-12-21",
+   "checked": "2026-12-22",
    "about": "Ten full-time weeks on polymers, catalysis, enzyme engineering or data science.",
    "note": "",
    "active": true,
    "id": "center-for-plastics-innovation-summer-research",
    "state": "current",
    "proof": "The page says 2027 applications are open.",
-   "niche": false
+   "niche": false,
+   "misses": 0
   },
   {
    "name": "Center for Composite Materials summer research",
@@ -2785,14 +2852,15 @@
    "url": "https://engr.udel.edu/research/undergraduate-research/",
    "source": "https://engr.udel.edu/research/undergraduate-research/",
    "srcKind": "program",
-   "checked": "2026-12-21",
+   "checked": "2026-12-22",
    "about": "Twelve full-time weeks, with a chance to continue year-round.",
    "note": "",
    "active": true,
    "id": "center-for-composite-materials-summer-research",
    "state": "waiting",
    "proof": "The page lists April 30 but no year.",
-   "niche": false
+   "niche": false,
+   "misses": 0
   },
   {
    "name": "Marine Sciences Summer REU",
@@ -2831,14 +2899,15 @@
    "url": "https://www.udel.edu/academics/colleges/ceoe/research/marine-sciences-summer-program/",
    "source": "https://www.udel.edu/academics/colleges/ceoe/research/marine-sciences-summer-program/",
    "srcKind": "program",
-   "checked": "2026-12-21",
+   "checked": "2026-12-22",
    "about": "Ten weeks in Lewes, June 7 to August 13, 2027.",
    "note": "",
    "active": true,
    "id": "marine-sciences-summer-reu",
    "state": "current",
    "proof": "The page lists the summer 2027 program and this deadline.",
-   "niche": false
+   "niche": false,
+   "misses": 0
   },
   {
    "name": "CHARM materials science REU",
@@ -2854,7 +2923,7 @@
    "fields": [
     "stem"
    ],
-   "gpa": 3.0,
+   "gpa": 3,
    "cit": [
     "us",
     "pr"
@@ -2871,14 +2940,15 @@
    "url": "https://mrsec.udel.edu/undergraduate-education-and-outreach/reu/",
    "source": "https://mrsec.udel.edu/undergraduate-education-and-outreach/reu/",
    "srcKind": "program",
-   "checked": "2026-12-21",
+   "checked": "2026-12-22",
    "about": "Summer research on soft and hard materials, experimental or computational.",
    "note": "",
    "active": true,
    "id": "charm-materials-science-reu",
    "state": "waiting",
    "proof": "The page still shows summer 2026, which is closed.",
-   "niche": false
+   "niche": false,
+   "misses": 0
   },
   {
    "name": "UD Summer Scholars",
@@ -2907,14 +2977,15 @@
    "url": "https://www.urp.udel.edu/summer-programs/summer-scholars/",
    "source": "https://www.urp.udel.edu/summer-programs/",
    "srcKind": "program",
-   "checked": "2026-12-21",
+   "checked": "2026-12-22",
    "about": "Ten full-time weeks of research with a UD faculty mentor.",
    "note": "",
    "active": true,
    "id": "ud-summer-scholars",
    "state": "waiting",
    "proof": "The page still links to the 2026 calendar.",
-   "niche": false
+   "niche": false,
+   "misses": 0
   },
   {
    "name": "UD Summer Fellows",
@@ -2943,14 +3014,15 @@
    "url": "https://www.urp.udel.edu/summer-fellows/",
    "source": "https://www.urp.udel.edu/summer-fellows/",
    "srcKind": "program",
-   "checked": "2026-12-21",
+   "checked": "2026-12-22",
    "about": "Shorter, flexible summer research that can sit beside classes or a job.",
    "note": "Cannot be combined with other UD-funded summer research.",
    "active": true,
    "id": "ud-summer-fellows",
    "state": "waiting",
    "proof": "The page still links to the 2026 calendar.",
-   "niche": false
+   "niche": false,
+   "misses": 0
   },
   {
    "name": "Delaware INBRE summer research",
@@ -2989,14 +3061,15 @@
    "url": "https://de-inbre.org/dissp/",
    "source": "https://de-inbre.org/dissp/",
    "srcKind": "program",
-   "checked": "2026-12-21",
+   "checked": "2026-12-22",
    "about": "Summer research program listed by UD's Undergraduate Research Program.",
    "note": "",
    "active": true,
    "id": "delaware-inbre-summer-research",
    "state": "current",
    "proof": "The page lists the summer 2027 dates.",
-   "niche": false
+   "niche": false,
+   "misses": 0
   },
   {
    "name": "DOE Computational Science Graduate Fellowship",
@@ -3042,14 +3115,15 @@
    "url": "https://www.krellinst.org/csgf/how-apply",
    "source": "https://www.krellinst.org/csgf/",
    "srcKind": "program",
-   "checked": "2026-12-21",
+   "checked": "2026-12-22",
    "about": "Up to four years of doctoral funding in fields that use high-performance computing.",
    "note": "",
    "active": true,
    "id": "doe-computational-science-graduate-fellowship",
    "state": "current",
    "proof": "The page gives the deadline for the 2027-28 class.",
-   "niche": false
+   "niche": false,
+   "misses": 0
   },
   {
    "name": "DOE SULI, summer 2027",
@@ -3068,7 +3142,7 @@
    "fields": [
     "stem"
    ],
-   "gpa": 3.0,
+   "gpa": 3,
    "cit": [
     "us",
     "pr"
@@ -3085,14 +3159,15 @@
    "url": "https://science.osti.gov/wdts/suli/Key-Dates",
    "source": "https://science.osti.gov/wdts/suli/Key-Dates",
    "srcKind": "program",
-   "checked": "2026-12-21",
+   "checked": "2026-12-22",
    "about": "Paid research internship at a national laboratory.",
    "note": "You need one finished semester, 6 STEM credits and 12 credits overall. Graduates have up to two years.",
    "active": true,
    "id": "doe-suli-summer-2027",
    "state": "current",
    "proof": "DOE's dates page lists summer 2027.",
-   "niche": false
+   "niche": false,
+   "misses": 0
   },
   {
    "name": "Goldwater Scholarship",
@@ -3127,7 +3202,7 @@
    "url": "https://goldwaterscholarship.gov/",
    "source": "https://goldwaterscholarship.gov/",
    "srcKind": "program",
-   "checked": "2026-12-21",
+   "checked": "2026-12-22",
    "about": "For sophomores and juniors headed for research in science, math or engineering.",
    "note": "",
    "active": true,
@@ -3138,7 +3213,8 @@
    "check": {
     "rule": "last-friday-january",
     "keep": "last friday in january"
-   }
+   },
+   "misses": 0
   },
   {
    "name": "SWE Collegiate and Graduate Scholarships",
@@ -3160,7 +3236,7 @@
     "engineering",
     "cs"
    ],
-   "gpa": 3.0,
+   "gpa": 3,
    "cit": [],
    "need": false,
    "conds": [
@@ -3179,7 +3255,7 @@
    "url": "https://swe.org/apply-for-a-swe-scholarship/",
    "source": "https://swe.org/apply-for-a-swe-scholarship/",
    "srcKind": "program",
-   "checked": "2026-12-21",
+   "checked": "2026-12-22",
    "about": "One application covers many awards. Undergraduates need an ABET-accredited program.",
    "note": "",
    "active": true,
@@ -3189,7 +3265,8 @@
    "niche": false,
    "check": {
     "keep": "deadline: february 1, 2027"
-   }
+   },
+   "misses": 0
   },
   {
    "name": "Tau Beta Pi Fellowship",
@@ -3226,14 +3303,15 @@
    "url": "https://www.tbp.org/fellowships.cfm",
    "source": "https://www.tbp.org/fellowships.cfm",
    "srcKind": "program",
-   "checked": "2026-12-21",
+   "checked": "2026-12-22",
    "about": "At least 30 awards a year for members going on to graduate study.",
    "note": "376 people applied in 2025 and 31 received one.",
    "active": true,
    "id": "tau-beta-pi-fellowship",
    "state": "waiting",
    "proof": "Tau Beta Pi's page says February 1 but still shows last year's opening date.",
-   "niche": false
+   "niche": false,
+   "misses": 0
   },
   {
    "name": "Tau Beta Pi Scholarship",
@@ -3270,14 +3348,15 @@
    "url": "https://www.tbp.org/scholarships.cfm",
    "source": "https://www.tbp.org/static/docs/ScholarInfoSheet26.pdf",
    "srcKind": "program",
-   "checked": "2026-12-21",
+   "checked": "2026-12-22",
    "about": "For members entering their senior year.",
    "note": "",
    "active": true,
    "id": "tau-beta-pi-scholarship",
    "state": "waiting",
    "proof": "The page says April 1 but still describes the 2026-27 round.",
-   "niche": false
+   "niche": false,
+   "misses": 0
   },
   {
    "name": "Othmer Scholarship Award",
@@ -3324,7 +3403,8 @@
    "id": "othmer-scholarship-award",
    "state": "closed",
    "proof": "The page shows the 2026 round, which closed June 15, 2026.",
-   "niche": false
+   "niche": false,
+   "misses": 1
   },
   {
    "name": "John J. McKetta Undergraduate Scholarship",
@@ -3366,7 +3446,8 @@
    "id": "john-j-mcketta-undergraduate-scholarship",
    "state": "closed",
    "proof": "The page shows the 2026 round, which closed June 15, 2026.",
-   "niche": false
+   "niche": false,
+   "misses": 1
   },
   {
    "name": "AIChE Minority Affairs Community scholarship",
@@ -3410,7 +3491,8 @@
    "id": "aiche-minority-affairs-community-scholarship",
    "state": "closed",
    "proof": "The page shows the 2026 round, which closed June 15, 2026.",
-   "niche": true
+   "niche": true,
+   "misses": 1
   },
   {
    "name": "Graduate Fellowships for STEM Development (GFSD)",
@@ -3447,14 +3529,15 @@
    "url": "https://stemfellowships.org/",
    "source": "https://stemfellowships.org/",
    "srcKind": "program",
-   "checked": "2026-12-21",
+   "checked": "2026-12-22",
    "about": "Graduate funding for STEM students.",
    "note": "",
    "active": true,
    "id": "graduate-fellowships-for-stem-diversity",
    "state": "current",
    "proof": "The site gives the 2027 deadline.",
-   "niche": false
+   "niche": false,
+   "misses": 0
   },
   {
    "name": "Boren Fellowship",
@@ -3491,7 +3574,7 @@
    "url": "https://www.borenawards.org/",
    "source": "https://www.borenawards.org/",
    "srcKind": "program",
-   "checked": "2026-12-21",
+   "checked": "2026-12-22",
    "about": "Language study and research abroad for graduate students, with a federal service requirement.",
    "note": "",
    "active": true,
@@ -3501,7 +3584,8 @@
    "niche": false,
    "check": {
     "anywhere": true
-   }
+   },
+   "misses": 0
   },
   {
    "name": "Boren Scholarship",
@@ -3537,7 +3621,7 @@
    "url": "https://www.borenawards.org/",
    "source": "https://www.borenawards.org/",
    "srcKind": "program",
-   "checked": "2026-12-21",
+   "checked": "2026-12-22",
    "about": "Language study abroad for undergraduates.",
    "note": "",
    "active": true,
@@ -3547,7 +3631,8 @@
    "niche": false,
    "check": {
     "anywhere": true
-   }
+   },
+   "misses": 0
   },
   {
    "name": "Truman Scholarship",
@@ -3579,14 +3664,15 @@
    "url": "https://www.truman.gov/apply/applying/important-dates",
    "source": "https://www.truman.gov/apply/applying/important-dates",
    "srcKind": "program",
-   "checked": "2026-12-21",
+   "checked": "2026-12-22",
    "about": "Graduate school support for juniors headed for public service.",
    "note": "",
    "active": true,
    "id": "truman-scholarship",
    "state": "current",
    "proof": "The dates page gives this 2027 deadline.",
-   "niche": false
+   "niche": false,
+   "misses": 0
   },
   {
    "name": "Udall Scholarship",
@@ -3619,14 +3705,15 @@
    "url": "https://www.udall.gov/OurPrograms/Scholarship/ImportantDates",
    "source": "https://www.udall.gov/OurPrograms/Scholarship/ImportantDates",
    "srcKind": "program",
-   "checked": "2026-12-21",
+   "checked": "2026-12-22",
    "about": "For sophomores and juniors committed to the environment or tribal communities.",
    "note": "",
    "active": true,
    "id": "udall-scholarship",
    "state": "current",
    "proof": "The dates page lists the 2027 round.",
-   "niche": false
+   "niche": false,
+   "misses": 0
   },
   {
    "name": "NOAA Hollings Undergraduate Scholarship",
@@ -3655,14 +3742,15 @@
    "url": "https://www.noaa.gov/office-education/hollings-scholarship",
    "source": "https://www.noaa.gov/office-education/hollings-scholarship",
    "srcKind": "program",
-   "checked": "2026-12-21",
+   "checked": "2026-12-22",
    "about": "Support and a paid NOAA internship for students in ocean, atmospheric and related sciences.",
    "note": "Confirm class year and field rules on the program site.",
    "active": true,
    "id": "noaa-hollings-undergraduate-scholarship",
    "state": "current",
    "proof": "The page says 2027 applications are open.",
-   "niche": false
+   "niche": false,
+   "misses": 0
   },
   {
    "name": "NIH Summer Internship Program",
@@ -3711,7 +3799,8 @@
    "id": "nih-summer-internship-program",
    "state": "current",
    "proof": "The page says 2027 applications are open.",
-   "niche": false
+   "niche": false,
+   "misses": 1
   },
   {
    "name": "Amgen Scholars",
@@ -3820,7 +3909,7 @@
    "url": "https://www.nsf.gov/funding/initiatives/reu/students",
    "source": "https://www.nsf.gov/funding/initiatives/reu/students",
    "srcKind": "program",
-   "checked": "2026-12-21",
+   "checked": "2026-12-22",
    "about": "Paid summer research at universities across the country.",
    "note": "",
    "active": true,
@@ -3830,7 +3919,8 @@
    "niche": false,
    "check": {
     "keep": "REU"
-   }
+   },
+   "misses": 0
   },
   {
    "name": "NSF REU Plastics, University of Rhode Island",
@@ -3864,7 +3954,7 @@
    "url": "https://web.uri.edu/plastics-reu/apply-now/",
    "source": "https://web.uri.edu/plastics-reu/apply-now/",
    "srcKind": "program",
-   "checked": "2026-12-21",
+   "checked": "2026-12-22",
    "about": "Summer research on plastics for STEM students.",
    "note": "",
    "active": true,
@@ -3874,7 +3964,8 @@
    "niche": false,
    "check": {
     "keep": "2027 program is"
-   }
+   },
+   "misses": 0
   },
   {
    "name": "Pat Tillman Scholarship",
@@ -3919,7 +4010,8 @@
    "id": "pat-tillman-scholarship",
    "state": "current",
    "proof": "The page says 2027 applications are open.",
-   "niche": true
+   "niche": true,
+   "misses": 1
   },
   {
    "name": "DAR Scholarships",
@@ -3963,7 +4055,8 @@
    "niche": false,
    "check": {
     "keep": "portal is now open"
-   }
+   },
+   "misses": 1
   },
   {
    "name": "Kosciuszko Foundation Tuition Scholarships",
@@ -4001,14 +4094,15 @@
    "url": "https://thekf.org/scholarship/tuition-scholarships/",
    "source": "https://thekf.org/scholarship/tuition-scholarships/",
    "srcKind": "program",
-   "checked": "2026-12-21",
+   "checked": "2026-12-22",
    "about": "Tuition support at U.S. schools.",
    "note": "",
    "active": true,
    "id": "kosciuszko-foundation-tuition-scholarships",
    "state": "current",
    "proof": "The page gives the 2027-28 deadline.",
-   "niche": true
+   "niche": true,
+   "misses": 0
   },
   {
    "name": "American Council of the Blind Scholarships",
@@ -4027,7 +4121,7 @@
     "phd2"
    ],
    "fields": [],
-   "gpa": 3.0,
+   "gpa": 3,
    "cit": [],
    "need": false,
    "conds": [],
@@ -4043,14 +4137,15 @@
    "url": "https://www.acb.org/scholarships",
    "source": "https://www.acb.org/scholarships",
    "srcKind": "program",
-   "checked": "2026-12-21",
+   "checked": "2026-12-22",
    "about": "For legally blind students at U.S. schools.",
    "note": "",
    "active": true,
    "id": "american-council-of-the-blind-scholarships",
    "state": "current",
    "proof": "The page gives the 2027-28 dates.",
-   "niche": false
+   "niche": false,
+   "misses": 0
   },
   {
    "name": "Erasmus Mundus joint masters",
@@ -4083,14 +4178,15 @@
    "url": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
    "source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
    "srcKind": "list",
-   "checked": "2026-12-21",
+   "checked": "2026-12-22",
    "about": "Fully funded master's degrees taught across several European countries.",
    "note": "",
    "active": true,
    "id": "erasmus-mundus-joint-masters",
    "state": "waiting",
    "proof": "The catalogue is live. Each program sets its own dates.",
-   "niche": false
+   "niche": false,
+   "misses": 0
   },
   {
    "name": "NSF Graduate Research Fellowship",
@@ -4121,14 +4217,15 @@
    "url": "https://www.nsf.gov/funding/initiatives/grfp",
    "source": "https://www.nsf.gov/funding/initiatives/grfp",
    "srcKind": "program",
-   "checked": "2026-12-21",
+   "checked": "2026-12-22",
    "about": "Three years of support for research-based master's and doctoral students.",
    "note": "Confirm year and citizenship rules on the \"Am I Eligible?\" page.",
    "active": true,
    "id": "nsf-graduate-research-fellowship",
    "state": "closed",
    "proof": "The page marks the 2027 round closed.",
-   "niche": false
+   "niche": false,
+   "misses": 0
   },
   {
    "name": "Hertz Fellowship",
@@ -4166,14 +4263,15 @@
    "url": "https://www.hertzfoundation.org/hertz-fellowship/",
    "source": "https://www.hertzfoundation.org/hertz-fellowship/",
    "srcKind": "program",
-   "checked": "2026-12-21",
+   "checked": "2026-12-22",
    "about": "Five years of doctoral funding in applied science, engineering and math.",
    "note": "",
    "active": true,
    "id": "hertz-fellowship",
    "state": "closed",
    "proof": "The round closed October 30, 2026, by fellowship office listings.",
-   "niche": false
+   "niche": false,
+   "misses": 0
   },
   {
    "name": "SMART Scholarship",
@@ -4208,14 +4306,15 @@
    "url": "https://www.smartscholarship.org/smart",
    "source": "https://www.smartscholarship.org/smart",
    "srcKind": "program",
-   "checked": "2026-12-21",
+   "checked": "2026-12-22",
    "about": "Full funding in exchange for working at a Defense Department lab after graduation.",
    "note": "Confirm citizenship and GPA rules on the program site.",
    "active": true,
    "id": "smart-scholarship",
    "state": "closed",
    "proof": "The site says applications reopen August 1, 2027.",
-   "niche": false
+   "niche": false,
+   "misses": 0
   },
   {
    "name": "NDSEG Fellowship",
@@ -4251,14 +4350,15 @@
    "url": "https://ndseg.sysplus.com/",
    "source": "https://ndseg.sysplus.com/",
    "srcKind": "program",
-   "checked": "2026-12-21",
+   "checked": "2026-12-22",
    "about": "Doctoral funding in fields of interest to the Defense Department.",
    "note": "",
    "active": true,
    "id": "ndseg-fellowship",
    "state": "closed",
    "proof": "The site lists August 3 to October 30, 2026.",
-   "niche": false
+   "niche": false,
+   "misses": 0
   },
   {
    "name": "Soros Fellowship for New Americans",
@@ -4293,14 +4393,15 @@
    "url": "https://pdsoros.org/application-process/",
    "source": "https://pdsoros.org/application-process/",
    "srcKind": "program",
-   "checked": "2026-12-21",
+   "checked": "2026-12-22",
    "about": "Two years of graduate funding for immigrants and children of immigrants.",
    "note": "",
    "active": true,
    "id": "soros-fellowship-for-new-americans",
    "state": "closed",
    "proof": "The site says the next application opens in April.",
-   "niche": false
+   "niche": false,
+   "misses": 0
   },
   {
    "name": "GEM Fellowship",
@@ -4330,14 +4431,15 @@
    "url": "https://www.gemfellowship.org/",
    "source": "https://www.gemfellowship.org/",
    "srcKind": "program",
-   "checked": "2026-12-21",
+   "checked": "2026-12-22",
    "about": "Graduate funding paired with industry internships in science and engineering.",
    "note": "",
    "active": true,
    "id": "gem-fellowship",
    "state": "closed",
    "proof": "The round closed November 13, 2026, by fellowship office listings.",
-   "niche": false
+   "niche": false,
+   "misses": 0
   },
   {
    "name": "Knight-Hennessy Scholars",
@@ -4370,14 +4472,15 @@
    "url": "https://knight-hennessy.stanford.edu/admission",
    "source": "https://knight-hennessy.stanford.edu/admission",
    "srcKind": "program",
-   "checked": "2026-12-21",
+   "checked": "2026-12-22",
    "about": "Full funding for any Stanford graduate program.",
    "note": "",
    "active": true,
    "id": "knight-hennessy-scholars",
    "state": "closed",
    "proof": "The site says the next application opens in June 2027.",
-   "niche": false
+   "niche": false,
+   "misses": 0
   },
   {
    "name": "Churchill Scholarship",
@@ -4414,14 +4517,15 @@
    "url": "https://www.churchillscholarship.org/",
    "source": "https://www.churchillscholarship.org/",
    "srcKind": "program",
-   "checked": "2026-12-21",
+   "checked": "2026-12-22",
    "about": "One-year STEM master's at Cambridge.",
    "note": "",
    "active": true,
    "id": "churchill-scholarship",
    "state": "closed",
    "proof": "The site gives a November 2, 2026 deadline.",
-   "niche": false
+   "niche": false,
+   "misses": 0
   },
   {
    "name": "Gates Cambridge Scholarship",
@@ -4447,7 +4551,7 @@
    ],
    "selfCheck": [],
    "prefer": "",
-   "deadline": "2026-10-14",
+   "deadline": "2027-01-06",
    "dlKind": "exact",
    "dlNote": "",
    "materials": [],
@@ -4455,14 +4559,15 @@
    "url": "https://www.gatescambridge.org/apply/timeline/",
    "source": "https://www.gatescambridge.org/apply/timeline/",
    "srcKind": "program",
-   "checked": "2026-12-21",
+   "checked": "2026-12-22",
    "about": "Full funding for a graduate degree at Cambridge.",
    "note": "",
    "active": true,
    "id": "gates-cambridge-scholarship",
-   "state": "closed",
-   "proof": "The timeline gives an October 14, 2026 deadline.",
-   "niche": false
+   "state": "current",
+   "proof": "The page lists 2027-01-06 as the deadline.",
+   "niche": false,
+   "misses": 0
   },
   {
    "name": "Marshall Scholarship",
@@ -4497,14 +4602,15 @@
    "url": "https://www.marshallscholarship.org/",
    "source": "https://www.marshallscholarship.org/",
    "srcKind": "program",
-   "checked": "2026-12-21",
+   "checked": "2026-12-22",
    "about": "Graduate study in the UK.",
    "note": "",
    "active": true,
    "id": "marshall-scholarship",
    "state": "closed",
    "proof": "The 2027 finalists have been announced.",
-   "niche": false
+   "niche": false,
+   "misses": 0
   },
   {
    "name": "Rhodes Scholarship",
@@ -4537,14 +4643,15 @@
    "url": "https://www.rhodeshouse.ox.ac.uk/scholarships/the-rhodes-scholarship/",
    "source": "https://www.rhodeshouse.ox.ac.uk/scholarships/the-rhodes-scholarship/",
    "srcKind": "program",
-   "checked": "2026-12-21",
+   "checked": "2026-12-22",
    "about": "Graduate study at Oxford.",
    "note": "",
    "active": true,
    "id": "rhodes-scholarship",
    "state": "closed",
    "proof": "The site says applications reopen in 2027.",
-   "niche": false
+   "niche": false,
+   "misses": 0
   },
   {
    "name": "Fulbright U.S. Student Program",
@@ -4582,14 +4689,15 @@
    "url": "https://us.fulbrightonline.org/",
    "source": "https://us.fulbrightonline.org/",
    "srcKind": "program",
-   "checked": "2026-12-21",
+   "checked": "2026-12-22",
    "about": "A year of research, study or English teaching abroad.",
    "note": "",
    "active": true,
    "id": "fulbright-u-s-student-program",
    "state": "closed",
    "proof": "The site says the 2027-28 round is closed.",
-   "niche": false
+   "niche": false,
+   "misses": 0
   },
   {
    "name": "Critical Language Scholarship",
@@ -4629,14 +4737,15 @@
    "url": "https://clscholarship.org/",
    "source": "https://clscholarship.org/",
    "srcKind": "program",
-   "checked": "2026-12-21",
+   "checked": "2026-12-22",
    "about": "Funded summer language study abroad.",
    "note": "",
    "active": true,
    "id": "critical-language-scholarship",
    "state": "closed",
    "proof": "The round closed November 17, 2026, by fellowship office listings.",
-   "niche": false
+   "niche": false,
+   "misses": 0
   },
   {
    "name": "Delaware Scholarship Incentive Program (ScIP)",
@@ -4685,7 +4794,8 @@
    "niche": false,
    "check": {
     "anchor": "Scholarship Incentive Programs"
-   }
+   },
+   "misses": 1
   },
   {
    "name": "Delaware Career-Based Scholarship",
@@ -4733,7 +4843,8 @@
    "niche": false,
    "check": {
     "anchor": "Career-Based Scholarship"
-   }
+   },
+   "misses": 1
   },
   {
    "name": "Delaware Educator Support Scholarship",
@@ -4781,7 +4892,8 @@
    "niche": false,
    "check": {
     "anchor": "Educator Support Scholarship"
-   }
+   },
+   "misses": 1
   },
   {
    "name": "Charles L. Hebner Memorial Scholarship",
@@ -4794,7 +4906,7 @@
     "hs"
    ],
    "fields": [],
-   "gpa": 3.0,
+   "gpa": 3,
    "cit": [],
    "need": false,
    "conds": [
@@ -4825,7 +4937,8 @@
    "niche": false,
    "check": {
     "anchor": "Charles L. Hebner"
-   }
+   },
+   "misses": 1
   }
  ]
 }

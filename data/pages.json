@@ -1,0 +1,458 @@
+{
+ "https://www.udel.edu/students/student-financial-services/additional-scholarships/": {
+  "ok": true,
+  "status": 200,
+  "text": "e87588c0e4285390",
+  "eligibility": "3b03894e749cce36",
+  "dates": []
+ },
+ "https://www.udel.edu/content/dam/udelImages/sfs/forms/scholarship_apps/AlphaGammaRhoEducation.pdf": {
+  "ok": true,
+  "status": 200
+ },
+ "https://www.udel.edu/content/dam/udelImages/sfs/forms/scholarship_apps/CharlesandPatGenuardi.pdf": {
+  "ok": true,
+  "status": 200
+ },
+ "https://www.udel.edu/content/dam/udelImages/sfs/forms/scholarship_apps/AGRAO.pdf": {
+  "ok": true,
+  "status": 200
+ },
+ "https://www.udel.edu/content/dam/udelImages/sfs/forms/scholarship_apps/DrRichardEFowler.pdf": {
+  "ok": true,
+  "status": 200
+ },
+ "https://www.udel.edu/content/dam/udelImages/sfs/forms/scholarship_apps/DrUCarlToensmeyer.pdf": {
+  "ok": true,
+  "status": 200
+ },
+ "https://www.udel.edu/content/dam/udelImages/sfs/forms/scholarship_apps/AGButler.pdf": {
+  "ok": true,
+  "status": 200
+ },
+ "https://www.udel.edu/content/dam/udelImages/sfs/forms/scholarship_apps/AGRahn.pdf": {
+  "ok": true,
+  "status": 200
+ },
+ "https://www.udel.edu/content/dam/udelImages/sfs/forms/scholarship_apps/AGBearman.pdf": {
+  "ok": true,
+  "status": 200
+ },
+ "https://www.udel.edu/content/dam/udelImages/sfs/forms/scholarship_apps/JWHeuberger.pdf": {
+  "ok": true,
+  "status": 200
+ },
+ "https://www.udel.edu/content/dam/udelImages/sfs/forms/scholarship_apps/JoyGoodenSparks.pdf": {
+  "ok": true,
+  "status": 200
+ },
+ "https://www.udel.edu/content/dam/udelImages/sfs/forms/scholarship_apps/AGSmith.pdf": {
+  "ok": true,
+  "status": 200
+ },
+ "https://www.udel.edu/content/dam/udelImages/sfs/forms/scholarship_apps/AGDairy.pdf": {
+  "ok": true,
+  "status": 200
+ },
+ "https://www.udel.edu/content/dam/udelImages/sfs/forms/scholarship_apps/AGCrop.pdf": {
+  "ok": true,
+  "status": 200
+ },
+ "https://www.udel.edu/content/dam/udelImages/sfs/forms/scholarship_apps/AGPest.pdf": {
+  "ok": true,
+  "status": 200
+ },
+ "https://www.udel.edu/academics/colleges/chs/departments/son/student-resources/scholarships/": {
+  "ok": true,
+  "status": 200,
+  "text": "cfa7e33c1ea7ac14",
+  "eligibility": "e0c4806a6b578c9b",
+  "dates": []
+ },
+ "https://www.udel.edu/content/udel/en/students/student-financial-services/undergraduate": {
+  "ok": true,
+  "status": 200,
+  "text": "d0cb01116c2aab14",
+  "eligibility": "c7c66eb26dad5b0b",
+  "dates": []
+ },
+ "https://sites.udel.edu/successgrant/": {
+  "ok": false,
+  "status": 200
+ },
+ "https://delaware.ca1.qualtrics.com/jfe/form/SV_aXWMvuIvmZvJv5s": {
+  "ok": true,
+  "status": 200,
+  "text": "9021f66f46868944",
+  "eligibility": "2f7e1c1c8fc96778",
+  "dates": [
+   "2027-01-19"
+  ]
+ },
+ "https://www.udel.edu/academics/colleges/grad/current-students/funding/": {
+  "ok": true,
+  "status": 200,
+  "text": "25a19d4dfaa5cb61",
+  "eligibility": "743ea090abc158b4",
+  "dates": [
+   "2027-01-19",
+   "2027-02-22",
+   "2027-03-31"
+  ]
+ },
+ "https://delaware.ca1.qualtrics.com/jfe/form/SV_3sbiqizHfMu6Gto": {
+  "ok": true,
+  "status": 200,
+  "text": "8b10af3ec2f6810b",
+  "eligibility": "e3b0c44298fc1c14",
+  "dates": [
+   "2027-01-19",
+   "2027-02-22"
+  ]
+ },
+ "https://delaware.ca1.qualtrics.com/jfe/form/SV_dhBP1U7AhctJSbc": {
+  "ok": true,
+  "status": 200,
+  "text": "0201e77979a55dc5",
+  "eligibility": "6064cfac44da3ced",
+  "dates": [
+   "2027-01-19",
+   "2027-02-22"
+  ]
+ },
+ "https://grad-admissions.udel.edu/register/dissertation-prize-nomination": {
+  "ok": true,
+  "status": 200,
+  "text": "c94c4a6d225b52eb",
+  "eligibility": "e3b0c44298fc1c14",
+  "dates": []
+ },
+ "https://www.udel.edu/academics/colleges/grad/research/graduate-student-travel-award/": {
+  "ok": true,
+  "status": 200,
+  "text": "5ff059aa19279bec",
+  "eligibility": "899b00669b3745df",
+  "dates": []
+ },
+ "https://cpi.udel.edu/research-undergraduate-2/": {
+  "ok": true,
+  "status": 200,
+  "text": "6224e56ebf7b6783",
+  "eligibility": "813afc73e0431594",
+  "dates": [
+   "2027-02-15"
+  ]
+ },
+ "https://engr.udel.edu/research/undergraduate-research/": {
+  "ok": true,
+  "status": 200,
+  "text": "29c486e6d1eea428",
+  "eligibility": "8bd4dffe6a3f9672",
+  "dates": []
+ },
+ "https://www.udel.edu/academics/colleges/ceoe/research/marine-sciences-summer-program/": {
+  "ok": true,
+  "status": 200,
+  "text": "00adf723723480a2",
+  "eligibility": "243cd177c703c419",
+  "dates": [
+   "2027-02-19"
+  ]
+ },
+ "https://mrsec.udel.edu/undergraduate-education-and-outreach/reu/": {
+  "ok": true,
+  "status": 200,
+  "text": "9560f11ef5f152c4",
+  "eligibility": "6b043e67e8c9ea5a",
+  "dates": []
+ },
+ "https://www.urp.udel.edu/summer-programs/summer-scholars/": {
+  "ok": true,
+  "status": 200,
+  "text": "bddc652f7cca8a81",
+  "eligibility": "e3b0c44298fc1c14",
+  "dates": []
+ },
+ "https://www.urp.udel.edu/summer-fellows/": {
+  "ok": true,
+  "status": 200,
+  "text": "4ef431f243d6e5c3",
+  "eligibility": "e3b0c44298fc1c14",
+  "dates": []
+ },
+ "https://de-inbre.org/dissp/": {
+  "ok": true,
+  "status": 200,
+  "text": "2b8cbd372aaa28df",
+  "eligibility": "e7d29741b9ddca2c",
+  "dates": [
+   "2027-03-01",
+   "2027-04-30"
+  ]
+ },
+ "https://www.krellinst.org/csgf/how-apply": {
+  "ok": true,
+  "status": 200,
+  "text": "bdb2724522712c68",
+  "eligibility": "171f5bc7495c35af",
+  "dates": [
+   "2027-01-07"
+  ]
+ },
+ "https://science.osti.gov/wdts/suli/Key-Dates": {
+  "ok": true,
+  "status": 200,
+  "text": "1f390247c1bf1a25",
+  "eligibility": "dfa9dfa5cad2d8f9",
+  "dates": []
+ },
+ "https://goldwaterscholarship.gov/": {
+  "ok": true,
+  "status": 200,
+  "text": "8c354a4bc8927b20",
+  "eligibility": "18185bfbbc50b35e",
+  "dates": []
+ },
+ "https://swe.org/apply-for-a-swe-scholarship/": {
+  "ok": true,
+  "status": 200,
+  "text": "c47e9ff0bff32a35",
+  "eligibility": "714ef4a75ad456b0",
+  "dates": [
+   "2027-02-01",
+   "2027-03-31"
+  ]
+ },
+ "https://www.tbp.org/fellowships.cfm": {
+  "ok": true,
+  "status": 200,
+  "text": "97414cca8990a18e",
+  "eligibility": "4caade74c0e99e25",
+  "dates": []
+ },
+ "https://www.tbp.org/scholarships.cfm": {
+  "ok": true,
+  "status": 200,
+  "text": "2e4b1d5cbbb33e99",
+  "eligibility": "959d3c166f373bf4",
+  "dates": []
+ },
+ "https://www.aiche.org/community/awards/donald-f-mildred-topp-othmer-scholarship-awards": {
+  "ok": false,
+  "status": 403
+ },
+ "https://www.aiche.org/community/awards/john-j-mcketta-undergraduate-scholarship": {
+  "ok": false,
+  "status": 403
+ },
+ "https://www.aiche.org/community/awards/minority-affairs-committees-minority-scholarship-awards-college-students": {
+  "ok": false,
+  "status": 403
+ },
+ "https://stemfellowships.org/": {
+  "ok": true,
+  "status": 200,
+  "text": "e4baf54576146c4c",
+  "eligibility": "0113601e6a2abb5a",
+  "dates": [
+   "2027-01-31"
+  ]
+ },
+ "https://www.borenawards.org/": {
+  "ok": true,
+  "status": 200,
+  "text": "06b4ee601d3a9bc2",
+  "eligibility": "a1b45e62bf17640f",
+  "dates": [
+   "2027-01-20",
+   "2027-01-27"
+  ]
+ },
+ "https://www.truman.gov/apply/applying/important-dates": {
+  "ok": true,
+  "status": 200,
+  "text": "4fa3e4a2c9f6494c",
+  "eligibility": "dfa9dfa5cad2d8f9",
+  "dates": [
+   "2027-02-02",
+   "2027-02-08",
+   "2027-02-18"
+  ]
+ },
+ "https://www.udall.gov/OurPrograms/Scholarship/ImportantDates": {
+  "ok": true,
+  "status": 200,
+  "text": "ea902a540846f268",
+  "eligibility": "65c1a66421417150",
+  "dates": []
+ },
+ "https://www.noaa.gov/office-education/hollings-scholarship": {
+  "ok": true,
+  "status": 200,
+  "text": "e54495974ba8477b",
+  "eligibility": "93a0a9f37b32405a",
+  "dates": [
+   "2027-01-31"
+  ]
+ },
+ "https://www.training.nih.gov/research-training/pb/sip/": {
+  "ok": false,
+  "status": 403
+ },
+ "https://amgenscholars.com/us-program/": {
+  "ok": true,
+  "status": 200,
+  "text": "97e89968fd3a2ddb",
+  "eligibility": "e3b0c44298fc1c14",
+  "dates": []
+ },
+ "https://www.astronautscholarship.org/universities/": {
+  "ok": true,
+  "status": 202,
+  "text": "e0a511553a86693e",
+  "eligibility": "e3b0c44298fc1c14",
+  "dates": []
+ },
+ "https://www.nsf.gov/funding/initiatives/reu/students": {
+  "ok": true,
+  "status": 200,
+  "text": "e7221077c2accabf",
+  "eligibility": "49969b674b50b554",
+  "dates": []
+ },
+ "https://web.uri.edu/plastics-reu/apply-now/": {
+  "ok": true,
+  "status": 200,
+  "text": "4312650531396be5",
+  "eligibility": "e3b0c44298fc1c14",
+  "dates": []
+ },
+ "https://pattillmanfoundation.org/apply-2027/": {
+  "ok": false,
+  "status": 403
+ },
+ "https://www.dar.org/national-society/scholarships": {
+  "ok": false,
+  "status": 403
+ },
+ "https://thekf.org/scholarship/tuition-scholarships/": {
+  "ok": true,
+  "status": 200,
+  "text": "9243d38a54556ee6",
+  "eligibility": "7a4209e487b7e7d9",
+  "dates": [
+   "2027-02-01"
+  ]
+ },
+ "https://www.acb.org/scholarships": {
+  "ok": true,
+  "status": 200,
+  "text": "78933b0768c1b695",
+  "eligibility": "cee7c3af16f21e00",
+  "dates": []
+ },
+ "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en": {
+  "ok": true,
+  "status": 200,
+  "text": "8753b5ad4bde3b59",
+  "eligibility": "8940480a05d0b065",
+  "dates": []
+ },
+ "https://www.nsf.gov/funding/initiatives/grfp": {
+  "ok": true,
+  "status": 200,
+  "text": "3e11d9935ed210fe",
+  "eligibility": "9ca2cedd31f32352",
+  "dates": []
+ },
+ "https://www.hertzfoundation.org/hertz-fellowship/": {
+  "ok": true,
+  "status": 200,
+  "text": "08e8086df099fdce",
+  "eligibility": "e3b0c44298fc1c14",
+  "dates": []
+ },
+ "https://www.smartscholarship.org/smart": {
+  "ok": true,
+  "status": 200,
+  "text": "a7ba7e7dfc978447",
+  "eligibility": "5dcd49637884246c",
+  "dates": []
+ },
+ "https://ndseg.sysplus.com/": {
+  "ok": true,
+  "status": 200,
+  "text": "82846e1c895f8fd3",
+  "eligibility": "b7f8cfa38c9d7661",
+  "dates": []
+ },
+ "https://pdsoros.org/application-process/": {
+  "ok": true,
+  "status": 200,
+  "text": "73e81746193871b7",
+  "eligibility": "b74efe338378f16c",
+  "dates": []
+ },
+ "https://www.gemfellowship.org/": {
+  "ok": true,
+  "status": 200,
+  "text": "04607367c46a7e30",
+  "eligibility": "e7093693837f49d3",
+  "dates": []
+ },
+ "https://knight-hennessy.stanford.edu/admission": {
+  "ok": true,
+  "status": 200,
+  "text": "f6d5946cc824dff6",
+  "eligibility": "4a1736409c18f6fb",
+  "dates": []
+ },
+ "https://www.churchillscholarship.org/": {
+  "ok": true,
+  "status": 200,
+  "text": "56d5de8ecea49764",
+  "eligibility": "ee261ab04519a0bc",
+  "dates": []
+ },
+ "https://www.gatescambridge.org/apply/timeline/": {
+  "ok": true,
+  "status": 200,
+  "text": "fd35d32501fecb6b",
+  "eligibility": "fe6f7db2566bcbee",
+  "dates": [
+   "2027-01-06"
+  ]
+ },
+ "https://www.marshallscholarship.org/": {
+  "ok": true,
+  "status": 200,
+  "text": "4c5aa9bf1fbdb674",
+  "eligibility": "dfa9dfa5cad2d8f9",
+  "dates": []
+ },
+ "https://www.rhodeshouse.ox.ac.uk/scholarships/the-rhodes-scholarship/": {
+  "ok": true,
+  "status": 200,
+  "text": "1c1c16b6c1bbc34b",
+  "eligibility": "f71cee2dd1974faa",
+  "dates": []
+ },
+ "https://us.fulbrightonline.org/": {
+  "ok": true,
+  "status": 200,
+  "text": "81f5c265dad247ad",
+  "eligibility": "7103963338a07a25",
+  "dates": []
+ },
+ "https://clscholarship.org/": {
+  "ok": true,
+  "status": 200,
+  "text": "880f97acf2a52ad6",
+  "eligibility": "dfa9dfa5cad2d8f9",
+  "dates": []
+ },
+ "https://education.delaware.gov/families/college-career-life/college-scholarship-financial-aid/scholarships-and-financial-aid-resources/dheo-scholarships/": {
+  "ok": false,
+  "status": 403
+ }
+}
