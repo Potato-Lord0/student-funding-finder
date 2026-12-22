@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Student funding finder</title>
+<meta name="description" content="Find scholarships, fellowships, grants and paid research you can actually get. Every award is checked against its official page.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; worker-src 'self' blob:; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+@font-face{font-family:"Schibsted Grotesk";src:url(vendor/schibsted-grotesk.woff2) format("woff2");font-weight:400 900;font-display:swap}
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0e0f12);--ink:light-dark(#121317,#f3f4f6);--soft:light-dark(#5d616b,#a2a7b3);--line:light-dark(#e4e5e9,#2a2d35);--fill:light-dark(#f4f4f6,#191b21);--go:light-dark(#2340e0,#93a4ff);--on:light-dark(#fff,#0c1130);--tint:light-dark(#ecefff,#1c2347);--panel:light-dark(#121317,#191b21)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Schibsted Grotesk",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{line-height:1.15;font-weight:600;margin:0;text-wrap:balance}h1{font-size:clamp(32px,5vw,48px);line-height:1.05;letter-spacing:-.03em}h2{font-size:22px;letter-spacing:-.015em}h3{font-size:18px;letter-spacing:-.01em}
+p{margin:0;max-width:66ch}a{color:inherit;text-underline-offset:3px;text-decoration-thickness:1px}[hidden]{display:none!important}.vh{position:absolute;opacity:0;width:1px;height:1px;min-height:0;padding:0}.vh:focus-visible+*{outline:3px solid var(--go)}
+.in{max-width:1080px;margin:auto;padding-inline:max(18px,3vw)}
+button,.btn{font:600 15px/1.2 "Schibsted Grotesk",system-ui,sans-serif;min-height:44px;padding:10px 18px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;transition:background .15s,border-color .15s}
+button:hover,.btn:hover{background:var(--fill);border-color:var(--soft)}
+button.go,.btn.go{background:var(--go);border-color:var(--go);color:var(--on)}button.go:hover,.btn.go:hover{background:var(--ink);border-color:var(--ink);color:var(--bg)}button:disabled{opacity:.5;cursor:default}
+:focus-visible{outline:3px solid var(--go);outline-offset:2px}
+input,select,textarea{font:16px/1.4 "Schibsted Grotesk",system-ui,sans-serif;width:100%;min-height:46px;padding:10px 13px;border:1px solid light-dark(#8d919c,#6b707c);border-radius:10px;background:var(--bg);color:var(--ink)}textarea{resize:vertical}::placeholder{color:var(--soft);opacity:1}
+input[type=checkbox]{width:20px;height:20px;min-height:0;accent-color:var(--go);flex:none}
+label{font-weight:500;font-size:15px;display:grid;gap:6px;align-content:start}label.ck{display:flex;gap:10px;align-items:center;font-weight:400;min-height:44px}small,.s{font-size:14px;color:var(--soft);font-weight:400}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}.grid{display:grid;gap:18px}.g2{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr))}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>
+header .top{display:flex;flex-wrap:wrap;gap:8px 20px;align-items:center;justify-content:space-between;padding-block:14px}
+header{border-bottom:1px solid var(--line)}.brand{font-weight:700;font-size:17px;letter-spacing:-.02em}
+nav{display:flex;overflow-x:auto;gap:2px;margin-inline:-12px;padding:3px}nav a{flex:none;display:flex;align-items:center;min-height:44px;padding:0 13px;border-radius:10px;text-decoration:none;font-weight:500;font-size:15px;color:var(--soft)}nav a:hover{color:var(--ink)}nav a[aria-current]{background:var(--fill);color:var(--ink);font-weight:600}
+#hero{padding-block:clamp(26px,4vw,48px) 0}#hero>p{margin-top:12px;color:var(--soft);font-size:17px}
+.panel{background:var(--panel);color:#fff;border-radius:18px;padding:22px clamp(14px,2.5vw,28px);margin:4px 0 10px}
+.strip{position:relative;height:150px;margin-bottom:34px;border-bottom:1px solid #6b707c}.strip i{position:absolute;bottom:0;width:1px;height:100%;background:#fff;opacity:.09}.strip span{position:absolute;bottom:-28px;font-size:14px;color:#b4b8c2}
+.strip a{position:absolute;padding:0;width:14px;height:14px;border-radius:50%;background:#8c9eff;transform:translateX(-50%);transition:transform .15s}.strip a.check{background:var(--panel);border:2px solid #b4b8c2}.strip a:hover,.strip a:focus{transform:translateX(-50%) scale(1.5);z-index:2}
+.key{display:flex;flex-wrap:wrap;gap:6px 20px;font-size:14px;color:#d5d8df}.key b{display:inline-block;width:11px;height:11px;border-radius:50%;background:#8c9eff;margin-right:8px}.key .c{background:none;border:2px solid #b4b8c2}
+main{padding-block:32px 80px}#note{position:fixed;left:0;right:0;bottom:20px;z-index:9;pointer-events:none}#note .in{width:fit-content;max-width:calc(100% - 32px);background:var(--ink);color:var(--bg);padding:12px 20px;border-radius:12px;font-weight:500}
+</style>
+<header><div class="in top"><div class="brand">Student Funding Finder</div>
+<nav aria-label="Main"><a href="#matches">Matches</a><a href="#profile">Profile</a><a href="#tracker">Tracker</a><a href="#discover">Add an award</a></nav></div></header>
+<div id="hero" class="in"><h1>Find funding you can actually get</h1><p>Scholarships, fellowships, grants and paid research, checked against official pages.</p></div>
+<div id="note" role="status" hidden><div class="in"></div></div>
+<style>
+.ask{background:var(--tint);border-radius:16px;padding:20px 22px;display:grid;gap:12px;margin-bottom:28px}.ask.q{grid-template-columns:minmax(0,1fr) auto;align-items:center}.ask.q p{font-size:15px;margin-top:4px}@media(max-width:560px){.ask.q{grid-template-columns:minmax(0,1fr)}}
+.filters{display:grid;grid-template-columns:2fr 1fr;gap:12px;margin-bottom:12px}@media(max-width:620px){.filters{grid-template-columns:1fr 1fr}}#more{flex:1 1 auto}summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font-weight:600;width:fit-content}summary::before{content:"+";width:18px;font-weight:500}details[open]>summary::before{content:"\2212"}#more[open]{flex-basis:100%}
+.tabs{display:flex;gap:6px;overflow-x:auto;margin-bottom:22px;padding:3px}.tabs button{flex:none;border-color:transparent;color:var(--soft);padding-inline:14px}.tabs button span{margin-left:7px;font-weight:500}.tabs button[aria-pressed=true]{background:var(--ink);color:var(--bg)}@media(max-width:620px){.tabs{flex-wrap:wrap}.tabs button{padding-inline:11px;font-size:14px}}
+.gh{margin:26px 0 4px}.odd{margin-top:22px;border-top:1px solid var(--line);padding-top:8px}.amt{font-size:20px;font-weight:700;letter-spacing:-.02em;margin-bottom:2px}.amt.none{font-size:14px;font-weight:500;color:var(--soft);letter-spacing:0}.big{font-size:28px;font-weight:700;letter-spacing:-.02em;line-height:1.2;margin:10px 0 12px}.big span{display:block;font-size:16px;font-weight:500;letter-spacing:0;color:var(--soft);margin-top:5px}.warn{background:var(--fill);border-radius:12px;padding:12px 16px;margin-top:14px;font-weight:500}.ask.qs ul.c li{border-color:light-dark(#cfd6fb,#33407c)}.home main{padding-top:24px}
+#list{margin-top:8px}.aw{display:grid;grid-template-columns:64px minmax(0,1fr) auto;gap:6px 20px;padding:20px 14px;margin-inline:-14px;border-radius:14px;text-decoration:none;align-items:start;position:relative;transition:background .15s}.aw+.aw::before{content:"";position:absolute;top:0;left:14px;right:14px;height:1px;background:var(--line)}.aw:hover{background:var(--fill)}
+.day{text-align:center;border:1px solid var(--line);border-radius:12px;padding:8px 2px;line-height:1.1;font-size:14px;color:var(--soft);background:var(--bg)}.day b{display:block;font-size:22px;font-weight:600;color:var(--ink);letter-spacing:-.02em}
+.aw p{color:var(--soft);margin-top:3px}.aw .meta{display:flex;flex-wrap:wrap;gap:6px 12px;align-items:center;margin-top:9px}.aw .due{font-size:14px;text-align:right;color:var(--soft);max-width:150px}.aw .due b{display:block;color:var(--ink);font-weight:600}
+@media(max-width:620px){.aw{grid-template-columns:56px minmax(0,1fr);gap:4px 14px}.aw .due{grid-column:2;text-align:left;max-width:none}.aw .due b{display:inline;margin-right:8px}}
+.fit,.check,.no{font-size:14px;font-weight:600;border-radius:8px;padding:3px 9px;display:inline-block}.fit{background:var(--tint);color:var(--go)}.check{background:var(--fill);color:var(--ink)}.no{background:none;padding-inline:0;color:var(--soft)}.aw:hover .check{background:var(--bg)}
+.two{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:48px;align-items:start}@media(max-width:860px){.two{grid-template-columns:minmax(0,1fr);gap:36px}}
+ul.c{list-style:none;margin:0;padding:0}ul.c li{padding:12px 0;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;gap:6px 12px;justify-content:space-between;align-items:center}ul.c li>span:first-child{flex:1 1 180px}
+ul.c button{min-height:44px;padding:6px 14px}.box{background:var(--fill);border-radius:16px;padding:20px;display:grid;gap:12px}
+.out{white-space:pre-wrap;overflow-wrap:anywhere}#draft{min-height:320px}.stage{margin-bottom:36px}.stage>h2{padding-bottom:12px;border-bottom:1px solid var(--ink)}dl{margin:0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:10px 20px}dt{color:var(--soft)}dd{margin:0;overflow-wrap:anywhere}
+</style>
+<main class="in" id="main"><p>Loading the award list.</p></main>
+<script src="config.js"></script><script src="resume.js"></script><script src="engine.js"></script><script src="app.js"></script>
+</body></html>
