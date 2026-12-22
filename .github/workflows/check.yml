@@ -1,0 +1,58 @@
+name: Weekly check
+on:
+  schedule:
+    - cron: '34 23 * * 6' # Saturday, 7:34 p.m. Eastern in summer and 6:34 p.m. in winter
+  workflow_dispatch:
+permissions:
+  contents: write
+  issues: write
+  pages: write
+  id-token: write
+concurrency:
+  group: data
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+      - run: npm test
+      - name: Install a browser for script-built pages
+        run: npm install --no-save --no-package-lock playwright && npx playwright install --with-deps chromium
+        continue-on-error: true
+      - name: Read every official page
+        run: |
+          set -o pipefail
+          npm run check 2>&1 | tee check.log
+      - name: Save the results
+        run: |
+          git config user.name 'weekly-check'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add site/data data
+          git diff --cached --quiet || git commit -m "Weekly check $(date -u +%F)"
+          git pull --rebase origin main
+          git push
+      - name: Update the review list
+        run: |
+          n=$(gh issue list --state open --search 'in:title "Awards to review"' --json number --jq '.[0].number // empty')
+          if [ "$(node -p "require('./data/review.json').review.length")" = 0 ]; then
+            [ -z "$n" ] || gh issue close "$n" --comment 'Nothing is left to review.'
+          elif [ -n "$n" ]; then gh issue edit "$n" --body-file data/review.md && gh issue comment "$n" --body "Updated by this week's check."
+          else gh issue create --title 'Awards to review' --body-file data/review.md; fi
+      - name: Report a problem with the checker
+        if: failure()
+        run: |
+          { echo "The weekly check failed: $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"; echo; echo '```'; tail -n 60 check.log 2>/dev/null || echo 'It failed before reading any pages.'; echo '```'; echo; echo 'Awards keep their last confirmed state and stop showing as open after 35 days.'; } > problem.md
+          n=$(gh issue list --state open --search 'in:title "Checker problem"' --json number --jq '.[0].number // empty')
+          if [ -n "$n" ]; then gh issue comment "$n" --body-file problem.md; else gh issue create --title 'Checker problem' --body-file problem.md; fi
+  publish:
+    needs: check
+    uses: ./.github/workflows/deploy.yml

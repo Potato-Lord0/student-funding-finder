@@ -1,0 +1,49 @@
+name: Confirm an award
+on:
+  workflow_dispatch:
+    inputs:
+      code:
+        description: Award code, shown in brackets on the review list
+        required: true
+      state:
+        description: What the official page shows
+        type: choice
+        options: [open, waiting, closed, remove]
+        required: true
+      deadline:
+        description: Deadline as YYYY-MM-DD, needed if open
+      url:
+        description: New official page, only if it moved
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+concurrency:
+  group: data
+jobs:
+  confirm:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+      - env:
+          CODE: ${{ inputs.code }}
+          STATE: ${{ inputs.state }}
+          DEADLINE: ${{ inputs.deadline }}
+          URL: ${{ inputs.url }}
+        run: |
+          node scripts/confirm.mjs "$CODE" "$STATE" "$DEADLINE" "$URL"
+          npm test
+          git config user.name 'confirm-award'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add site/data
+          git diff --cached --quiet || git commit -m 'Confirm an award by hand'
+          git pull --rebase origin main
+          git push
+  publish:
+    needs: confirm
+    uses: ./.github/workflows/deploy.yml
