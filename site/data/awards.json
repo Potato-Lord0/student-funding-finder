@@ -2477,7 +2477,7 @@
    "state": "waiting",
    "proof": "The page now needs a UD sign-in, so I could not confirm it.",
    "niche": false,
-   "misses": 1
+   "misses": 2
   },
   {
    "name": "Doctoral Fellowship for Excellence",
@@ -3407,7 +3407,7 @@
    "state": "closed",
    "proof": "The page shows the 2026 round, which closed June 15, 2026.",
    "niche": false,
-   "misses": 1
+   "misses": 2
   },
   {
    "name": "John J. McKetta Undergraduate Scholarship",
@@ -3450,7 +3450,7 @@
    "state": "closed",
    "proof": "The page shows the 2026 round, which closed June 15, 2026.",
    "niche": false,
-   "misses": 1
+   "misses": 2
   },
   {
    "name": "AIChE Minority Affairs Community scholarship",
@@ -3495,7 +3495,7 @@
    "state": "closed",
    "proof": "The page shows the 2026 round, which closed June 15, 2026.",
    "niche": true,
-   "misses": 1
+   "misses": 2
   },
   {
    "name": "Graduate Fellowships for STEM Development (GFSD)",
@@ -3795,7 +3795,7 @@
    "url": "https://www.training.nih.gov/research-training/pb/sip/",
    "source": "https://www.training.nih.gov/research-training/pb/sip/",
    "srcKind": "program",
-   "checked": "2026-12-21",
+   "checked": "2026-12-22",
    "about": "Summer biomedical research at NIH.",
    "note": "",
    "active": true,
@@ -3803,7 +3803,7 @@
    "state": "current",
    "proof": "The page says 2027 applications are open.",
    "niche": false,
-   "misses": 1
+   "misses": 0
   },
   {
    "name": "Amgen Scholars",
@@ -3833,7 +3833,7 @@
    "url": "https://amgenscholars.com/us-program/",
    "source": "https://amgenscholars.com/us-program/",
    "srcKind": "program",
-   "checked": "2026-12-21",
+   "checked": "2026-12-22",
    "about": "Funded summer science and biotech research at host universities.",
    "note": "",
    "active": true,
@@ -3843,7 +3843,8 @@
    "niche": false,
    "check": {
     "keep": "february 1, 2027"
-   }
+   },
+   "misses": 0
   },
   {
    "name": "Astronaut Scholarship",
@@ -3880,7 +3881,8 @@
    "id": "astronaut-scholarship",
    "state": "waiting",
    "proof": "The old program page is gone, and no 2027 date is posted.",
-   "niche": false
+   "niche": false,
+   "misses": 1
   },
   {
    "name": "NSF Research Experiences for Undergraduates",
@@ -4014,7 +4016,7 @@
    "state": "current",
    "proof": "The page says 2027 applications are open.",
    "niche": true,
-   "misses": 1
+   "misses": 2
   },
   {
    "name": "DAR Scholarships",
@@ -4059,7 +4061,7 @@
    "check": {
     "keep": "portal is now open"
    },
-   "misses": 1
+   "misses": 2
   },
   {
    "name": "Kosciuszko Foundation Tuition Scholarships",
@@ -4845,7 +4847,7 @@
    "check": {
     "anchor": "Scholarship Incentive Programs"
    },
-   "misses": 1
+   "misses": 2
   },
   {
    "name": "Delaware Career-Based Scholarship",
@@ -4894,7 +4896,7 @@
    "check": {
     "anchor": "Career-Based Scholarship"
    },
-   "misses": 1
+   "misses": 2
   },
   {
    "name": "Delaware Educator Support Scholarship",
@@ -4943,7 +4945,7 @@
    "check": {
     "anchor": "Educator Support Scholarship"
    },
-   "misses": 1
+   "misses": 2
   },
   {
    "name": "Charles L. Hebner Memorial Scholarship",
@@ -4988,7 +4990,7 @@
    "check": {
     "anchor": "Charles L. Hebner"
    },
-   "misses": 1
+   "misses": 2
   }
  ]
 }

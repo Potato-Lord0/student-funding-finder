@@ -296,19 +296,27 @@
   ]
  },
  "https://www.training.nih.gov/research-training/pb/sip/": {
-  "ok": false,
-  "status": 403
+  "ok": true,
+  "status": 200,
+  "text": "87ab564851d8f94f",
+  "eligibility": "d7046570391ac194",
+  "dates": [
+   "2027-01-26",
+   "2027-02-02"
+  ]
  },
  "https://amgenscholars.com/us-program/": {
   "ok": true,
   "status": 200,
-  "text": "97e89968fd3a2ddb",
-  "eligibility": "e3b0c44298fc1c14",
-  "dates": []
+  "text": "36ab95f6bac60a0d",
+  "eligibility": "d3384f6332830208",
+  "dates": [
+   "2027-02-01"
+  ]
  },
  "https://www.astronautscholarship.org/universities/": {
-  "ok": true,
-  "status": 202,
+  "ok": false,
+  "status": "fetch failed",
   "text": "e0a511553a86693e",
   "eligibility": "e3b0c44298fc1c14",
   "dates": []

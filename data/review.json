@@ -1,30 +1,12 @@
 {
  "date": "2026-12-22",
- "changes": [
-  {
-   "id": "gates-cambridge-scholarship",
-   "name": "Gates Cambridge Scholarship",
-   "change": "opened: due 2027-01-06"
-  }
- ],
+ "changes": [],
  "review": [
   {
-   "id": "ud-graduate-student-travel-award",
-   "name": "UD Graduate Student Travel Award",
-   "url": "https://www.udel.edu/academics/colleges/grad/research/graduate-student-travel-award/",
-   "reason": "The saved deadline is no longer on the page."
-  },
-  {
-   "id": "nih-summer-internship-program",
-   "name": "NIH Summer Internship Program",
-   "url": "https://www.training.nih.gov/research-training/pb/sip/",
-   "reason": "The site blocks automatic checks. Open the page yourself, then use \"Confirm an award\"."
-  },
-  {
-   "id": "amgen-scholars",
+   "id": "",
    "name": "Amgen Scholars",
    "url": "https://amgenscholars.com/us-program/",
-   "reason": "The page has almost no readable text. It may need a sign-in or a full browser."
+   "reason": "The eligibility wording changed. Compare it with the rules saved here."
   },
   {
    "id": "pat-tillman-scholarship",
@@ -39,10 +21,10 @@
    "reason": "The site blocks automatic checks. Open the page yourself, then use \"Confirm an award\"."
   },
   {
-   "id": "gates-cambridge-scholarship",
-   "name": "Gates Cambridge Scholarship",
+   "id": "gates-cambridge-later-round",
+   "name": "Gates Cambridge Scholarship, later round",
    "url": "https://www.gatescambridge.org/apply/timeline/",
-   "reason": "Opened with deadline 2027-01-06. Please glance at the page."
+   "reason": "The page has almost no readable text. It may need a sign-in or a full browser."
   },
   {
    "id": "delaware-scip",
