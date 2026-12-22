@@ -18,6 +18,7 @@ The check reads each official page and applies fixed rules:
 |---|---|
 | The saved deadline, with its year | Confirmed |
 | One new future deadline, with its year | Award opens, and you are asked to glance at it |
+| Different deadlines for different applicants | Stays closed and goes to your review list once |
 | Several new deadlines, or a weekday that does not match its date | Goes to your review list |
 | The saved deadline is missing | Review list. Hidden if still missing the next week |
 | The page is gone (404) | Hidden |
@@ -34,9 +35,16 @@ Open the page yourself. Then go to **Actions > Confirm an award > Run workflow**
 
 A failed check opens an issue called **Checker problem** with the error. `npm run diagnose -- <award code>` shows what the checker saw. `CLAUDE.md` tells an AI assistant how to fix bugs here, and that is the only place AI is involved.
 
+## Tags, questions and writing voice
+
+- **Tags** come from rules in `site/tags.js` that read each award's own wording, so new awards are tagged without extra work. To add a tag, add one line there.
+- **Sharpen your matches** lists every specific question from the awards (`conds` in `site/data/awards.json`), plus interests and keywords that move awards up.
+- **Writing voice** counts sentence length, contractions and word choice in the student's own samples and compares a draft with them (`site/voice.js`). It writes nothing. A student can copy a ready-made request for an AI tool of their choice, but the site never sends anything.
+- **LinkedIn** can't be read from a link, so the app reads the PDF from LinkedIn's Save to PDF.
+
 ## Privacy
 
-Profiles, resumes and drafts stay in each visitor's browser. The website has no server or accounts, and this repository holds only award listings. Each person should use **Profile > Download backup** now and then.
+Profiles, resumes, writing samples and drafts stay in each visitor's browser. The website has no server or accounts, and this repository holds only award listings. Each person should use **Profile > Download backup** now and then.
 
 ## Run it on your computer
 
