@@ -1,9 +1,9 @@
 // Weekly check. Reads every official page, applies the rules in lib.mjs and saves the result. Uses no AI.
-import { readFile, writeFile } from 'node:fs/promises';
+import { mkdir, readFile, writeFile } from 'node:fs/promises';
 import { decide, htmlToText, sectionFor, eligibilityLines, deadlineDates, findDates, hash, todayIn } from './lib.mjs';
 
 const P = f => new URL('../' + f, import.meta.url), json = async (f, d) => { try { return JSON.parse(await readFile(P(f), 'utf8')); } catch (e) { if (e.code === 'ENOENT') return d; throw e; } };
-const save = (f, v) => writeFile(P(f), JSON.stringify(v, null, 1) + '\n');
+const save = async (f, v) => { await mkdir(new URL('.', P(f)), { recursive: true }); return writeFile(P(f), JSON.stringify(v, null, 1) + '\n'); };
 const UA = 'Mozilla/5.0 (compatible; StudentFundingFinder/1.0; weekly deadline check)';
 
 export async function load(url, tries = 2) {
