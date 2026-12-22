@@ -56,7 +56,9 @@ function judge(a, p, today) {
   s -= 2 * ask;
   if (left !== null && left >= 0) s += left <= 45 ? 4 : left <= 120 ? 2 : 1;
   if (a.amountMin >= 5000) s += 2;
-  return {a, checks: c, status, ask, no, left, closed, live, old, score: s};
+  const likes = typeof interestHits === 'function' ? interestHits(a, p) : [];
+  s += Math.min(9, 3 * likes.length);
+  return {a, checks: c, status, ask, no, left, closed, live, old, likes, score: s};
 }
 function rank(list, p, today) {
   const o = {fit: 0, check: 1, no: 2};
@@ -78,4 +80,4 @@ function icsFor(items, now = new Date()) {
   const ev = items.map(a => ['BEGIN:VEVENT', 'UID:' + a.id + '@student-funding-finder', 'DTSTAMP:' + stamp, 'DTSTART;VALUE=DATE:' + a.deadline.replace(/-/g, ''), 'DTEND;VALUE=DATE:' + next(a.deadline), 'SUMMARY:' + e((a.dlKind === 'exact' ? 'Due: ' : 'Expected due date, confirm: ') + a.name), 'DESCRIPTION:' + e([a.dlNote, a.url].filter(Boolean).join(' ')), ...[30, 14, 7, 2].flatMap(n => ['BEGIN:VALARM', 'TRIGGER:-P' + n + 'D', 'ACTION:DISPLAY', 'DESCRIPTION:' + e(a.name + ', ' + n + ' days left'), 'END:VALARM']), 'END:VEVENT'].join('\r\n'));
   return ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//Student Funding Finder//EN', ...ev, 'END:VCALENDAR', ''].join('\r\n');
 }
-if (typeof module !== 'undefined') module.exports = {LEVELS, FIELDS, judge, rank, scrub, icsFor, guessFields, daysLeft, isUD, todayISO};
+if (typeof module !== 'undefined') module.exports = {LEVELS, FIELDS, FIELD_NAME, judge, rank, scrub, icsFor, guessFields, daysLeft, isUD, todayISO};
