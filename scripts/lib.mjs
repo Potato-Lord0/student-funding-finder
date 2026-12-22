@@ -71,6 +71,10 @@ export function deadlineDates(text) {
 const CLOSED = /(?:applications?|application period|round|submissions?|registration|nominations?|competition)[^.\n]{0,60}\b(?:is|are|has|have)?\s*(?:now |currently )?closed\b|no longer (?:available|accepting)|deadline has passed|not (?:currently )?accepting applications|survey has already expired/i;
 export const saysClosed = t => CLOSED.test(t);
 
+// Pages where the deadline depends on who is applying. One date there is not everyone's date, so a person has to read it.
+const SPLIT = /all other (?:eligible )?applicants|(?:deadline|closing date)s?[^.\n]{0,40}\b(?:depends?|depending|var(?:y|ies)|differs?)\b|citizens? (?:normally |ordinarily )?resident in|international applicants[^.\n]{0,40}deadline/i;
+export const splitByApplicant = t => SPLIT.test(t);
+
 const RULES = {
   // "The last Friday in January" is how the Goldwater Foundation states its deadline.
   'last-friday-january': today => {
@@ -143,6 +147,11 @@ export function decide(award, page, today, opts = {}) {
   }
 
   // Waiting or closed: look for a new round.
+  if (future.length && splitByApplicant(text)) {
+    const key = future.join(', ');
+    if (a.splitSeen !== key) review.push(`The page gives different deadlines to different applicants: ${key}. Read it, then use "Confirm an award".`);
+    a.splitSeen = key; seen(); return done(change);
+  }
   if (future.length === 1 && !(was === 'closed' && future[0] === a.deadline)) {
     a.state = 'current'; a.deadline = future[0]; a.dlKind = 'exact'; a.dlNote = ''; a.proof = `The page lists ${future[0]} as the deadline.`; seen();
     return { award: a, review: [`Opened with deadline ${future[0]}. Please glance at the page.`], change: `opened: due ${future[0]}` };
