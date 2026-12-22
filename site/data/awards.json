@@ -2765,21 +2765,24 @@
    "prefer": "",
    "deadline": "",
    "dlKind": "rolling",
-   "dlNote": "Check the page for how early to apply before a conference.",
+   "dlNote": "Apply at least 30 days before the conference starts.",
    "materials": [],
    "nominate": false,
    "url": "https://www.udel.edu/academics/colleges/grad/research/graduate-student-travel-award/",
    "source": "https://www.udel.edu/academics/colleges/grad/current-students/funding/",
    "srcKind": "program",
-   "checked": "2026-12-21",
+   "checked": "2026-12-22",
    "about": "Helps graduate students present at professional conferences.",
    "note": "",
    "active": true,
    "id": "ud-graduate-student-travel-award",
    "state": "current",
-   "proof": "The page is active, with December 2026 award posts.",
+   "proof": "The page says to apply at least 30 days before the conference.",
    "niche": false,
-   "misses": 1
+   "misses": 0,
+   "check": {
+    "keep": "at least 30 days before"
+   }
   },
   {
    "name": "Center for Plastics Innovation summer research",
@@ -4528,7 +4531,52 @@
    "misses": 0
   },
   {
-   "name": "Gates Cambridge Scholarship",
+   "name": "Gates Cambridge Scholarship, US round",
+   "sponsor": "Gates Cambridge Trust",
+   "kind": "fellowship",
+   "amount": "Not stated",
+   "amountMin": 0,
+   "school": "",
+   "levels": [
+    "sr",
+    "alum",
+    "ma"
+   ],
+   "fields": [],
+   "gpa": 0,
+   "cit": [
+    "us"
+   ],
+   "need": false,
+   "conds": [
+    {
+     "k": "abroad",
+     "label": "Open to graduate study abroad"
+    }
+   ],
+   "selfCheck": [],
+   "prefer": "",
+   "deadline": "2026-10-14",
+   "dlKind": "exact",
+   "dlNote": "",
+   "materials": [],
+   "nominate": false,
+   "url": "https://www.gatescambridge.org/apply/timeline/",
+   "source": "https://www.gatescambridge.org/apply/timeline/",
+   "srcKind": "program",
+   "checked": "2026-12-22",
+   "about": "Full funding for a graduate degree at Cambridge.",
+   "note": "For US citizens living in the US. They cannot use the later round.",
+   "active": true,
+   "id": "gates-cambridge-scholarship",
+   "state": "closed",
+   "proof": "The page gives October 14, 2026 for US citizens living in the US.",
+   "niche": false,
+   "misses": 0,
+   "splitSeen": "2027-01-06"
+  },
+  {
+   "name": "Gates Cambridge Scholarship, later round",
    "sponsor": "Gates Cambridge Trust",
    "kind": "fellowship",
    "amount": "Not stated",
@@ -4549,11 +4597,13 @@
      "label": "Open to graduate study abroad"
     }
    ],
-   "selfCheck": [],
+   "selfCheck": [
+    "Not a US citizen living in the US"
+   ],
    "prefer": "",
    "deadline": "2027-01-06",
    "dlKind": "exact",
-   "dlNote": "",
+   "dlNote": "Some courses closed December 8, 2026. Check the date for your course.",
    "materials": [],
    "nominate": false,
    "url": "https://www.gatescambridge.org/apply/timeline/",
@@ -4561,11 +4611,11 @@
    "srcKind": "program",
    "checked": "2026-12-22",
    "about": "Full funding for a graduate degree at Cambridge.",
-   "note": "",
+   "note": "For everyone except US citizens living in the US.",
    "active": true,
-   "id": "gates-cambridge-scholarship",
+   "id": "gates-cambridge-later-round",
    "state": "current",
-   "proof": "The page lists 2027-01-06 as the deadline.",
+   "proof": "The page gives January 6, 2027 for some courses in the later round.",
    "niche": false,
    "misses": 0
   },
