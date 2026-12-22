@@ -67,3 +67,9 @@ test('the award list is well formed', async () => {
   const { awards } = JSON.parse(await readFile(new URL('../site/data/awards.json', import.meta.url))), ids = new Set();
   for (const a of awards) { assert.ok(!ids.has(a.id), a.id); ids.add(a.id); assert.match(a.url, /^https:\/\//); assert.ok(['current', 'waiting', 'closed'].includes(a.state), a.id); assert.match(a.checked, /^\d{4}-\d\d-\d\d$/); if (a.check?.keep) new RegExp(a.check.keep); assert.ok(!/accesslex|fastweb|scholarships\.com|bold\.org/.test(a.url)); }
 });
+
+test('does not open an award when the deadline depends on who applies', () => {
+  const g = pg('<h2>US citizens resident in the USA</h2><p>Application deadline: 14 October 2026</p><h2>All other eligible applicants</h2><p>Application deadline: depends on the course, usually either 8 December 2026 or 6 January 2027</p>');
+  let r = decide(A(), g, T); assert.equal(r.award.state, 'waiting'); assert.equal(r.review.length, 1);
+  r = decide(r.award, g, T); assert.equal(r.review.length, 0);
+});
