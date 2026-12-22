@@ -4575,7 +4575,10 @@
    "proof": "The page gives October 14, 2026 for US citizens living in the US.",
    "niche": false,
    "misses": 0,
-   "splitSeen": "2027-01-06"
+   "splitSeen": "2027-01-06",
+   "check": {
+    "anywhere": true
+   }
   },
   {
    "name": "Gates Cambridge Scholarship, later round",
@@ -4619,7 +4622,10 @@
    "state": "current",
    "proof": "The page gives January 6, 2027 for some courses in the later round.",
    "niche": false,
-   "misses": 0
+   "misses": 0,
+   "check": {
+    "anywhere": true
+   }
   },
   {
    "name": "Marshall Scholarship",
