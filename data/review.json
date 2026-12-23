@@ -1,42 +1,12 @@
 {
  "date": "2026-12-22",
- "changes": [
-  {
-   "id": "gilman-scholarship",
-   "name": "Gilman Scholarship",
-   "change": "opened: due 2027-01-05"
-  }
- ],
+ "changes": [],
  "review": [
   {
-   "id": "blue-hen-success-grant",
-   "name": "Blue Hen Success Grant",
-   "url": "https://sites.udel.edu/successgrant/",
-   "reason": "The site blocks automatic checks. Open the page yourself, then use \"Confirm an award\"."
-  },
-  {
-   "id": "othmer-scholarship-award",
-   "name": "Othmer Scholarship Award",
-   "url": "https://www.aiche.org/community/awards/donald-f-mildred-topp-othmer-scholarship-awards",
-   "reason": "The site blocks automatic checks. Open the page yourself, then use \"Confirm an award\"."
-  },
-  {
-   "id": "john-j-mcketta-undergraduate-scholarship",
-   "name": "John J. McKetta Undergraduate Scholarship",
-   "url": "https://www.aiche.org/community/awards/john-j-mcketta-undergraduate-scholarship",
-   "reason": "The site blocks automatic checks. Open the page yourself, then use \"Confirm an award\"."
-  },
-  {
-   "id": "aiche-minority-affairs-community-scholarship",
-   "name": "AIChE Minority Affairs Community scholarship",
-   "url": "https://www.aiche.org/community/awards/minority-affairs-committees-minority-scholarship-awards-college-students",
-   "reason": "The site blocks automatic checks. Open the page yourself, then use \"Confirm an award\"."
-  },
-  {
-   "id": "gilman-scholarship",
-   "name": "Gilman Scholarship",
-   "url": "https://www.gilmanscholarship.org/",
-   "reason": "Opened with deadline 2027-01-05. Please glance at the page."
+   "id": "astronaut-scholarship",
+   "name": "Astronaut Scholarship",
+   "url": "https://www.astronautscholarship.org/universities/",
+   "reason": "The page could not be read (fetch failed)."
   }
  ]
 }
