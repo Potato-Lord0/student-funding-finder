@@ -1,0 +1,56 @@
+name: Inbox
+# Runs only for the repository owner: answers from the review page, or "approve" on a suggestion.
+on:
+  issues:
+    types: [opened]
+  issue_comment:
+    types: [created]
+permissions:
+  contents: write
+  issues: write
+  pages: write
+  id-token: write
+concurrency:
+  group: data
+jobs:
+  apply:
+    if: >-
+      (github.event_name == 'issues' && github.event.issue.user.login == github.repository_owner && startsWith(github.event.issue.title, 'Confirm awards'))
+      || (github.event_name == 'issue_comment' && github.event.comment.user.login == github.repository_owner && github.event.issue.state == 'open' && !github.event.issue.pull_request && startsWith(github.event.issue.title, 'New award') && (startsWith(github.event.comment.body, 'approve') || startsWith(github.event.comment.body, 'Approve')))
+    runs-on: ubuntu-latest
+    outputs:
+      ok: ${{ steps.go.outputs.ok }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+      - id: go
+        env:
+          BODY: ${{ github.event.issue.body }}
+          MODE: ${{ github.event_name == 'issues' && 'confirm' || 'add' }}
+          REPLY: ${{ runner.temp }}/reply.md
+        run: node scripts/inbox.mjs "$MODE"
+      - if: steps.go.outputs.ok == 'true'
+        run: |
+          npm test
+          git config user.name 'award-inbox'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add site/data
+          git diff --cached --quiet || git commit -m 'Update awards from the inbox'
+          git pull --rebase origin main
+          git push
+      - if: always() && steps.go.outcome == 'success'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          N: ${{ github.event.issue.number }}
+          OK: ${{ steps.go.outputs.ok }}
+        run: |
+          gh issue comment "$N" --repo "$GITHUB_REPOSITORY" --body-file "$RUNNER_TEMP/reply.md"
+          if [ "$OK" = true ]; then gh issue close "$N" --repo "$GITHUB_REPOSITORY"; fi
+  publish:
+    needs: apply
+    if: needs.apply.outputs.ok == 'true'
+    uses: ./.github/workflows/deploy.yml
