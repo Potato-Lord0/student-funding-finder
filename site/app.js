@@ -3,7 +3,7 @@ const $ = s => document.querySelector(s), main = $('#main');
 const esc = v => String(v ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const safeUrl = u => /^https:\/\//.test(u || '') ? u : '';
 const words = t => (String(t || '').trim().match(/\S+/g) || []).length;
-const S = {awards: [], mine: {}, loaded: false, err: '', db: null, uid: null, sample: null, dl: null, web: false, local: false, form: null, filt: {q: '', kind: '', tab: 'fit', sort: 'best', due: '', min: '', direct: false, cal: false, tags: []}, meta: null, found: [], busy: '', out: {}, drafts: {}};
+const S = {awards: [], mine: {}, loaded: false, err: '', db: null, uid: null, sample: null, dl: null, web: false, local: false, form: null, filt: {q: '', kind: '', tab: 'fit', sort: 'best', due: '', min: '', direct: false, cal: false, tags: []}, meta: null, found: [], busy: '', out: {}, drafts: {}, eq: {}, ans: {}, review: null};
 const LS = 'student-funding-finder';
 const issue = (title, body) => REPO ? `https://github.com/${REPO}/issues/new?title=${encodeURIComponent(title)}&body=${encodeURIComponent(body)}` : '';
 function saveFile(name, text, type) { const u = URL.createObjectURL(new Blob([text], {type})), a = document.createElement('a'); a.href = u; a.download = name; a.click(); setTimeout(() => URL.revokeObjectURL(u), 5000); }
@@ -54,7 +54,7 @@ function route() {
   document.body.classList.toggle('home', h === 'matches');
   if (!S.loaded) { main.innerHTML = S.err ? '<div class="grid"><h2>The award list didn\'t load</h2><p>' + esc(S.err) + '</p></div>' : '<p>Loading the award list.</p>'; return; }
   if (h.startsWith('award-')) return vAward(h.slice(6));
-  ({profile: vProfile, tracker: vTracker, discover: vDiscover, questions: vQuestions}[h] || vMatches)();
+  ({profile: vProfile, tracker: vTracker, discover: vDiscover, questions: vQuestions, review: vReview}[h] || vMatches)();
 }
 function ranked() { return rank(all(), profile()); }
 
@@ -120,15 +120,28 @@ function vAward(id) {
   ${REPO && a.srcKind !== 'mine' ? `<p style="margin-top:14px"><a class="btn" target="_blank" rel="noopener" href="${esc(issue('Problem: ' + a.name, 'Award code: ' + a.id + '\nPage: ' + a.url + '\n\nWhat is wrong (expired, wrong amount, wrong rules, broken link)?\n'))}">Report a problem</a></p>` : ''}</section></div>
   ${t ? `<section class="grid"><h2>Application essay</h2>${essay(a, t)}</section>` : '<section class="box"><h2>Ready to apply?</h2><p>Choose Start application to get a checklist for this award and a place to write your essay.</p></section>'}</div>`;
 }
+function curEssay(a, t) { const list = essayList(a, t), k = S.eq[a.id]; return list.find(e => e.key === k) || list.find(e => e.draft) || list[0]; }
+const draftOf = (a, e) => S.drafts[a.id + '|' + e.key] ?? e.draft;
+const pastEssays = (id, key) => Object.entries(S.mine).filter(([k]) => k.startsWith('t-')).flatMap(([k, t]) => { const a = find(k.slice(2)); return a ? essayList(a, t).map(e => ({id: a.id, key: e.key, award: a.name, q: e.q, draft: draftOf(a, e), a})) : []; }).filter(p => words(p.draft) >= 20 && !(p.id === id && p.key === key));
+const sizeText = (text, e) => { const n = sizeOf(text, e.unit), over = e.limit && n > +e.limit; return `<span class="${over ? 'no' : ''}">${n} ${e.unit}${e.limit ? ' of ' + esc(e.limit) + (over ? ', over the limit' : '') : ''}</span>`; };
 function essay(a, t) {
-  const d = S.drafts[a.id] ?? t?.draft ?? '', n = (profile().facts || []).length;
-  return `<label>Essay question<textarea id="prompt" rows="3" placeholder="Paste the exact question from the application">${esc(t?.prompt || '')}</textarea></label>
-  <label style="max-width:180px">Word limit<input id="limit" type="number" min="0" inputmode="numeric" value="${esc(t?.limit || '')}"></label>
-  <label>Your draft<textarea id="draft">${esc(d)}</textarea></label><div class="row"><small id="wc">${words(d)} words${t?.limit ? ' of ' + esc(t.limit) : ''}</small><button id="copy">Copy</button><button id="dlt">Download</button></div>
-  <div class="box"><h3>Your facts</h3>${n ? `<p class="s">The closest facts to this award and question come first. Choose one to add it to your draft.</p><div class="row">${words(d) ? '' : '<button id="starter">Start from my facts</button>'}<button id="nums">Check numbers</button><span id="numout" role="status"></span></div><details${d ? '' : ' open'}><summary>Show ${n} ${n === 1 ? 'fact' : 'facts'}</summary><ul class="c">${bestFacts(a, t).map(({f, i, n}) => `<li><span>${esc(f)}${n ? '<br><small>Related</small>' : ''}</span><button data-fact="${i}" aria-label="Add: ${esc(f.slice(0, 80))}">Add</button></li>`).join('')}</ul></details>` : '<p>Add your resume to see your facts here while you write.</p><p><a class="btn go" href="#profile">Add my resume</a></p>'}</div>
-  <div class="box"><h3>Your voice</h3>${voice().samples.length ? `<p class="s">Compares this draft with your writing samples. It counts patterns, so use your own judgment.</p><div class="row"><button id="vcheck">Does this sound like me?</button><button id="vcopy">Copy a request for an AI tool</button></div><div id="vout" role="status"></div><p class="s">This site has no AI. The copied request holds your facts and samples, and goes nowhere unless you paste it. Check that your program allows AI help first.</p>` : '<p>Add something you wrote, and this can tell you where a draft stops sounding like you.</p><p><a class="btn" href="#profile">Add writing samples</a></p>'}</div>`;
+  const list = essayList(a, t), e = curEssay(a, t), d = draftOf(a, e), n = (profile().facts || []).length, given = list.filter(x => x.given && !x.old).length, past = pastEssays(a.id, e.key), near = !words(d) && past.length ? rankPast(e.q, past)[0] : null;
+  return `${given ? `<p class="s">${given === 1 ? 'This question comes' : 'These questions come'} from the sponsor${a.essaySource && safeUrl(a.essaySource) ? ` (<a href="${esc(a.essaySource)}" target="_blank" rel="noopener">see the original</a>)` : ''}. Check that the live application still matches.</p>` : ''}
+  ${a.aiNote ? `<p class="warn">${esc(a.aiNote)}</p>` : ''}
+  ${list.length > 1 ? `<label>Question<select id="eq">${list.map((x, i) => `<option value="${esc(x.key)}"${x.key === e.key ? ' selected' : ''}>${esc(x.key === 'own' ? 'Another question' : (i + 1) + '. ' + (x.q.length > 70 ? x.q.slice(0, 67) + '...' : x.q))}${words(draftOf(a, x)) ? ' (started)' : ''}</option>`).join('')}</select></label>` : ''}
+  ${e.given ? `<div class="box"><p><b>${esc(e.q)}</b></p>${e.topic ? '<p class="s">This is a summary of the topic. The full question is in the application.</p>' : ''}${e.old ? '<p class="s">The sponsor no longer lists this question. Your answer is kept.</p>' : ''}</div><input type="hidden" id="prompt" value="${esc(e.q)}"><input type="hidden" id="limit" value="${esc(e.limit)}">`
+    : `${given ? '' : '<p class="s">The sponsor doesn\'t post its questions publicly. Start with a common one, or paste the real one when you see it.</p>'}<label>Common questions<select id="common"><option value="">Choose one</option>${COMMON.map(x => `<option>${esc(x)}</option>`).join('')}</select></label><label>Essay question<textarea id="prompt" rows="3" placeholder="Paste the exact question from the application">${esc(e.q)}</textarea></label>
+  <label style="max-width:180px">Word limit<input id="limit" type="number" min="0" inputmode="numeric" value="${esc(e.limit)}"></label>`}
+  ${near?.similar ? `<div class="box"><p>You answered a similar question for <b>${esc(near.award)}</b>. Both ask about ${esc(near.shared.join(' and ') || 'the same thing')}.</p><div class="row"><button class="go" data-reuse="0">Reuse that answer</button></div></div>` : ''}
+  <label>Your draft<textarea id="draft">${esc(d)}</textarea></label><div class="row"><small id="wc">${sizeText(d, e)}</small><button id="reuse" aria-expanded="false">Reuse an essay</button><button id="copy">Copy</button><button id="dlt">Download</button></div><div id="past" role="status"></div>
+  <div class="box"><h3>Your facts</h3>${n ? `<p class="s">The closest facts to this award and question come first. Choose one to add it to your draft.</p><div class="row">${words(d) ? '' : '<button id="starter">Start from my facts</button>'}<button id="nums">Check numbers</button><span id="numout" role="status"></span></div><details${d ? '' : ' open'}><summary>Show ${n} ${n === 1 ? 'fact' : 'facts'}</summary><ul class="c">${bestFacts(a, e.q).map(({f, i, n}) => `<li><span>${esc(f)}${n ? '<br><small>Related</small>' : ''}</span><button data-fact="${i}" aria-label="Add: ${esc(f.slice(0, 80))}">Add</button></li>`).join('')}</ul></details>` : '<p>Add your resume to see your facts here while you write.</p><p><a class="btn go" href="#profile">Add my resume</a></p>'}</div>
+  <div class="box"><h3>Your voice</h3>${voice().samples.length ? `<p class="s">Compares this draft with your writing samples. It counts patterns, so use your own judgment.</p><div class="row"><button id="vcheck">Does this sound like me?</button>${a.ai === 'no' ? '' : '<button id="vcopy">Copy a request for an AI tool</button>'}</div><div id="vout" role="status"></div>${a.ai === 'no' ? '' : '<p class="s">This site has no AI. The copied request holds your facts and samples, and goes nowhere unless you paste it. Check that your program allows AI help first.</p>'}` : '<p>Add something you wrote, and this can tell you where a draft stops sounding like you.</p><p><a class="btn" href="#profile">Add writing samples</a></p>'}</div>`;
 }
-function bestFacts(a, t) { return rankFacts(profile().facts || [], [a.name, a.about, ...tagsOf(a).map(x => TAG_NAME[x]), $('#prompt')?.value ?? t?.prompt ?? ''].join(' ')); }
+function showPast(a) {
+  const e = curEssay(a, track(a.id)), xs = rankPast($('#prompt').value || e.q, pastEssays(a.id, e.key)).slice(0, 12);
+  $('#past').innerHTML = xs.length ? `<div class="box"><h3>Your past answers</h3><p class="s">The closest questions come first.</p><ul class="c">${xs.map((p, i) => `<li><span><b>${esc(p.award)}</b>${p.similar ? ' <span class="fit">Similar</span>' : ''}<br><small>${esc(p.q || 'No question saved')}</small><details><summary>${words(p.draft)} words</summary><p style="white-space:pre-wrap">${esc(p.draft)}</p></details></span><button data-reuse="${i}" aria-label="Use the answer for ${esc(p.award)}">Use this</button></li>`).join('')}</ul></div>` : '<p class="box">Nothing to reuse yet. Answers of 20 words or more from your other applications will appear here.</p>';
+}
+function bestFacts(a, q) { return rankFacts(profile().facts || [], [a.name, a.about, ...tagsOf(a).map(x => TAG_NAME[x]), q || ''].join(' ')); }
 
 function blankForm() { const p = profile(); return {name: p.name || '', school: p.school || '', level: p.level || '', major: p.major || '', fields: [...(p.fields || [])], gpa: p.gpa || '', cit: p.cit || '', need: p.need ?? null, goals: p.goals || '', facts: (p.facts || []).join('\n'), flags: {...(p.flags || {})}}; }
 function vProfile() {
@@ -181,10 +194,37 @@ function vTracker() {
 function vDiscover() {
   const own = Object.entries(S.mine).filter(([k]) => k.startsWith('x-')).map(([, v]) => v);
   main.innerHTML = `<div class="grid" style="gap:28px"><div><h1>Add an award</h1><p style="margin-top:8px">Found one that isn't on the list? Add it here to track it with the rest. Use the sponsor's own page, because scholarship databases are often out of date.</p></div>
-  <form id="own" class="grid"><div class="g2"><label>Name<input id="o-name" required maxlength="140"></label><label>Sponsor<input id="o-sponsor" maxlength="120"></label><label>Deadline<input id="o-deadline" type="date" required></label><label>Amount<input id="o-amount" maxlength="80" placeholder="$1,000"></label></div><label>Official page<input id="o-url" type="url" required placeholder="https://"></label><label>Who can apply<textarea id="o-rules" rows="2" maxlength="400"></textarea></label><div><button class="go" type="submit">Add to my list</button></div></form>
-  ${own.length ? `<section><h2>Added by you</h2><ul class="c" style="margin-top:12px">${own.map(a => `<li><span><a href="#award-${esc(a.id)}">${esc(a.name)}</a><br><small>${esc(due(a, daysLeft(a.deadline)).filter(Boolean).join(', '))}</small></span><button data-own="${esc(a.id)}">Remove</button></li>`).join('')}</ul></section>` : ''}
-  ${REPO ? `<p>To suggest one for everybody, <a target="_blank" rel="noopener" href="${esc(issue('New award: ', 'Name:\nOfficial page:\nDeadline:\nAmount:\nWho can apply:\n'))}">send it on GitHub</a>.</p>` : ''}</div>`;
+  <form id="own" class="grid" style="gap:18px"><div class="g2"><label>Name<input id="o-name" required maxlength="140"></label><label>Sponsor<input id="o-sponsor" maxlength="120"></label><label>Deadline<input id="o-deadline" type="date" required></label><label>Amount<input id="o-amount" maxlength="80" placeholder="$1,000"></label></div><label>Official page<input id="o-url" type="url" required placeholder="https://"></label><label>Who can apply<textarea id="o-rules" rows="2" maxlength="400"></textarea></label><label>Essay question, if you know it<textarea id="o-essay" rows="2" maxlength="400"></textarea></label>
+  <fieldset style="border:0;padding:0;margin:0"><legend style="font-weight:600;padding:0">Who it's for</legend><div class="row"><label class="ck"><input type="checkbox" id="o-ud">UD students only</label>${[['fr', 'First-year'], ['so', 'Sophomore'], ['jr', 'Junior'], ['sr', 'Senior'], ['gr', 'Graduate']].map(x => `<label class="ck"><input type="checkbox" data-olv="${x[0]}" value="${x[1]}">${x[1]}</label>`).join('')}</div></fieldset>
+  <div class="row"><button class="go" type="submit">Add to my list</button>${REPO ? '<button type="submit" value="all" id="o-all">Suggest for everyone</button>' : ''}</div>${REPO ? '<p class="s">Suggest for everyone also adds it to your own list. It opens GitHub with the details filled in, and the site\'s owner reviews it before anyone else sees it. GitHub needs a free account. Without one, copy the details and send them to the owner.</p><div id="sugg" role="status"></div>' : ''}</form>
+  ${own.length ? `<section><h2>Added by you</h2><ul class="c" style="margin-top:12px">${own.map(a => `<li><span><a href="#award-${esc(a.id)}">${esc(a.name)}</a><br><small>${esc(due(a, daysLeft(a.deadline)).filter(Boolean).join(', '))}${a.shared ? '. Suggested ' + esc(dateText(a.shared)) : ''}</small></span><span class="row">${REPO && daysLeft(a.deadline) >= 0 ? `<button data-share="${esc(a.id)}">${a.shared ? 'Suggest again' : 'Suggest for everyone'}</button>` : ''}<button data-own="${esc(a.id)}">Remove</button></span></li>`).join('')}</ul></section>` : ''}
+  ${REPO ? '<p class="s"><a href="#review">Review page for the site\'s owner</a></p>' : ''}</div>`;
 }
+const suggestion = a => ['Name: ' + a.name, 'Sponsor: ' + (a.sponsor || ''), 'Official page: ' + a.url, 'Deadline: ' + a.deadline, 'Amount: ' + (a.amount === 'Not stated' ? '' : a.amount), 'UD students only: ' + (a.school === 'udel' ? 'yes' : 'no'), 'Class years: ' + (a.who || []).join(', '), 'Who can apply: ' + (a.selfCheck?.[0] || '').replace(/\s+/g, ' '), 'Essay question: ' + (a.essays?.[0]?.q || '').replace(/\s+/g, ' ')].join('\n');
+function share(a) {
+  put('x-' + a.id, {...a, shared: todayISO()}); const url = issue('New award: ' + a.name, suggestion(a) + '\n\nOwner: check the official page, then comment "approve" to publish this. Close it to turn it down.\n');
+  const w = window.open(url, '_blank', 'noopener'); vDiscover();
+  $('#sugg').innerHTML = `<div class="box"><p><b>One more step:</b> choose Create on the GitHub page to send it.</p><div class="row"><a class="btn" href="${esc(url)}" target="_blank" rel="noopener">Open GitHub</a><button data-copysug="${esc(a.id)}">Copy the details instead</button></div></div>`; $('#sugg').scrollIntoView({block: 'center'});
+}
+
+/* ---------- Review: for the owner. The answers only count when the owner's GitHub account sends them. ---------- */
+async function vReview() {
+  main.innerHTML = '<p>Loading the review list.</p>';
+  if (!S.review) { try { const r = await fetch('data/review.json', {cache: 'no-cache'}); S.review = r.ok ? (await r.json()).review : []; } catch { S.review = []; } }
+  if (location.hash !== '#review') return;
+  const why = {}; for (const x of S.review) if (find(x.id)) (why[x.id] = why[x.id] || []).push(x.reason);
+  for (const a of S.awards) if (a.state === 'current' && !why[a.id]) { const age = -(daysLeft(a.checked) ?? 0), dl = daysLeft(a.deadline); if (age >= 21 && !(dl !== null && dl < 0)) why[a.id] = [`Last confirmed ${age} days ago. It stops showing as open after 35.`]; }
+  const ids = Object.keys(why).filter(id => -(daysLeft(find(id).checked) ?? -99) > 17 || !/blocks automatic/.test(why[id].join())), later = Object.keys(why).length - ids.length, by = {};
+  for (const id of ids) (by[find(id).url] = by[find(id).url] || []).push(find(id));
+  const n = Object.keys(S.ans).length, btn = (a, v, l) => `<button data-ans="${esc(a.id)}" data-v="${v}" aria-pressed="${S.ans[a.id]?.s === v}" aria-label="${l}: ${esc(a.name)}">${l}</button>`;
+  main.innerHTML = `<div class="grid" style="gap:28px"><div><h1>Review awards</h1><p style="margin-top:8px">For the site's owner. Open each page, choose what you see, then send everything at once. GitHub updates the website by itself.</p></div>
+  ${ids.length ? Object.entries(by).map(([u, xs]) => `<section class="box"><p><a class="btn" href="${esc(safeUrl(u))}" target="_blank" rel="noopener">Open the official page</a></p>${xs.map(a => `<div style="border-top:1px solid var(--line);padding-top:14px"><h3>${esc(a.name)}</h3><p class="s">${esc(why[a.id].join(' '))}</p><p>Saved deadline: <b>${esc(a.deadline ? dateText(a.deadline) : 'none')}</b></p><div class="row">${a.deadline && daysLeft(a.deadline) >= 0 || ['rolling', 'varies'].includes(a.dlKind) ? btn(a, 'same', 'Still right') : ''}${btn(a, 'waiting', 'No date posted')}${btn(a, 'closed', 'Closed')}<label style="display:flex;align-items:center;gap:8px">New date<input type="date" data-newdate="${esc(a.id)}" style="width:auto" value="${esc(S.ans[a.id]?.s === 'new' ? S.ans[a.id].d : '')}"></label></div></div>`).join('')}</section>`).join('') : `<p>Nothing needs you today.</p>`}
+  ${later ? `<p class="s">${later} more on blocked sites were confirmed in the last few weeks, so they can wait.</p>` : ''}
+  ${ids.length ? `<div class="row"><a class="btn go" id="sendans" target="_blank" rel="noopener" href="${esc(ansUrl())}"${n ? '' : ' aria-disabled="true"'}>Send my answers</a><span id="ansn">${n} of ${ids.length} answered</span></div><p class="s">This opens GitHub with your answers filled in. Choose Create there. It only works from the account that owns the site.</p>` : ''}
+  ${REPO ? `<section class="box"><h2>Suggestions from students</h2><p>Open one, check the sponsor's page, then comment <b>approve</b> to publish it. Close it to turn it down.</p><p><a class="btn" target="_blank" rel="noopener" href="https://github.com/${REPO}/issues?q=${encodeURIComponent('is:issue is:open in:title "New award"')}">See suggestions</a></p></section>` : ''}</div>`;
+}
+function ansUrl() { return issue('Confirm awards ' + todayISO(), 'Answers from the review page. Choose Create to save them.\n\n' + Object.entries(S.ans).map(([id, x]) => `${id} | ${x.s === 'same' || x.s === 'new' ? 'open' : x.s}${x.s === 'new' ? ' | ' + x.d : ''}`).join('\n') + '\n'); }
+function ansDone() { const n = Object.keys(S.ans).length, l = $('#sendans'); if (!l) return; l.href = ansUrl() || '#review'; n ? l.removeAttribute('aria-disabled') : l.setAttribute('aria-disabled', 'true'); $('#ansn').textContent = $('#ansn').textContent.replace(/^\d+/, n); }
 
 /* ---------- Files ---------- */
 const loadScript = src => new Promise((ok, no) => { const s = document.createElement('script'); s.src = src; s.onload = ok; s.onerror = () => no(new Error('load')); document.head.append(s); });
@@ -243,6 +283,8 @@ async function readSamples() {
 const edit = (id, ch) => put('t-' + id, {stage: 'saved', done: [], prompt: '', limit: '', draft: '', prev: '', ...track(id), ...ch});
 let dt; const pend = {};
 function flush() { clearTimeout(dt); for (const id in pend) { const c = pend[id]; delete pend[id]; edit(id, c); } }
+/* Save one essay. The student's own question keeps the original fields, so older data still works. */
+function saveEssay(id, ch) { const a = find(id), e = curEssay(a, track(id)); if (e.key === 'own') return later(id, ch); if (!('draft' in ch)) return; const all = pend[id]?.e || track(id)?.e || {}; later(id, {e: {...all, [e.key]: {q: e.q, limit: e.limit, unit: e.unit, draft: ch.draft}}}); }
 function later(id, ch) { pend[id] = {...pend[id], ...ch}; clearTimeout(dt); dt = setTimeout(flush, 900); }
 const cur = () => location.hash.startsWith('#award-') ? location.hash.slice(7) : '';
 
@@ -259,20 +301,29 @@ document.addEventListener('click', async e => {
   if (d.goto) { S.filt.tags = [d.goto]; S.filt.tab = 'all'; S.filt.seen = true; S.filt.q = ''; location.hash = 'matches'; return; }
   if (d.like) { const p = JSON.parse(JSON.stringify(profile())), s = new Set(p.interests || []); s.has(d.like) ? s.delete(d.like) : s.add(d.like); p.interests = [...s]; S.form = null; put('profile', p); b.setAttribute('aria-pressed', s.has(d.like)); return; }
   if (d.vdel) { const v = JSON.parse(JSON.stringify(voice())); v.samples.splice(+d.vdel, 1); put('voice', v); vProfile(); $('#voice').scrollIntoView(); return; }
+  if (d.reuse) {
+    const a = find(id), e = curEssay(a, track(id)), p = rankPast($('#prompt').value || e.q, pastEssays(id, e.key))[+d.reuse], t = $('#draft'); if (!p) return;
+    t.value = (t.value.trim() ? t.value.trim() + '\n\n' : '') + p.draft; t.dispatchEvent(new Event('input', {bubbles: true})); flush(); vAward(id); const old = leftovers(p.draft, p.a, a);
+    $('#past').innerHTML = `<p class="warn">${old.length ? 'This still mentions ' + esc(old.join(', ')) + '. Change that before you send it.' : 'Copied in. Rework it so it answers this question.'}</p>`; $('#draft').focus(); return;
+  }
+  if (d.ans) { S.ans[d.ans]?.s === d.v ? delete S.ans[d.ans] : S.ans[d.ans] = {s: d.v}; b.closest('.row').querySelectorAll('[data-ans]').forEach(x => x.setAttribute('aria-pressed', S.ans[d.ans]?.s === x.dataset.v)); b.closest('.row').querySelector('[data-newdate]').value = ''; return ansDone(); }
+  if (d.share) return share(find(d.share));
+  if (d.copysug) { const text = suggestion(find(d.copysug)); try { await navigator.clipboard.writeText(text); say('Copied. Send it to the site\'s owner.'); } catch { saveFile('award-suggestion.txt', text, 'text/plain'); say('Copying was blocked, so it was saved as a file.'); } return; }
   if (d.tab) { S.filt.tab = d.tab; vMatches(); $(`[data-tab="${d.tab}"]`).focus(); return; }
   if (d.fact) { const t = $('#draft'), f = profile().facts[+d.fact]; t.value += (t.value && !/\s$/.test(t.value) ? ' ' : '') + f; t.dispatchEvent(new Event('input', {bubbles: true})); say('Added to your draft.'); return; }
   if (d.own) { if (b.textContent !== 'Remove for good') { b.textContent = 'Remove for good'; return; } put('x-' + d.own, null); put('t-' + d.own, null); return vDiscover(); }
   if (d.drop) { const k = d.drop; if (b.textContent !== 'Remove it and its draft') { b.textContent = 'Remove it and its draft'; return; } put('t-' + k, null); return vTracker(); }
   switch (b.id) {
+    case 'reuse': { const on = b.getAttribute('aria-expanded') !== 'true'; b.setAttribute('aria-expanded', on); if (on) showPast(find(id)); else $('#past').innerHTML = ''; break; }
     case 'cal': S.filt.cal = !S.filt.cal; vMatches(); $('#cal').focus(); break;
     case 'save': edit(id, {}); say('Added to your tracker.'); route(); break;
     case 'import': importFiles(); break;
     case 'tagclear': { S.filt.tags = []; const l = ranked(); $('#tagf').innerHTML = tagChips(l); drawList(l); break; }
     case 'vadd': readSamples(); break;
     case 'vlinks': { const l = $('#v-linkedin').value.trim(), s = $('#v-site').value.trim(); if (l && !/^https:\/\/([\w-]+\.)?linkedin\.com\/in\/[^\s/]+/i.test(l)) { say('Use your full profile link, such as https://www.linkedin.com/in/you'); $('#v-linkedin').focus(); break; } if (s && !safeUrl(s)) { say('The website link must start with https://'); $('#v-site').focus(); break; } put('voice', {...voice(), linkedin: l, site: s}); say('Links saved.'); break; }
-    case 'starter': { if (words($('#draft').value)) { say('Your draft already has text.'); break; } const a = find(id), best = bestFacts(a).map(x => x.f), t = $('#draft'); t.value = starter(profile(), best, a.name); t.dispatchEvent(new Event('input', {bubbles: true})); b.remove(); t.focus(); say('Outline added. Replace everything in brackets.'); break; }
+    case 'starter': { if (words($('#draft').value)) { say('Your draft already has text.'); break; } const a = find(id), best = bestFacts(a, $('#prompt').value).map(x => x.f), t = $('#draft'); t.value = starter(profile(), best, a.name); t.dispatchEvent(new Event('input', {bubbles: true})); b.remove(); t.focus(); say('Outline added. Replace everything in brackets.'); break; }
     case 'vcheck': { const r = compareVoice($('#draft').value, sampleText(), [...(profile().facts || []), $('#prompt').value, find(id).name, find(id).about, profile().goals || ''].join(' ')); $('#vout').innerHTML = r.error ? `<p>${esc(r.error)}</p>` : `${r.notes.length ? `<ul class="plain">${r.notes.map(x => `<li>${esc(x)}</li>`).join('')}</ul>` : '<p>Nothing stands out. This is close to how you usually write.</p>'}${r.rough ? '<p class="s">This is a rough guide until you add about 300 words of samples.</p>' : ''}`; break; }
-    case 'vcopy': { flush(); const a = find(id), o = voiceOf(sampleText()), text = helpRequest({award: a, question: $('#prompt').value.trim(), limit: $('#limit').value, facts: bestFacts(a).map(x => x.f), goals: profile().goals, samples: sampleText(), voice: o ? describeVoice(o) : [], draft: $('#draft').value.trim()}); try { await navigator.clipboard.writeText(text); say('Copied. Paste it into the AI tool you use.'); } catch { saveFile('essay-request.txt', text, 'text/plain'); say('Copying was blocked, so it was saved as a file.'); } break; }
+    case 'vcopy': { flush(); const a = find(id), o = voiceOf(sampleText()), text = helpRequest({award: a, question: $('#prompt').value.trim(), limit: $('#limit').value, unit: curEssay(a, track(id)).unit, facts: bestFacts(a, $('#prompt').value).map(x => x.f), goals: profile().goals, samples: sampleText(), voice: o ? describeVoice(o) : [], draft: $('#draft').value.trim()}); try { await navigator.clipboard.writeText(text); say('Copied. Paste it into the AI tool you use.'); } catch { saveFile('essay-request.txt', text, 'text/plain'); say('Copying was blocked, so it was saved as a file.'); } break; }
     case 'nums': { const x = unsupportedNumbers($('#draft').value, [...profile().facts, profile().gpa || '', $('#prompt').value]); $('#numout').textContent = x.length ? 'Not in your facts: ' + x.join(', ') : 'Every number matches your facts.'; break; }
     case 'bk': saveFile('student-funding-backup-' + todayISO() + '.json', JSON.stringify({app: LS, saved: S.mine}, null, 1), 'application/json'); break;
     case 'copy': try { await navigator.clipboard.writeText($('#draft').value); say('Copied.'); } catch { $('#draft').select(); say('Copying was blocked. The text is selected, so copy it from there.'); } break;
@@ -285,9 +336,9 @@ document.addEventListener('input', e => {
   const t = e.target, id = cur();
   if (t.id === 'q') { S.filt.q = t.value; return drawList(); }
   if (id && ['draft', 'prompt', 'limit'].includes(t.id)) {
-    if (t.id === 'draft') S.drafts[id] = t.value;
-    $('#wc').textContent = words($('#draft').value) + ' words' + ($('#limit').value ? ' of ' + $('#limit').value : '');
-    return later(id, {[t.id]: t.value});
+    const e = curEssay(find(id), track(id)); if (t.id === 'draft') S.drafts[id + '|' + e.key] = t.value;
+    $('#wc').innerHTML = sizeText($('#draft').value, {...e, limit: $('#limit').value});
+    return saveEssay(id, {[t.id]: t.value});
   }
   if (t.id === 'kw') { const p = JSON.parse(JSON.stringify(profile())); p.keywords = t.value; S.form = null; put('profile', p); $('#kwout').innerHTML = kwNote(); return; }
   if (t.closest('#pf')) readForm();
@@ -298,6 +349,9 @@ document.addEventListener('change', e => {
   if (['kind', 'sort', 'due', 'min'].includes(t.id)) { S.filt[t.id] = t.value; drawList(); }
   if (t.id === 'bkin' && t.files[0]) t.files[0].text().then(x => { const d = JSON.parse(x); if (d.app !== LS || !d.saved || typeof d.saved !== 'object') throw 0; const ok = {}; for (const [k, v] of Object.entries(d.saved)) if (/^(profile$|voice$|[tx]-[\w-]+$)/.test(k) && v && typeof v === 'object') ok[k] = v; S.mine = {...S.mine, ...ok}; S.form = null; saveLocal(); vProfile(); say('Backup restored.'); }).catch(() => say('That is not a backup from this app.'));
   if (t.id === 'direct') { S.filt.direct = t.checked; drawList(); }
+  if (t.id === 'eq') { flush(); S.eq[cur()] = t.value; const y = scrollY; vAward(cur()); scrollTo(0, y); $('#eq').focus(); }
+  if (t.id === 'common' && t.value) { const p = $('#prompt'); p.value = t.value; p.dispatchEvent(new Event('input', {bubbles: true})); }
+  if (t.dataset.newdate) { const id = t.dataset.newdate; if (t.value && daysLeft(t.value) < 0) { say('That date has passed. Choose Closed instead.'); t.value = ''; } t.value ? S.ans[id] = {s: 'new', d: t.value} : delete S.ans[id]; t.closest('.row').querySelectorAll('[data-ans]').forEach(x => x.setAttribute('aria-pressed', false)); ansDone(); }
   if (t.id === 'stage') { flush(); edit(cur(), {stage: t.value}); say('Stage updated.'); }
   if (t.dataset.step) { const a = find(t.dataset.id), k = steps(a)[+t.dataset.step], s = new Set(doneOf(track(a.id))); t.checked ? s.add(k) : s.delete(k); edit(a.id, {doneT: [...s]}); const y = scrollY, id = t.id; vTracker(); document.getElementById(id)?.closest('details')?.setAttribute('open', ''); document.getElementById(id)?.focus(); scrollTo(0, y); }
 });
@@ -307,7 +361,8 @@ document.addEventListener('submit', async e => {
   if (e.target.id === 'qs') { const v = k => $('#qs-' + k).value.trim(), g = v('gpa'); if (g && !(parseFloat(g) > 0 && parseFloat(g) <= 4.3)) { say('Enter a GPA between 0 and 4.3, or leave it empty.'); return $('#qs-gpa').focus(); }
     S.form = null; S.filt.tab = 'all'; S.filt.seen = false; document.activeElement?.blur(); if (await put('profile', {name: '', school: v('school'), level: v('level'), major: v('major'), fields: guessFields(v('major')), gpa: g, cit: v('cit'), goals: '', facts: [], flags: {}})) { route(); scrollTo(0, 0); } return; }
   if (e.target.id === 'own') { const v = k => $('#o-' + k).value.trim(), id = 'my-' + v('name').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 50); if (!safeUrl(v('url'))) { say('The link must start with https://'); return $('#o-url').focus(); } if (daysLeft(v('deadline')) < 0) { say('That deadline has passed.'); return $('#o-deadline').focus(); }
-    put('x-' + id, {id, name: v('name'), sponsor: v('sponsor'), kind: 'scholarship', amount: v('amount') || 'Not stated', amountMin: parseInt(v('amount').replace(/[^\d]/g, '')) || 0, levels: [], fields: [], cit: [], conds: [], selfCheck: v('rules') ? [v('rules')] : [], deadline: v('deadline'), dlKind: 'exact', dlNote: '', materials: [], nominate: false, url: v('url'), source: v('url'), srcKind: 'mine', state: 'current', proof: 'Added by you.', checked: todayISO(), about: v('rules') || 'Added by you.', note: ''}); say('Added to your list.'); return vDiscover(); }
+    const who = [...document.querySelectorAll('[data-olv]:checked')], lv = who.flatMap(x => x.dataset.olv === 'gr' ? ['ma', 'phd1', 'phd2'] : [x.dataset.olv]);
+    const rec = {id, name: v('name'), sponsor: v('sponsor'), kind: 'scholarship', amount: v('amount') || 'Not stated', amountMin: parseInt((v('amount').match(/\d[\d,]*/) || ['0'])[0].replace(/,/g, '')) || 0, school: $('#o-ud').checked ? 'udel' : '', who: who.map(x => x.value), ...(v('essay') ? {essays: [{q: v('essay')}]} : {}), levels: lv, fields: [], cit: [], conds: [], selfCheck: v('rules') ? [v('rules')] : [], deadline: v('deadline'), dlKind: 'exact', dlNote: '', materials: [], nominate: false, url: v('url'), source: v('url'), srcKind: 'mine', state: 'current', proof: 'Added by you.', checked: todayISO(), about: v('rules') || 'Added by you.', note: ''}; put('x-' + id, rec); if (e.submitter?.value === 'all') return share(rec); say('Added to your list.'); return vDiscover(); }
   if (e.target.id !== 'pf') return; readForm(); const f = S.form, g = f.gpa.trim();
   if (g && !(parseFloat(g) > 0 && parseFloat(g) <= 4.3)) { say('Enter a GPA between 0 and 4.3, or leave it empty.'); $('#p-gpa').focus(); return; }
   const p = {name: f.name.trim(), school: f.school.trim(), level: f.level, major: f.major.trim(), fields: f.fields, gpa: g, cit: f.cit, goals: f.goals.trim(), facts: f.facts.split('\n').map(x => x.trim()).filter(Boolean), flags: profile().flags || {}, interests: profile().interests || [], keywords: profile().keywords || ''};

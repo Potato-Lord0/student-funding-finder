@@ -22,7 +22,7 @@ const TAGS = [
   ['needbased', 'Need-based', 'Who it is for', /need-based|financial need/i, a => a.need],
   ['firstgen', 'First-generation', 'Who it is for', /first-generation/i],
   ['women', 'Women in STEM', 'Who it is for', /\bwom[ae]n\b/i],
-  ['delaware', 'Delaware residents', 'Who it is for', /Delaware resident|Kent County|Sussex County/i],
+  ['delaware', 'Delaware residents', 'Who it is for', /Delaware (resident|student|college|graduate)|Kent County|Sussex County|Milford|New Castle County|Wilmington/i],
   ['heritage', 'Heritage and background', 'Who it is for', /descent|immigrant|diverse background|minority/i],
   ['military', 'Military families', 'Who it is for', /military|veteran|ROTC/i],
   ['membership', 'Club or society members', 'Who it is for', /\bmember\b|club sport|rugby/i],
@@ -52,10 +52,10 @@ function interestHits(a, p) {
   return [...new Set(tags.concat(keywordList(p.keywords).filter(k => k.split(/\s+/).every(w => hasWord(text, w)))))];
 }
 const QGROUPS = [
-  ['Plans', ['phdPlan', 'researchPlan', 'lawPlan', 'medPlan', 'publicService', 'envCareer', 'langStudy', 'abroad', 'internAbroad', 'stanford', 'udPhd']],
-  ['Research and work', ['hpc', 'presenting', 'employed', 'childVol', 'defended', 'building']],
-  ['Clubs and societies', ['tbp', 'aiche', 'aicheMac', 'clubSports', 'rugby', 'fourH', 'agr', 'dst', 'kap', 'kdr', 'wbc', 'alumniRel', 'tot']],
-  ['Background and family', ['deResident', 'kentCounty', 'sussexHS', 'firstGen', 'women', 'newAmerican', 'polish', 'military', 'militaryFamily', 'udLegacy', 'deLaw', 'quakerLife', 'wtc']],
+  ['Plans', ['phdPlan', 'researchPlan', 'lawPlan', 'medPlan', 'publicService', 'envCareer', 'langStudy', 'abroad', 'internAbroad', 'stanford', 'udPhd', 'studyAbroad', 'medAdmit', 'profAdmit', 'chemCareer', 'finCareer', 'agEnergy', 'mfg', 'oncology', 'community']],
+  ['Research and work', ['hpc', 'presenting', 'employed', 'childVol', 'defended', 'building', 'hvac', 'welding', 'weather', 'returning']],
+  ['Clubs and societies', ['tbp', 'aiche', 'aicheMac', 'clubSports', 'rugby', 'fourH', 'agr', 'dst', 'kap', 'kdr', 'wbc', 'alumniRel', 'tot', 'asme', 'asce', 'pkp', 'udecu', 'matra']],
+  ['Background and family', ['deResident', 'newCastle', 'wilmington', 'kentCounty', 'sussexRes', 'milford', 'sussexHS', 'sussexGrad', 'kentSussex', 'militaryDep', 'firstGen', 'women', 'newAmerican', 'polish', 'military', 'militaryFamily', 'udLegacy', 'deLaw', 'quakerLife', 'wtc']],
   ['At UD', ['resHall', 'aap', 'aaGrad']],
 ];
 if (typeof module !== 'undefined') module.exports = {TAGS, TAG_NAME, tagsOf, matchesSearch, interestHits, keywordList, QGROUPS};
