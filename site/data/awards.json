@@ -7118,9 +7118,9 @@
     "Receives a Federal Pell Grant"
    ],
    "prefer": "",
-   "deadline": "2027-01-05",
-   "dlKind": "exact",
-   "dlNote": "",
+   "deadline": "2027-02-25",
+   "dlKind": "recurring",
+   "dlNote": "UD's Gilman slides give this date for the spring cycle, which opens in mid-January.",
    "materials": [],
    "nominate": false,
    "url": "https://www.gilmanscholarship.org/",
@@ -7131,8 +7131,8 @@
    "note": "",
    "active": true,
    "id": "gilman-scholarship",
-   "state": "current",
-   "proof": "The page lists 2027-01-05 as the deadline.",
+   "state": "waiting",
+   "proof": "The Gilman site has not posted the spring date yet.",
    "niche": false,
    "misses": 0,
    "essays": [

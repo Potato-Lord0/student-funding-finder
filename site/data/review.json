@@ -1,25 +1,4 @@
 {
  "date": "2026-12-22",
- "review": [
-  {
-   "id": "blue-hen-success-grant",
-   "reason": "The site blocks automatic checks. Open the page yourself, then use \"Confirm an award\"."
-  },
-  {
-   "id": "othmer-scholarship-award",
-   "reason": "The site blocks automatic checks. Open the page yourself, then use \"Confirm an award\"."
-  },
-  {
-   "id": "john-j-mcketta-undergraduate-scholarship",
-   "reason": "The site blocks automatic checks. Open the page yourself, then use \"Confirm an award\"."
-  },
-  {
-   "id": "aiche-minority-affairs-community-scholarship",
-   "reason": "The site blocks automatic checks. Open the page yourself, then use \"Confirm an award\"."
-  },
-  {
-   "id": "gilman-scholarship",
-   "reason": "Opened with deadline 2027-01-05. Please glance at the page."
-  }
- ]
+ "review": []
 }
