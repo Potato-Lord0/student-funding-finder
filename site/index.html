@@ -3,11 +3,15 @@
 <title>Student funding finder</title>
 <meta name="description" content="Find scholarships, fellowships, grants and paid research you can actually get. Every award is checked against its official page.">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; worker-src 'self' blob:; object-src 'none'; base-uri 'none'; form-action 'none'">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#0e0f12" media="(prefers-color-scheme: dark)">
+<meta name="apple-mobile-web-app-title" content="Funding"><meta name="mobile-web-app-capable" content="yes">
+<link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icons/apple.png"><link rel="icon" type="image/png" href="icons/192.png">
 <style>
 @font-face{font-family:"Schibsted Grotesk";src:url(vendor/schibsted-grotesk.woff2) format("woff2");font-weight:400 900;font-display:swap}
 :root{color-scheme:light dark;--bg:light-dark(#fff,#0e0f12);--ink:light-dark(#121317,#f3f4f6);--soft:light-dark(#5d616b,#a2a7b3);--line:light-dark(#e4e5e9,#2a2d35);--fill:light-dark(#f4f4f6,#191b21);--go:light-dark(#2340e0,#93a4ff);--on:light-dark(#fff,#0c1130);--tint:light-dark(#ecefff,#1c2347);--panel:light-dark(#121317,#191b21)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+@supports not (color:light-dark(#000,#fff)){:root{--bg:#fff;--ink:#121317;--soft:#5d616b;--line:#e4e5e9;--fill:#f4f4f6;--go:#2340e0;--on:#fff;--tint:#ecefff;--panel:#121317;color-scheme:light}input,select,textarea{border:1px solid #8d919c}.ask.qs ul.c li{border-color:#cfd6fb}}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Schibsted Grotesk",system-ui,sans-serif;overflow-x:clip}
 h1,h2,h3{line-height:1.15;font-weight:600;margin:0;text-wrap:balance}h1{font-size:clamp(32px,5vw,48px);line-height:1.05;letter-spacing:-.03em}h2{font-size:22px;letter-spacing:-.015em}h3{font-size:18px;letter-spacing:-.01em}
@@ -35,7 +39,7 @@ nav{display:flex;overflow-x:auto;gap:2px;margin-inline:-12px;padding:3px}nav a{f
 main{padding-block:32px 80px}#note{position:fixed;left:0;right:0;bottom:20px;z-index:9;pointer-events:none}#note .in{width:fit-content;max-width:calc(100% - 32px);background:var(--ink);color:var(--bg);padding:12px 20px;border-radius:12px;font-weight:500}
 </style>
 <header><div class="in top"><div class="brand">Student Funding Finder</div>
-<nav aria-label="Main"><a href="#matches">Matches</a><a href="#profile">Profile</a><a href="#tracker">Tracker</a><a href="#discover">Add an award</a></nav></div></header>
+<nav aria-label="Main"><a href="#matches"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h10"/></svg><b style="font:inherit">Matches</b></a><a href="#profile"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4.5 20c1-4 4-6 7.5-6s6.5 2 7.5 6"/></svg><b style="font:inherit">Profile</b></a><a href="#tracker"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M8.5 12.2l2.4 2.4 4.8-5"/></svg><b style="font:inherit">Tracker</b></a><a href="#discover"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg><b style="font:inherit">Add<span> an award</span></b></a></nav></div></header>
 <div id="hero" class="in"><h1>Find funding you can actually get</h1><p>Scholarships, fellowships, grants and paid research, checked against official pages.</p></div>
 <div id="note" role="status" hidden><div class="in"></div></div>
 <style>
@@ -52,6 +56,28 @@ main{padding-block:32px 80px}#note{position:fixed;left:0;right:0;bottom:20px;z-i
 ul.c{list-style:none;margin:0;padding:0}ul.c li{padding:12px 0;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;gap:6px 12px;justify-content:space-between;align-items:center}ul.c li>span:first-child{flex:1 1 180px}
 ul.c button{min-height:44px;padding:6px 14px}.box{background:var(--fill);border-radius:16px;padding:20px;display:grid;gap:12px}
 .out{white-space:pre-wrap;overflow-wrap:anywhere}#draft{min-height:320px}.stage{margin-bottom:36px}.stage>h2{padding-bottom:12px;border-bottom:1px solid var(--ink)}dl{margin:0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:10px 20px}dt{color:var(--soft)}dd{margin:0;overflow-wrap:anywhere}
+</style>
+<style>
+nav svg{display:none}#essay,#voice{scroll-margin-top:70px}
+.tophone{display:none}
+@media(max-width:620px){
+body{padding-bottom:calc(66px + env(safe-area-inset-bottom))}.in{padding-inline:max(16px,env(safe-area-inset-left)) max(16px,env(safe-area-inset-right))}
+header{position:sticky;top:0;z-index:5;background:var(--bg);padding-top:env(safe-area-inset-top)}header .top{padding-block:12px}
+nav{position:fixed;left:0;right:0;bottom:0;z-index:8;margin:0;padding:6px 8px calc(6px + env(safe-area-inset-bottom));background:var(--bg);border-top:1px solid var(--line);display:grid;grid-template-columns:repeat(4,1fr);gap:4px;overflow:visible}
+nav a{flex-direction:column;justify-content:center;gap:3px;min-height:54px;padding:4px;font-size:14px;line-height:1.1}nav a[aria-current]{color:var(--go);background:var(--tint)}nav svg{display:block}nav a span{display:none}
+body.typing nav{display:none}body.typing{padding-bottom:0}#note{bottom:calc(82px + env(safe-area-inset-bottom))}body.typing #note{bottom:16px}
+#hero{padding-top:22px}main{padding-block:22px 40px}h1{font-size:30px}h2{font-size:21px}
+.tabs{flex-wrap:nowrap;margin-inline:-16px;padding-inline:16px;scrollbar-width:none;scroll-snap-type:x proximity;margin-bottom:16px}.tabs::-webkit-scrollbar,.chips.line::-webkit-scrollbar{display:none}.tabs button{scroll-snap-align:center;font-size:15px}
+.filters{grid-template-columns:3fr 2fr;gap:10px}
+.chips.line{flex-wrap:nowrap;overflow-x:auto;margin-inline:-16px;padding-inline:16px;scrollbar-width:none}.chips.line .chip{flex:none}
+.ask,.box{padding:18px 16px}.aw{padding-block:18px}#draft{min-height:240px}
+.main-act>.btn,.main-act>button{flex:1 1 auto}.tophone{display:inline-flex}
+label.ck{min-height:46px}input[type=checkbox]{width:22px;height:22px}
+.strip a::after{content:"";position:absolute;inset:-9px}
+}
+@media(hover:none){.aw:hover{background:none}.aw:active{background:var(--fill)}button:hover,.btn:hover{background:var(--bg);border-color:var(--line)}button.go:hover,.btn.go:hover{background:var(--go);border-color:var(--go);color:var(--on)}.tabs button[aria-pressed=true]:hover,.chip[aria-pressed=true]:hover,.qg button[aria-pressed=true]:hover,[data-ans][aria-pressed=true]:hover{background:var(--ink);color:var(--bg)}button:active,.btn:active{opacity:.7}}
+@media(display-mode:standalone){.install{display:none!important}}
+a,button,summary,label,select{touch-action:manipulation;-webkit-tap-highlight-color:transparent}html{-webkit-text-size-adjust:100%}
 </style>
 <main class="in" id="main"><p>Loading the award list.</p></main>
 <script src="config.js"></script><script src="resume.js"></script><script src="voice.js"></script><script src="engine.js"></script><script src="tags.js"></script><script src="essays.js"></script><script src="app.js"></script>

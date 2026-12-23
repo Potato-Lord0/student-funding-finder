@@ -6,6 +6,12 @@ const words = t => (String(t || '').trim().match(/\S+/g) || []).length;
 const S = {awards: [], mine: {}, loaded: false, err: '', db: null, uid: null, sample: null, dl: null, web: false, local: false, form: null, filt: {q: '', kind: '', tab: 'fit', sort: 'best', due: '', min: '', direct: false, cal: false, tags: []}, meta: null, found: [], busy: '', out: {}, drafts: {}, eq: {}, ans: {}, review: null};
 const LS = 'student-funding-finder';
 const issue = (title, body) => REPO ? `https://github.com/${REPO}/issues/new?title=${encodeURIComponent(title)}&body=${encodeURIComponent(body)}` : '';
+/* On a phone, hand files to the share sheet, where they can go to Files, Mail or a calendar. */
+const phone = () => matchMedia('(hover: none) and (pointer: coarse)').matches;
+async function handOver(name, text, type) {
+  if (phone() && navigator.canShare) { const f = new File([text], name, {type}); if (navigator.canShare({files: [f]})) { try { await navigator.share({files: [f]}); return true; } catch (e) { if (e.name === 'AbortError') return false; } } }
+  saveFile(name, text, type); return true;
+}
 function saveFile(name, text, type) { const u = URL.createObjectURL(new Blob([text], {type})), a = document.createElement('a'); a.href = u; a.download = name; a.click(); setTimeout(() => URL.revokeObjectURL(u), 5000); }
 const profile = () => S.mine.profile || {};
 const all = () => S.awards.concat(Object.entries(S.mine).filter(([k]) => k.startsWith('x-')).map(([, v]) => v));
@@ -112,13 +118,13 @@ function vAward(id) {
   const j = judge(a, profile()), t = track(id), fresh = j.live ? '' : j.closed ? 'This round is closed.' : j.old ? 'This was confirmed more than a month ago, so check it again before relying on it.' : 'This year\'s dates are not confirmed yet.', d = due(a, j.left), url = safeUrl(a.url), src = safeUrl(a.source);
   const mark = {yes: '<span class="fit">Yes</span>', no: '<span class="no">No</span>', self: '<span class="check">Check yourself</span>'};
   const trust = a.srcKind === 'program' ? 'Read on the program\'s own page' : a.srcKind === 'mine' ? 'Added by you' : 'From a university or directory list, so confirm the date with the program';
-  main.innerHTML = `<p><a href="#matches">Back to matches</a></p><h1 style="margin:12px 0 8px">${esc(a.name)}</h1><p class="big">${esc(a.amount !== 'Not stated' ? a.amount : 'Amount not posted')}<span>${esc([d[0], d[1]].filter(Boolean).join(', '))}</span></p><p>${esc(a.about)}</p><div class="chips" style="margin-top:12px" aria-label="Tags">${tagsOf(a).map(t => `<button class="chip" data-goto="${t}">${esc(TAG_NAME[t])}</button>`).join('')}</div>${fresh ? `<p class="warn">${esc(fresh)} ${esc(a.proof || '')}</p>` : ''}
-  <div class="row" style="margin:18px 0 26px">${t ? `<label style="display:flex;align-items:center;gap:10px">Stage<select id="stage" style="width:auto">${STAGES.map(s => `<option value="${s[0]}"${s[0] === t.stage ? ' selected' : ''}>${s[1]}</option>`).join('')}</select></label>` : `<button class="go" id="save">Start application</button>`}${url ? `<a class="btn" href="${esc(url)}" target="_blank" rel="noopener">Open the official page</a>` : ''}</div>
+  main.innerHTML = `<p><a href="#matches">Back to matches</a></p><h1 style="margin:12px 0 8px">${esc(a.name)}</h1><p class="big">${esc(a.amount !== 'Not stated' ? a.amount : 'Amount not posted')}<span>${esc([d[0], d[1]].filter(Boolean).join(', '))}</span></p><p>${esc(a.about)}</p><div class="chips line" style="margin-top:12px" aria-label="Tags">${tagsOf(a).map(t => `<button class="chip" data-goto="${t}">${esc(TAG_NAME[t])}</button>`).join('')}</div>${fresh ? `<p class="warn">${esc(fresh)} ${esc(a.proof || '')}</p>` : ''}
+  <div class="row main-act" style="margin:18px 0 26px">${t ? `<label style="display:flex;align-items:center;gap:10px">Stage<select id="stage" style="width:auto">${STAGES.map(s => `<option value="${s[0]}"${s[0] === t.stage ? ' selected' : ''}>${s[1]}</option>`).join('')}</select></label>` : `<button class="go" id="save">Start application</button>`}${url ? `<a class="btn" href="${esc(url)}" target="_blank" rel="noopener">Open the official page</a>` : ''}${t ? '<button class="go tophone" id="toessay">Write the essay</button>' : ''}</div>
   <div class="two"><div class="grid"><section><h2 style="margin-bottom:10px">Do you qualify?</h2><ul class="c">${j.checks.map(c => `<li><span>${esc(c.text)}</span>${c.state === 'ask' ? c.key ? `<span class="row"><button data-flag="${esc(c.key)}" data-v="1" aria-label="Yes: ${esc(c.text)}">Yes</button><button data-flag="${esc(c.key)}" data-v="0" aria-label="No: ${esc(c.text)}">No</button></span>` : '<a href="#profile">Add to profile</a>' : c.key ? `<span class="row">${mark[c.state]}<button data-flag="${esc(c.key)}" data-v="" aria-label="Change: ${esc(c.text)}">Change</button></span>` : mark[c.state]}</li>`).join('') || '<li>No rules were listed on the page read.</li>'}</ul>
   ${a.selfCheck?.length ? '<p class="s">"Check yourself" items are personal, so this app never stores them.</p>' : ''}</section>
   <section><h2 style="margin-bottom:10px">Details</h2><dl><dt>Due</dt><dd>${esc([d[0], d[1]].filter(Boolean).join(', '))}${a.dlNote ? '<br><small>' + esc(a.dlNote) + '</small>' : ''}</dd><dt>Amount</dt><dd>${esc(a.amount)}</dd><dt>How</dt><dd>${a.nominate ? 'You need a nomination first' : 'Apply directly'}</dd>${a.prefer ? `<dt>Preference</dt><dd>${esc(a.prefer)}</dd>` : ''}${a.materials?.length ? `<dt>Materials</dt><dd>${a.materials.map(esc).join('<br>')}</dd>` : ''}${a.note ? `<dt>Note</dt><dd>${esc(a.note)}</dd>` : ''}<dt>Checked</dt><dd>${esc(dateText(a.checked))}. ${esc(a.proof || trust)}${src ? ` <a href="${esc(src)}" target="_blank" rel="noopener">See source</a>` : ''}</dd></dl>
   ${REPO && a.srcKind !== 'mine' ? `<p style="margin-top:14px"><a class="btn" target="_blank" rel="noopener" href="${esc(issue('Problem: ' + a.name, 'Award code: ' + a.id + '\nPage: ' + a.url + '\n\nWhat is wrong (expired, wrong amount, wrong rules, broken link)?\n'))}">Report a problem</a></p>` : ''}</section></div>
-  ${t ? `<section class="grid"><h2>Application essay</h2>${essay(a, t)}</section>` : '<section class="box"><h2>Ready to apply?</h2><p>Choose Start application to get a checklist for this award and a place to write your essay.</p></section>'}</div>`;
+  ${t ? `<section class="grid" id="essay"><h2>Application essay</h2>${essay(a, t)}</section>` : '<section class="box"><h2>Ready to apply?</h2><p>Choose Start application to get a checklist for this award and a place to write your essay.</p></section>'}</div>`;
 }
 function curEssay(a, t) { const list = essayList(a, t), k = S.eq[a.id]; return list.find(e => e.key === k) || list.find(e => e.draft) || list[0]; }
 const draftOf = (a, e) => S.drafts[a.id + '|' + e.key] ?? e.draft;
@@ -160,9 +166,15 @@ function vProfile() {
   <label>Writing samples<input id="vfiles" type="file" multiple accept=".pdf,.docx,.txt,.md"></label><label>Or paste one<textarea id="vpaste" rows="5"></textarea></label><div class="row"><button id="vadd">Add samples</button><span id="vmsg" role="status"></span></div>
   ${voiceBox()}
   <h3 style="margin-top:8px">Links</h3><div class="g2"><label>LinkedIn<input id="v-linkedin" type="url" placeholder="https://www.linkedin.com/in/you" value="${esc(voice().linkedin)}"></label><label>Website or portfolio<input id="v-site" type="url" placeholder="https://" value="${esc(voice().site)}"></label></div><p class="s">Links are kept here for your applications. LinkedIn doesn't let other sites read a profile from its link, so to use what is on it, open your profile, choose Save to PDF, and add that file above. Its About section also counts as a writing sample.</p><div class="row"><button id="vlinks">Save links</button></div></section>
-  <section class="box"><h2>Backup</h2><p>Your profile, tracker and drafts live in this browser. Save a copy before you clear it or change computers.</p><div class="row"><button id="bk">Download backup</button><label class="btn" for="bkin">Restore a backup</label><input id="bkin" type="file" accept=".json" class="vh"></div></section></div>`;
+  <section class="box" id="phone"><h2>Phone, computer and backup</h2><p>Your profile, tracker and drafts live only in this browser. To use them on another device, save a copy here, send it to yourself, then open this site there and choose Restore. Changes don't sync, so work mainly on one device.</p><div class="row"><button id="bk">Save a copy</button><label class="btn" for="bkin">Restore a copy</label><input id="bkin" type="file" accept=".json,.txt,application/json,text/plain" class="vh"></div>${installHelp()}</section></div>`;
 }
 
+/* Put the site on the home screen. */
+let installEvent = null; addEventListener('beforeinstallprompt', e => { e.preventDefault(); installEvent = e; if (location.hash === '#profile' && !S.form) vProfile(); });
+function installHelp() {
+  const ios = /iPhone|iPad|iPod/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+  return `<div class="install" style="border-top:1px solid var(--line);padding-top:14px"><h3>Add it to your home screen</h3>${installEvent ? '<p style="margin:6px 0 12px">It opens like an app and works without a connection.</p><button id="install">Add to home screen</button>' : ios ? '<p style="margin-top:6px">In Safari, choose Share, then Add to Home Screen. Do this before you fill in your profile, because the home screen version keeps its own copy. Safari can also erase a site\'s data after a week without a visit, and the home screen version avoids that.</p>' : '<p style="margin-top:6px">On a phone, open your browser\'s menu and choose Add to Home screen. It then opens like an app and works without a connection.</p>'}</div>`;
+}
 function voiceBox() {
   const v = voice(), o = voiceOf(sampleText());
   return v.samples.length ? `<div class="box"><h3>What your samples show</h3>${o ? `<ul class="plain">${describeVoice(o).map(x => `<li>${esc(x)}</li>`).join('')}</ul>` : '<p>Not enough text yet.</p>'}<ul class="c">${v.samples.map((s, i) => `<li><span>${esc(s.name)}<br><small>${words(s.text)} words</small></span><button data-vdel="${i}" aria-label="Remove ${esc(s.name)}">Remove</button></li>`).join('')}</ul></div>` : '';
@@ -177,7 +189,7 @@ function vQuestions() {
   main.innerHTML = `<div class="grid" style="gap:32px"><div><p><a href="#matches">Back to matches</a></p><h1 style="margin-top:12px">Sharpen your matches</h1><p style="margin-top:8px">Answer what you like and skip the rest. Answers save as you go and stay in this browser.</p></div>
   <section><h2>What are you interested in?</h2><p style="margin:6px 0 14px">Awards with these tags move up your list.</p><div class="chips">${TAGS.filter(t => ['Topic', 'Purpose'].includes(t[2])).map(t => `<button class="chip" data-like="${t[0]}" aria-pressed="${(p.interests || []).includes(t[0])}">${esc(t[1])}</button>`).join('')}</div>
   <label style="margin-top:18px">Your own keywords, separated by commas<input id="kw" value="${esc(p.keywords || '')}" placeholder="catalysis, water polo, Georgia"></label><p class="s" id="kwout" role="status" style="margin-top:6px">${kwNote()}</p></section>
-  <section><h2>Specific questions</h2><p style="margin:6px 0 4px" id="qdone">${done} of ${Object.keys(q).length} answered</p>${groups.filter(g => g[1].length).map(([n, xs]) => { xs.sort((a, b) => b.n - a.n); const left = xs.filter(x => x.n && fl[x.k] === undefined).length; return `<details class="qg" data-g="${esc(n)}"${S.openQ?.has(n) || (!S.openQ && left) ? ' open' : ''}><summary>${esc(n)}</summary>${xs.some(x => x.n) ? `<ul class="c">${xs.filter(x => x.n).map(item).join('')}</ul>` : ''}${xs.some(x => !x.n) ? `<details class="more"><summary>${xs.filter(x => !x.n).length} more that affect nothing open to you now</summary><ul class="c">${xs.filter(x => !x.n).map(item).join('')}</ul></details>` : ''}</details>`; }).join('')}</section>
+  <section><h2>Specific questions</h2><p style="margin:6px 0 4px" id="qdone">${done} of ${Object.keys(q).length} answered</p>${groups.filter(g => g[1].length).map(([n, xs], gi) => { xs.sort((a, b) => b.n - a.n); const left = xs.filter(x => x.n && fl[x.k] === undefined).length; return `<details class="qg" data-g="${esc(n)}"${S.openQ?.has(n) || (!S.openQ && left && (!gi || !phone())) ? ' open' : ''}><summary>${esc(n)}</summary>${xs.some(x => x.n) ? `<ul class="c">${xs.filter(x => x.n).map(item).join('')}</ul>` : ''}${xs.some(x => !x.n) ? `<details class="more"><summary>${xs.filter(x => !x.n).length} more that affect nothing open to you now</summary><ul class="c">${xs.filter(x => !x.n).map(item).join('')}</ul></details>` : ''}</details>`; }).join('')}</section>
   <div><a class="btn go" href="#matches">See my matches</a></div></div>`;
 }
 function kwNote() { const ks = keywordList(profile().keywords); return ks.map(k => { const n = all().filter(a => interestHits(a, {keywords: k}).length).length; return `${esc(k)}: ${n} ${n === 1 ? 'award' : 'awards'}`; }).join(', '); }
@@ -326,10 +338,12 @@ document.addEventListener('click', async e => {
     case 'vcheck': { const r = compareVoice($('#draft').value, sampleText(), [...(profile().facts || []), $('#prompt').value, find(id).name, find(id).about, profile().goals || ''].join(' ')); $('#vout').innerHTML = r.error ? `<p>${esc(r.error)}</p>` : `${r.notes.length ? `<ul class="plain">${r.notes.map(x => `<li>${esc(x)}</li>`).join('')}</ul>` : '<p>Nothing stands out. This is close to how you usually write.</p>'}${r.rough ? '<p class="s">This is a rough guide until you add about 300 words of samples.</p>' : ''}`; break; }
     case 'vcopy': { flush(); const a = find(id), o = voiceOf(sampleText()), text = helpRequest({award: a, question: $('#prompt').value.trim(), limit: $('#limit').value, unit: curEssay(a, track(id)).unit, facts: bestFacts(a, $('#prompt').value).map(x => x.f), goals: profile().goals, samples: sampleText(), voice: o ? describeVoice(o) : [], draft: $('#draft').value.trim()}); try { await navigator.clipboard.writeText(text); say('Copied. Paste it into the AI tool you use.'); } catch { saveFile('essay-request.txt', text, 'text/plain'); say('Copying was blocked, so it was saved as a file.'); } break; }
     case 'nums': { const x = unsupportedNumbers($('#draft').value, [...profile().facts, profile().gpa || '', $('#prompt').value]); $('#numout').textContent = x.length ? 'Not in your facts: ' + x.join(', ') : 'Every number matches your facts.'; break; }
-    case 'bk': saveFile('student-funding-backup-' + todayISO() + '.json', JSON.stringify({app: LS, saved: S.mine}, null, 1), 'application/json'); break;
+    case 'bk': { flush(); await handOver('student-funding-backup-' + todayISO() + (phone() ? '.txt' : '.json'), JSON.stringify({app: LS, saved: S.mine}, null, 1), phone() ? 'text/plain' : 'application/json'); break; }
+    case 'install': if (installEvent) { installEvent.prompt(); await installEvent.userChoice; installEvent = null; b.remove(); } break;
+    case 'toessay': $('#essay').scrollIntoView({behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth'}); break;
     case 'copy': try { await navigator.clipboard.writeText($('#draft').value); say('Copied.'); } catch { $('#draft').select(); say('Copying was blocked. The text is selected, so copy it from there.'); } break;
-    case 'dlt': saveFile(id + '-draft.txt', $('#draft').value, 'text/plain'); break;
-    case 'ics': { const items = Object.keys(S.mine).filter(k => k.startsWith('t-') && ['saved', 'drafting'].includes(S.mine[k].stage)).map(k => find(k.slice(2))).filter(a => a && (daysLeft(a.deadline) ?? -1) >= 0); saveFile('award-deadlines.ics', icsFor(items), 'text/calendar'); break; }
+    case 'dlt': handOver(id + '-draft.txt', $('#draft').value, 'text/plain'); break;
+    case 'ics': { const items = Object.keys(S.mine).filter(k => k.startsWith('t-') && ['saved', 'drafting'].includes(S.mine[k].stage)).map(k => find(k.slice(2))).filter(a => a && (daysLeft(a.deadline) ?? -1) >= 0); handOver('award-deadlines.ics', icsFor(items), 'text/calendar'); break; }
     case 'wipe': if (b.textContent !== 'Delete it for good') { b.textContent = 'Delete it for good'; break; } put('profile', null); S.form = null; vProfile(); say('Your profile is deleted. Tracker items and writing samples are still there.'); break;
   }
 });
@@ -379,13 +393,18 @@ document.addEventListener('visibilitychange', () => { if (document.hidden) flush
 const typing = () => /^(INPUT|TEXTAREA|SELECT)$/.test(document.activeElement?.tagName) && main.contains(document.activeElement);
 const refresh = () => { if (!typing()) route(); };
 async function start() {
-  S.mine = readLocal(); route();
+  S.mine = readLocal(); route(); if (S.mine.profile) navigator.storage?.persist?.();
   try {
     const r = await fetch('data/awards.json', {cache: 'no-cache'}); if (!r.ok) throw 0;
     const d = await r.json(); S.awards = d.awards.filter(a => a.active !== false); S.meta = d; S.loaded = true;
   } catch { S.err = 'Check your connection, then reload the page.'; }
   route();
 }
+/* Hide the bottom bar while the keyboard is open. */
+const typed = e => e.matches?.('textarea,input:not([type=checkbox]):not([type=file]):not([type=date])');
+document.addEventListener('focusin', e => document.body.classList.toggle('typing', !!typed(e.target)));
+document.addEventListener('focusout', () => setTimeout(() => { if (!typed(document.activeElement)) document.body.classList.remove('typing'); }, 80));
+if ('serviceWorker' in navigator && isSecureContext) navigator.serviceWorker.register('sw.js').catch(() => {});
 addEventListener('storage', e => { if (e.key === LS) { S.mine = readLocal(); refresh(); } });
 start();
 }
