@@ -68,6 +68,14 @@ test('the award list is well formed', async () => {
   for (const a of awards) { assert.ok(!ids.has(a.id), a.id); ids.add(a.id); assert.match(a.url, /^https:\/\//); assert.ok(['current', 'waiting', 'closed'].includes(a.state), a.id); assert.match(a.checked, /^\d{4}-\d\d-\d\d$/); if (a.check?.keep) new RegExp(a.check.keep); assert.ok(!/accesslex|fastweb|scholarships\.com|bold\.org/.test(a.url)); }
 });
 
+test('a date that belongs to another award on the page does not open this one', () => {
+  const g = pg('<p>Applications are open. Deadline: January 5, 2027</p>');
+  assert.equal(decide(A(), g, T, { shared: true, taken: ['2027-01-05'] }).award.state, 'waiting'); assert.equal(decide(A(), g, T, { shared: true, taken: [] }).award.state, 'current');
+});
+test('a blocked site asks for a person only after 18 days', () => {
+  const b = { ok: false, status: 403, blocked: true }, a = { ...A(), state: 'current', deadline: '2027-06-01', checked: T };
+  assert.equal(decide(a, b, T).review.length, 0); assert.equal(decide({ ...a, checked: '2026-11-30' }, b, T).review.length, 1);
+});
 test('does not open an award when the deadline depends on who applies', () => {
   const g = pg('<h2>US citizens resident in the USA</h2><p>Application deadline: 14 October 2026</p><h2>All other eligible applicants</h2><p>Application deadline: depends on the course, usually either 8 December 2026 or 6 January 2027</p>');
   let r = decide(A(), g, T); assert.equal(r.award.state, 'waiting'); assert.equal(r.review.length, 1);
