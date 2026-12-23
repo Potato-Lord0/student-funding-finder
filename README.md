@@ -23,13 +23,23 @@ The check reads each official page and applies fixed rules:
 | The saved deadline is missing | Review list. Hidden if still missing the next week |
 | The page is gone (404) | Hidden |
 | The deadline has passed | Closed |
-| The site blocks automatic checks | Review list. Hidden 35 days after its last confirmation |
+| The site blocks automatic checks | Review list 18 days after its last confirmation. Hidden after 35 |
 
 Your review list is a GitHub issue called **Awards to review**, updated each week and closed when it is empty.
 
 ## Settle a review item
 
-Open the page yourself. Then go to **Actions > Confirm an award > Run workflow** and enter the award's code, whether it is open, and the deadline.
+Open the review page (your site's address plus `#review`, also linked in the **Awards to review** issue). Open each official page, choose what you see, then choose **Send my answers** and **Create** on GitHub. The **Inbox** workflow saves the answers, publishes the site and closes the issue. It ignores anyone but the repository owner.
+
+You can also use **Actions > Confirm an award** for a single award.
+
+## Suggestions from students
+
+**Add an award > Suggest for everyone** opens a GitHub issue called "New award" with the details filled in. Nothing is published until you check the sponsor's page and comment `approve`. Close the issue to turn it down. Directory links and past dates are refused.
+
+## Essay questions
+
+An award's `essays` list fills in the question and limit for students: `q` is the question, `limit` and `unit` (words or characters) are optional, and `short: true` marks a summary instead of the full wording. `essaySource` links to the original. `ai: "no"` with an `aiNote` marks sponsors that forbid AI writing. **Reuse an essay** ranks a student's past answers by shared words and themes (`site/essays.js`).
 
 ## When something breaks
 
