@@ -1,0 +1,33 @@
+{
+ "date": "2026-12-22",
+ "review": [
+  {
+   "id": "pat-tillman-scholarship",
+   "reason": "The site blocks automatic checks. Open the page yourself, then use \"Confirm an award\"."
+  },
+  {
+   "id": "dar-scholarships",
+   "reason": "The site blocks automatic checks. Open the page yourself, then use \"Confirm an award\"."
+  },
+  {
+   "id": "gates-cambridge-later-round",
+   "reason": "The page has almost no readable text. It may need a sign-in or a full browser."
+  },
+  {
+   "id": "delaware-scip",
+   "reason": "The site blocks automatic checks. Open the page yourself, then use \"Confirm an award\"."
+  },
+  {
+   "id": "delaware-career-based",
+   "reason": "The site blocks automatic checks. Open the page yourself, then use \"Confirm an award\"."
+  },
+  {
+   "id": "delaware-educator-support",
+   "reason": "The site blocks automatic checks. Open the page yourself, then use \"Confirm an award\"."
+  },
+  {
+   "id": "delaware-hebner",
+   "reason": "The site blocks automatic checks. Open the page yourself, then use \"Confirm an award\"."
+  }
+ ]
+}

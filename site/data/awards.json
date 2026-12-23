@@ -2974,7 +2974,7 @@
    "prefer": "",
    "deadline": "",
    "dlKind": "unknown",
-   "dlNote": "Not on the page read. Check with the Undergraduate Research Program.",
+   "dlNote": "The page says applications open the week of January 4, 2027.",
    "materials": [],
    "nominate": false,
    "url": "https://www.urp.udel.edu/summer-programs/summer-scholars/",
@@ -3170,7 +3170,26 @@
    "state": "current",
    "proof": "DOE's dates page lists summer 2027.",
    "niche": false,
-   "misses": 0
+   "misses": 0,
+   "essays": [
+    {
+     "q": "Research experience, including classroom projects and lab work",
+     "short": true
+    },
+    {
+     "q": "Research interests, tied to the labs you chose",
+     "short": true
+    },
+    {
+     "q": "Personal experience: skills and experience outside research that apply to SULI",
+     "short": true
+    },
+    {
+     "q": "Professional goals, and how the internship would advance them",
+     "short": true
+    }
+   ],
+   "essaySource": "https://science.osti.gov/wdts/suli/How-to-Apply"
   },
   {
    "name": "Goldwater Scholarship",
@@ -3217,7 +3236,26 @@
     "rule": "last-friday-january",
     "keep": "last friday in january"
    },
-   "misses": 0
+   "misses": 0,
+   "essays": [
+    {
+     "q": "In one or two sentences, describe your career goals and professional aspirations.",
+     "limit": 50
+    },
+    {
+     "q": "Expand on your brief statement to more fully describe your career goals and professional aspirations. Indicate which area(s) of mathematics, science, or engineering you are considering pursuing in your research career and specify how your current academic program and overall educational plans will help you achieve those goals.",
+     "limit": 600
+    },
+    {
+     "q": "Describe an activity or experience that has been important in helping shape or reinforce your desire to pursue a research career in science, mathematics, or engineering.",
+     "limit": 300
+    },
+    {
+     "q": "Optional: Describe any social and/or economic impacts you have personally experienced that have influenced your education and describe how you dealt with them.",
+     "limit": 300
+    }
+   ],
+   "essaySource": "https://goldwaterscholarship.gov/students/application-questions/"
   },
   {
    "name": "SWE Collegiate and Graduate Scholarships",
@@ -3588,7 +3626,19 @@
    "check": {
     "anywhere": true
    },
-   "misses": 0
+   "misses": 0,
+   "essays": [
+    {
+     "q": "National security: Explain the significance of your overseas destination, region, and language to U.S. national security. You should make a specific, detailed, and focused argument relevant to your academic interests, as well as your professional goals for national security employment within the U.S. government.",
+     "limit": 800
+    },
+    {
+     "q": "Motivation and public service careers: Describe an experience that led to growth and how it will help you study overseas. Explain how the destination and language will help you achieve your career goals, including the federal service requirement. Describe what interests you in federal service and what you will bring as a leader.",
+     "limit": 1000,
+     "short": true
+    }
+   ],
+   "essaySource": "https://www.borenawards.org/essays"
   },
   {
    "name": "Boren Scholarship",
@@ -3635,7 +3685,19 @@
    "check": {
     "anywhere": true
    },
-   "misses": 0
+   "misses": 0,
+   "essays": [
+    {
+     "q": "National security: Explain the significance of your overseas destination, region, and language to U.S. national security. You should make a specific, detailed, and focused argument relevant to your academic interests, as well as your professional goals for national security employment within the U.S. government.",
+     "limit": 800
+    },
+    {
+     "q": "Motivation and public service careers: Describe an experience that led to growth and how it will help you study overseas. Explain how the destination and language will help you achieve your career goals, including the federal service requirement. Describe what interests you in federal service and what you will bring as a leader.",
+     "limit": 800,
+     "short": true
+    }
+   ],
+   "essaySource": "https://www.borenawards.org/essays"
   },
   {
    "name": "Truman Scholarship",
@@ -3675,7 +3737,45 @@
    "state": "current",
    "proof": "The dates page gives this 2027 deadline.",
    "niche": false,
-   "misses": 0
+   "misses": 0,
+   "essays": [
+    {
+     "q": "Describe one specific example of your leadership.",
+     "limit": 2000,
+     "unit": "characters"
+    },
+    {
+     "q": "Describe a recent particularly satisfying public service activity (do not repeat the experience described in the leadership answer).",
+     "limit": 1700,
+     "unit": "characters"
+    },
+    {
+     "q": "Describe the problem or needs of society you want to address when you enter public service. (If possible, use statistical data to define the magnitude of the problem.)",
+     "limit": 1500,
+     "unit": "characters"
+    },
+    {
+     "q": "Describe the graduate education program you intend to pursue if you receive a Truman Scholarship.",
+     "limit": 1700,
+     "unit": "characters"
+    },
+    {
+     "q": "What do you hope to do and what position do you hope to have upon completing your graduate studies?",
+     "limit": 1500,
+     "unit": "characters"
+    },
+    {
+     "q": "What do you hope to do and what position do you hope to have five to seven years later?",
+     "limit": 1500,
+     "unit": "characters"
+    },
+    {
+     "q": "What additional personal information do you wish to share with the Truman Scholarship Foundation?",
+     "limit": 2000,
+     "unit": "characters"
+    }
+   ],
+   "essaySource": "https://www.truman.gov/apply/advice-guidance/sample-application-materials"
   },
   {
    "name": "Udall Scholarship",
@@ -3716,7 +3816,25 @@
    "state": "current",
    "proof": "The dates page lists the 2027 round.",
    "niche": false,
-   "misses": 0
+   "misses": 0,
+   "essays": [
+    {
+     "q": "In one or two sentences, describe your career goal."
+    },
+    {
+     "q": "What are your professional aspirations? What issues, needs or problems do you hope to address? Indicate in which area(s) of the environment you are considering making your career and specify how your academic program and your overall educational plans will assist you in achieving your goals."
+    },
+    {
+     "q": "Describe a leadership experience in which you made a difference.",
+     "short": true
+    },
+    {
+     "q": "Udall essay on civility, integrity and consensus. Read the full prompt on the sample form.",
+     "limit": 800,
+     "short": true
+    }
+   ],
+   "essaySource": "https://www.udall.gov/documents/PDF/2027sampleapplication.pdf"
   },
   {
    "name": "NOAA Hollings Undergraduate Scholarship",
@@ -3753,7 +3871,42 @@
    "state": "current",
    "proof": "The page says 2027 applications are open.",
    "niche": false,
-   "misses": 0
+   "misses": 0,
+   "essays": [
+    {
+     "q": "Describe your academic, research (if any), and career goals as they relate to NOAA's mission.",
+     "limit": 1500,
+     "unit": "characters"
+    },
+    {
+     "q": "What is your motivation for applying to the Hollings undergraduate scholarship, specifically? How will it help you attain your academic and professional goals?",
+     "limit": 1500,
+     "unit": "characters"
+    },
+    {
+     "q": "Briefly discuss a scientific, environmental, or community challenge that NOAA's work could address and that you would like to address through this scholarship. What is the problem, why is it important to you, and what are some ways you propose to address it?",
+     "limit": 1500,
+     "unit": "characters"
+    },
+    {
+     "q": "Provide an example of a time when you've demonstrated leadership in which you utilized strategic thinking, strong communication with others, and thoughtful decision-making.",
+     "limit": 1500,
+     "unit": "characters"
+    },
+    {
+     "q": "Provide an example of when you've had to persist through a challenge in reaching your academic goals.",
+     "limit": 1500,
+     "unit": "characters"
+    },
+    {
+     "q": "How will you benefit personally from the Hollings undergraduate scholarship opportunity? How would receiving this scholarship help you attain your personal goals?",
+     "limit": 1500,
+     "unit": "characters"
+    }
+   ],
+   "essaySource": "https://www.noaa.gov/media/file/scholarship-app-accessible2026pdf",
+   "ai": "no",
+   "aiNote": "NOAA does not allow AI to write your answers. It allows AI only for proofreading and grammar suggestions."
   },
   {
    "name": "NIH Summer Internship Program",
@@ -4997,6 +5150,2453 @@
     "anchor": "Charles L. Hebner"
    },
    "misses": 2
+  },
+  {
+   "name": "Philip L. Bartlett Scholarship",
+   "sponsor": "Delaware Community Foundation",
+   "kind": "scholarship",
+   "amount": "$5,000",
+   "amountMin": 5000,
+   "school": "udel",
+   "levels": [
+    "fr",
+    "so",
+    "jr"
+   ],
+   "fields": [],
+   "gpa": 0,
+   "cit": [],
+   "need": true,
+   "conds": [],
+   "selfCheck": [],
+   "prefer": "",
+   "deadline": "2027-03-15",
+   "dlKind": "exact",
+   "dlNote": "",
+   "materials": [
+    "Delaware Community Foundation application"
+   ],
+   "nominate": false,
+   "url": "https://delcf.org/scholarships/find-apply/",
+   "source": "https://delcf.b-cdn.net/wp-content/uploads/2026/12/DCF-26-08-266-Design-Scholarship-Compendium-Aug-26_Final_web-1.pdf",
+   "srcKind": "program",
+   "checked": "2026-12-22",
+   "about": "For any UD student with financial need.",
+   "note": "One application covers all of this foundation's undergraduate scholarships.",
+   "active": true,
+   "id": "philip-l-bartlett-scholarship",
+   "state": "current",
+   "proof": "The 2027-2028 booklet lists March 15.",
+   "niche": false,
+   "misses": 0,
+   "check": {
+    "keep": "Flipbook 2027-2028",
+    "anywhere": true,
+    "next": "2028-2029"
+   }
+  },
+  {
+   "name": "Michael J. and Hannah George Koziski College Scholarship",
+   "sponsor": "Delaware Community Foundation",
+   "kind": "scholarship",
+   "amount": "$10,000 a year for 4 years",
+   "amountMin": 10000,
+   "school": "",
+   "levels": [
+    "fr",
+    "so",
+    "jr"
+   ],
+   "fields": [],
+   "gpa": 0,
+   "cit": [],
+   "need": true,
+   "conds": [
+    {
+     "k": "deResident",
+     "label": "Delaware resident"
+    }
+   ],
+   "selfCheck": [
+    "Attends UD, Delaware State, Goldey-Beacom, Penn or Richmond"
+   ],
+   "prefer": "",
+   "deadline": "2027-03-15",
+   "dlKind": "exact",
+   "dlNote": "",
+   "materials": [
+    "Delaware Community Foundation application"
+   ],
+   "nominate": false,
+   "url": "https://delcf.org/scholarships/find-apply/",
+   "source": "https://delcf.b-cdn.net/wp-content/uploads/2026/12/DCF-26-08-266-Design-Scholarship-Compendium-Aug-26_Final_web-1.pdf",
+   "srcKind": "program",
+   "checked": "2026-12-22",
+   "about": "Renewable award for Delaware students.",
+   "note": "One application covers all of this foundation's undergraduate scholarships. Graduates of a Delaware high school also qualify. Renews with a 3.0 GPA.",
+   "active": true,
+   "id": "michael-j-and-hannah-george-koziski-college-scholarship",
+   "state": "current",
+   "proof": "The 2027-2028 booklet lists March 15.",
+   "niche": false,
+   "misses": 0,
+   "check": {
+    "keep": "Flipbook 2027-2028",
+    "anywhere": true
+   }
+  },
+  {
+   "name": "Taylor Family Scholarship",
+   "sponsor": "Delaware Community Foundation",
+   "kind": "scholarship",
+   "amount": "$6,000",
+   "amountMin": 6000,
+   "school": "",
+   "levels": [
+    "so",
+    "jr"
+   ],
+   "fields": [],
+   "gpa": 3,
+   "cit": [],
+   "need": false,
+   "conds": [],
+   "selfCheck": [
+    "Attends UD, Delaware State, Wilmington University, Goldey-Beacom or Delaware Tech"
+   ],
+   "prefer": "First-generation college students",
+   "deadline": "2027-03-15",
+   "dlKind": "exact",
+   "dlNote": "",
+   "materials": [
+    "Delaware Community Foundation application"
+   ],
+   "nominate": false,
+   "url": "https://delcf.org/scholarships/find-apply/",
+   "source": "https://delcf.b-cdn.net/wp-content/uploads/2026/12/DCF-26-08-266-Design-Scholarship-Compendium-Aug-26_Final_web-1.pdf",
+   "srcKind": "program",
+   "checked": "2026-12-22",
+   "about": "For students about to start junior or senior year at a Delaware college.",
+   "note": "One application covers all of this foundation's undergraduate scholarships.",
+   "active": true,
+   "id": "taylor-family-scholarship",
+   "state": "current",
+   "proof": "The 2027-2028 booklet lists March 15.",
+   "niche": false,
+   "misses": 0,
+   "check": {
+    "keep": "Flipbook 2027-2028",
+    "anywhere": true
+   }
+  },
+  {
+   "name": "Carl Hill Memorial Scholarship",
+   "sponsor": "Delaware Community Foundation",
+   "kind": "scholarship",
+   "amount": "$1,000",
+   "amountMin": 1000,
+   "school": "udel",
+   "levels": [
+    "fr",
+    "so",
+    "jr"
+   ],
+   "fields": [
+    "business"
+   ],
+   "gpa": 0,
+   "cit": [],
+   "need": true,
+   "conds": [
+    {
+     "k": "finCareer",
+     "label": "Plans a career in financial services"
+    }
+   ],
+   "selfCheck": [
+    "Lives in Delaware or a bordering county in Maryland, New Jersey or Pennsylvania"
+   ],
+   "prefer": "Volunteers, and accounting or financial planning students",
+   "deadline": "2027-03-15",
+   "dlKind": "exact",
+   "dlNote": "",
+   "materials": [
+    "Delaware Community Foundation application"
+   ],
+   "nominate": false,
+   "url": "https://delcf.org/scholarships/find-apply/",
+   "source": "https://delcf.b-cdn.net/wp-content/uploads/2026/12/DCF-26-08-266-Design-Scholarship-Compendium-Aug-26_Final_web-1.pdf",
+   "srcKind": "program",
+   "checked": "2026-12-22",
+   "about": "For UD business students headed for financial services.",
+   "note": "One application covers all of this foundation's undergraduate scholarships.",
+   "active": true,
+   "id": "carl-hill-memorial-scholarship",
+   "state": "current",
+   "proof": "The 2027-2028 booklet lists March 15.",
+   "niche": false,
+   "misses": 0,
+   "check": {
+    "keep": "Flipbook 2027-2028",
+    "anywhere": true
+   }
+  },
+  {
+   "name": "Delaware Fine Arts Scholarship",
+   "sponsor": "Delaware Community Foundation",
+   "kind": "scholarship",
+   "amount": "$5,000",
+   "amountMin": 5000,
+   "school": "",
+   "levels": [
+    "fr",
+    "so",
+    "jr"
+   ],
+   "fields": [
+    "arts"
+   ],
+   "gpa": 0,
+   "cit": [],
+   "need": false,
+   "conds": [
+    {
+     "k": "deResident",
+     "label": "Delaware resident"
+    }
+   ],
+   "selfCheck": [],
+   "prefer": "",
+   "deadline": "2027-03-15",
+   "dlKind": "exact",
+   "dlNote": "",
+   "materials": [
+    "Delaware Community Foundation application"
+   ],
+   "nominate": false,
+   "url": "https://delcf.org/scholarships/find-apply/",
+   "source": "https://delcf.b-cdn.net/wp-content/uploads/2026/12/DCF-26-08-266-Design-Scholarship-Compendium-Aug-26_Final_web-1.pdf",
+   "srcKind": "program",
+   "checked": "2026-12-22",
+   "about": "For Delaware residents earning a fine arts degree.",
+   "note": "One application covers all of this foundation's undergraduate scholarships. You can reapply each year.",
+   "active": true,
+   "id": "delaware-fine-arts-scholarship",
+   "state": "current",
+   "proof": "The 2027-2028 booklet lists March 15.",
+   "niche": false,
+   "misses": 0,
+   "check": {
+    "keep": "Flipbook 2027-2028",
+    "anywhere": true
+   }
+  },
+  {
+   "name": "Delaware Art and Design Scholarship",
+   "sponsor": "Delaware Community Foundation",
+   "kind": "scholarship",
+   "amount": "$20,000",
+   "amountMin": 20000,
+   "school": "",
+   "levels": [
+    "fr",
+    "so",
+    "jr"
+   ],
+   "fields": [
+    "arts"
+   ],
+   "gpa": 0,
+   "cit": [],
+   "need": true,
+   "conds": [
+    {
+     "k": "wilmington",
+     "label": "Lives in the City of Wilmington, DE"
+    }
+   ],
+   "selfCheck": [
+    "Lives in a Wilmington Enterprise Community"
+   ],
+   "prefer": "",
+   "deadline": "2027-03-15",
+   "dlKind": "exact",
+   "dlNote": "",
+   "materials": [
+    "Delaware Community Foundation application"
+   ],
+   "nominate": false,
+   "url": "https://delcf.org/scholarships/find-apply/",
+   "source": "https://delcf.b-cdn.net/wp-content/uploads/2026/12/DCF-26-08-266-Design-Scholarship-Compendium-Aug-26_Final_web-1.pdf",
+   "srcKind": "program",
+   "checked": "2026-12-22",
+   "about": "For Wilmington residents studying art or design, but not performance.",
+   "note": "One application covers all of this foundation's undergraduate scholarships. You can reapply each year.",
+   "active": true,
+   "id": "delaware-art-and-design-scholarship",
+   "state": "current",
+   "proof": "The 2027-2028 booklet lists March 15.",
+   "niche": false,
+   "misses": 0,
+   "check": {
+    "keep": "Flipbook 2027-2028",
+    "anywhere": true
+   }
+  },
+  {
+   "name": "Beekhuis Scholarship",
+   "sponsor": "Delaware Community Foundation",
+   "kind": "scholarship",
+   "amount": "$4,000",
+   "amountMin": 4000,
+   "school": "",
+   "levels": [
+    "fr",
+    "so",
+    "jr"
+   ],
+   "fields": [
+    "physical",
+    "life",
+    "math",
+    "arts"
+   ],
+   "gpa": 0,
+   "cit": [],
+   "need": true,
+   "conds": [
+    {
+     "k": "newCastle",
+     "label": "Lives in New Castle County, DE"
+    }
+   ],
+   "selfCheck": [],
+   "prefer": "",
+   "deadline": "2027-03-15",
+   "dlKind": "exact",
+   "dlNote": "",
+   "materials": [
+    "Delaware Community Foundation application"
+   ],
+   "nominate": false,
+   "url": "https://delcf.org/scholarships/find-apply/",
+   "source": "https://delcf.b-cdn.net/wp-content/uploads/2026/12/DCF-26-08-266-Design-Scholarship-Compendium-Aug-26_Final_web-1.pdf",
+   "srcKind": "program",
+   "checked": "2026-12-22",
+   "about": "For New Castle County students in science, math or music.",
+   "note": "One application covers all of this foundation's undergraduate scholarships.",
+   "active": true,
+   "id": "beekhuis-scholarship",
+   "state": "current",
+   "proof": "The 2027-2028 booklet lists March 15.",
+   "niche": false,
+   "misses": 0,
+   "check": {
+    "keep": "Flipbook 2027-2028",
+    "anywhere": true
+   }
+  },
+  {
+   "name": "Thurman G. Adams and Hilda McCabe Adams Family Scholarship",
+   "sponsor": "Delaware Community Foundation",
+   "kind": "scholarship",
+   "amount": "$1,000",
+   "amountMin": 1000,
+   "school": "",
+   "levels": [
+    "fr",
+    "so",
+    "jr"
+   ],
+   "fields": [],
+   "gpa": 0,
+   "cit": [],
+   "need": false,
+   "conds": [
+    {
+     "k": "deResident",
+     "label": "Delaware resident"
+    },
+    {
+     "k": "agEnergy",
+     "label": "Plans a career in agriculture, agribusiness or green energy"
+    }
+   ],
+   "selfCheck": [],
+   "prefer": "Sussex County residents",
+   "deadline": "2027-03-15",
+   "dlKind": "exact",
+   "dlNote": "",
+   "materials": [
+    "Delaware Community Foundation application"
+   ],
+   "nominate": false,
+   "url": "https://delcf.org/scholarships/find-apply/",
+   "source": "https://delcf.b-cdn.net/wp-content/uploads/2026/12/DCF-26-08-266-Design-Scholarship-Compendium-Aug-26_Final_web-1.pdf",
+   "srcKind": "program",
+   "checked": "2026-12-22",
+   "about": "For careers in agriculture, agribusiness or green energy.",
+   "note": "One application covers all of this foundation's undergraduate scholarships.",
+   "active": true,
+   "id": "thurman-g-adams-and-hilda-mccabe-adams-family-scholarship",
+   "state": "current",
+   "proof": "The 2027-2028 booklet lists March 15.",
+   "niche": false,
+   "misses": 0,
+   "check": {
+    "keep": "Flipbook 2027-2028",
+    "anywhere": true
+   }
+  },
+  {
+   "name": "Joni Reich Family Scholarship",
+   "sponsor": "Delaware Community Foundation",
+   "kind": "scholarship",
+   "amount": "$1,000",
+   "amountMin": 1000,
+   "school": "",
+   "levels": [
+    "fr",
+    "so",
+    "jr"
+   ],
+   "fields": [],
+   "gpa": 2,
+   "cit": [],
+   "need": true,
+   "conds": [
+    {
+     "k": "sussexRes",
+     "label": "Lives in Sussex County, DE"
+    }
+   ],
+   "selfCheck": [
+    "Volunteers or does community service"
+   ],
+   "prefer": "",
+   "deadline": "2027-03-15",
+   "dlKind": "exact",
+   "dlNote": "",
+   "materials": [
+    "Delaware Community Foundation application"
+   ],
+   "nominate": false,
+   "url": "https://delcf.org/scholarships/find-apply/",
+   "source": "https://delcf.b-cdn.net/wp-content/uploads/2026/12/DCF-26-08-266-Design-Scholarship-Compendium-Aug-26_Final_web-1.pdf",
+   "srcKind": "program",
+   "checked": "2026-12-22",
+   "about": "For Sussex County residents at a Delaware college.",
+   "note": "One application covers all of this foundation's undergraduate scholarships. Past recipients may reapply.",
+   "active": true,
+   "id": "joni-reich-family-scholarship",
+   "state": "current",
+   "proof": "The 2027-2028 booklet lists March 15.",
+   "niche": false,
+   "misses": 0,
+   "check": {
+    "keep": "Flipbook 2027-2028",
+    "anywhere": true
+   }
+  },
+  {
+   "name": "Robert J. and Kathryn W. Davis Scholarship",
+   "sponsor": "Delaware Community Foundation",
+   "kind": "scholarship",
+   "amount": "$7,500 a year for 4 years",
+   "amountMin": 7500,
+   "school": "",
+   "levels": [
+    "fr",
+    "so",
+    "jr"
+   ],
+   "fields": [],
+   "gpa": 0,
+   "cit": [],
+   "need": true,
+   "conds": [
+    {
+     "k": "milford",
+     "label": "Lives in or near Milford, DE"
+    }
+   ],
+   "selfCheck": [
+    "Majoring in education or pre-med",
+    "In the top 30% of your class"
+   ],
+   "prefer": "",
+   "deadline": "2027-03-15",
+   "dlKind": "exact",
+   "dlNote": "",
+   "materials": [
+    "Delaware Community Foundation application"
+   ],
+   "nominate": false,
+   "url": "https://delcf.org/scholarships/find-apply/",
+   "source": "https://delcf.b-cdn.net/wp-content/uploads/2026/12/DCF-26-08-266-Design-Scholarship-Compendium-Aug-26_Final_web-1.pdf",
+   "srcKind": "program",
+   "checked": "2026-12-22",
+   "about": "For Milford-area students in education or pre-med.",
+   "note": "One application covers all of this foundation's undergraduate scholarships. You must live within 15 miles of the city center. Renews with a 2.75 GPA.",
+   "active": true,
+   "id": "robert-j-and-kathryn-w-davis-scholarship",
+   "state": "current",
+   "proof": "The 2027-2028 booklet lists March 15.",
+   "niche": true,
+   "misses": 0,
+   "check": {
+    "keep": "Flipbook 2027-2028",
+    "anywhere": true
+   }
+  },
+  {
+   "name": "Chester T. Dickerson Sr. Memorial Scholarship",
+   "sponsor": "Delaware Community Foundation",
+   "kind": "scholarship",
+   "amount": "$2,000",
+   "amountMin": 2000,
+   "school": "",
+   "levels": [
+    "fr",
+    "so",
+    "jr"
+   ],
+   "fields": [],
+   "gpa": 0,
+   "cit": [],
+   "need": false,
+   "conds": [
+    {
+     "k": "milford",
+     "label": "Lives in or near Milford, DE"
+    }
+   ],
+   "selfCheck": [
+    "Raised and living in the Milford School District"
+   ],
+   "prefer": "Students from a farming background or the Cedar Creek Hundred area",
+   "deadline": "2027-03-15",
+   "dlKind": "exact",
+   "dlNote": "",
+   "materials": [
+    "Delaware Community Foundation application"
+   ],
+   "nominate": false,
+   "url": "https://delcf.org/scholarships/find-apply/",
+   "source": "https://delcf.b-cdn.net/wp-content/uploads/2026/12/DCF-26-08-266-Design-Scholarship-Compendium-Aug-26_Final_web-1.pdf",
+   "srcKind": "program",
+   "checked": "2026-12-22",
+   "about": "For Milford students earning a four-year degree.",
+   "note": "One application covers all of this foundation's undergraduate scholarships.",
+   "active": true,
+   "id": "chester-t-dickerson-sr-memorial-scholarship",
+   "state": "current",
+   "proof": "The 2027-2028 booklet lists March 15.",
+   "niche": true,
+   "misses": 0,
+   "check": {
+    "keep": "Flipbook 2027-2028",
+    "anywhere": true
+   }
+  },
+  {
+   "name": "Elisabeth C. Tassone Oncology Scholarship",
+   "sponsor": "Delaware Community Foundation",
+   "kind": "scholarship",
+   "amount": "$2,500",
+   "amountMin": 2500,
+   "school": "",
+   "levels": [
+    "so",
+    "jr"
+   ],
+   "fields": [
+    "nursing"
+   ],
+   "gpa": 0,
+   "cit": [],
+   "need": false,
+   "conds": [
+    {
+     "k": "sussexGrad",
+     "label": "Graduated from a Sussex County, DE high school"
+    },
+    {
+     "k": "oncology",
+     "label": "Plans a career in oncology nursing"
+    }
+   ],
+   "selfCheck": [],
+   "prefer": "Woodbridge School District graduates",
+   "deadline": "2027-03-15",
+   "dlKind": "exact",
+   "dlNote": "",
+   "materials": [
+    "Delaware Community Foundation application"
+   ],
+   "nominate": false,
+   "url": "https://delcf.org/scholarships/find-apply/",
+   "source": "https://delcf.b-cdn.net/wp-content/uploads/2026/12/DCF-26-08-266-Design-Scholarship-Compendium-Aug-26_Final_web-1.pdf",
+   "srcKind": "program",
+   "checked": "2026-12-22",
+   "about": "For nursing students finishing their second or third year.",
+   "note": "One application covers all of this foundation's undergraduate scholarships.",
+   "active": true,
+   "id": "elisabeth-c-tassone-oncology-scholarship",
+   "state": "current",
+   "proof": "The 2027-2028 booklet lists March 15.",
+   "niche": true,
+   "misses": 0,
+   "check": {
+    "keep": "Flipbook 2027-2028",
+    "anywhere": true
+   }
+  },
+  {
+   "name": "Harry C. Anthony Jr. Scholarship",
+   "sponsor": "Delaware Community Foundation",
+   "kind": "scholarship",
+   "amount": "$2,500",
+   "amountMin": 2500,
+   "school": "",
+   "levels": [
+    "fr",
+    "so",
+    "jr"
+   ],
+   "fields": [],
+   "gpa": 0,
+   "cit": [],
+   "need": true,
+   "conds": [
+    {
+     "k": "kentSussex",
+     "label": "Lived in Kent or Sussex County, DE during high school"
+    },
+    {
+     "k": "firstGen",
+     "label": "First-generation college student"
+    },
+    {
+     "k": "medPlan",
+     "label": "Plans to earn a medical degree"
+    }
+   ],
+   "selfCheck": [],
+   "prefer": "",
+   "deadline": "2027-03-15",
+   "dlKind": "exact",
+   "dlNote": "",
+   "materials": [
+    "Delaware Community Foundation application"
+   ],
+   "nominate": false,
+   "url": "https://delcf.org/scholarships/find-apply/",
+   "source": "https://delcf.b-cdn.net/wp-content/uploads/2026/12/DCF-26-08-266-Design-Scholarship-Compendium-Aug-26_Final_web-1.pdf",
+   "srcKind": "program",
+   "checked": "2026-12-22",
+   "about": "For first-generation students planning to become doctors.",
+   "note": "One application covers all of this foundation's undergraduate scholarships.",
+   "active": true,
+   "id": "harry-c-anthony-jr-scholarship",
+   "state": "current",
+   "proof": "The 2027-2028 booklet lists March 15.",
+   "niche": false,
+   "misses": 0,
+   "check": {
+    "keep": "Flipbook 2027-2028",
+    "anywhere": true
+   },
+   "essays": [
+    {
+     "q": "Describe yourself and explain why you are interested in a career in medicine."
+    }
+   ]
+  },
+  {
+   "name": "Achievement Scholarship for Students with a History of Chronic Illness",
+   "sponsor": "Delaware Community Foundation",
+   "kind": "scholarship",
+   "amount": "$1,500",
+   "amountMin": 1500,
+   "school": "",
+   "levels": [
+    "fr",
+    "so",
+    "jr"
+   ],
+   "fields": [],
+   "gpa": 0,
+   "cit": [],
+   "need": true,
+   "conds": [],
+   "selfCheck": [
+    "Had a documented health issue lasting six months or more that affected school",
+    "Graduated from a Delaware high school"
+   ],
+   "prefer": "",
+   "deadline": "2027-03-15",
+   "dlKind": "exact",
+   "dlNote": "",
+   "materials": [
+    "Delaware Community Foundation application"
+   ],
+   "nominate": false,
+   "url": "https://delcf.org/scholarships/find-apply/",
+   "source": "https://delcf.b-cdn.net/wp-content/uploads/2026/12/DCF-26-08-266-Design-Scholarship-Compendium-Aug-26_Final_web-1.pdf",
+   "srcKind": "program",
+   "checked": "2026-12-22",
+   "about": "For students whose education was affected by illness.",
+   "note": "One application covers all of this foundation's undergraduate scholarships.",
+   "active": true,
+   "id": "achievement-scholarship-for-students-with-a-history-of-chron",
+   "state": "current",
+   "proof": "The 2027-2028 booklet lists March 15.",
+   "niche": false,
+   "misses": 0,
+   "check": {
+    "keep": "Flipbook 2027-2028",
+    "anywhere": true
+   },
+   "essays": [
+    {
+     "q": "Tell us about your experiences/struggles with your chronic illness and what you have done to overcome it."
+    }
+   ]
+  },
+  {
+   "name": "African American Aspire to Greatness Scholarship",
+   "sponsor": "Delaware Community Foundation",
+   "kind": "scholarship",
+   "amount": "$1,000",
+   "amountMin": 1000,
+   "school": "",
+   "levels": [
+    "fr",
+    "so",
+    "jr"
+   ],
+   "fields": [],
+   "gpa": 0,
+   "cit": [],
+   "need": true,
+   "conds": [
+    {
+     "k": "deResident",
+     "label": "Delaware resident"
+    }
+   ],
+   "selfCheck": [
+    "African American"
+   ],
+   "prefer": "",
+   "deadline": "2027-03-15",
+   "dlKind": "exact",
+   "dlNote": "",
+   "materials": [
+    "Delaware Community Foundation application"
+   ],
+   "nominate": false,
+   "url": "https://delcf.org/scholarships/find-apply/",
+   "source": "https://delcf.b-cdn.net/wp-content/uploads/2026/12/DCF-26-08-266-Design-Scholarship-Compendium-Aug-26_Final_web-1.pdf",
+   "srcKind": "program",
+   "checked": "2026-12-22",
+   "about": "For Delaware students about to start sophomore, junior or senior year.",
+   "note": "One application covers all of this foundation's undergraduate scholarships.",
+   "active": true,
+   "id": "african-american-aspire-to-greatness-scholarship",
+   "state": "current",
+   "proof": "The 2027-2028 booklet lists March 15.",
+   "niche": false,
+   "misses": 0,
+   "check": {
+    "keep": "Flipbook 2027-2028",
+    "anywhere": true
+   }
+  },
+  {
+   "name": "Imogene Coca Compassion in Care Scholarship",
+   "sponsor": "Delaware Community Foundation",
+   "kind": "scholarship",
+   "amount": "$2,000",
+   "amountMin": 2000,
+   "school": "",
+   "levels": [],
+   "fields": [],
+   "gpa": 0,
+   "cit": [],
+   "need": true,
+   "conds": [
+    {
+     "k": "deResident",
+     "label": "Delaware resident"
+    },
+    {
+     "k": "returning",
+     "label": "Worked 5+ years out of school, or has a community college associate degree"
+    }
+   ],
+   "selfCheck": [
+    "Studying nursing or another medical field"
+   ],
+   "prefer": "",
+   "deadline": "2027-03-15",
+   "dlKind": "exact",
+   "dlNote": "",
+   "materials": [
+    "Delaware Community Foundation application"
+   ],
+   "nominate": false,
+   "url": "https://delcf.org/scholarships/find-apply/",
+   "source": "https://delcf.b-cdn.net/wp-content/uploads/2026/12/DCF-26-08-266-Design-Scholarship-Compendium-Aug-26_Final_web-1.pdf",
+   "srcKind": "program",
+   "checked": "2026-12-22",
+   "about": "For Delaware residents returning to school for nursing or another medical field.",
+   "note": "This award has its own application on the foundation's site.",
+   "active": true,
+   "id": "imogene-coca-compassion-in-care-scholarship",
+   "state": "current",
+   "proof": "The 2027-2028 booklet lists March 15.",
+   "niche": true,
+   "misses": 0,
+   "check": {
+    "keep": "Flipbook 2027-2028",
+    "anywhere": true
+   }
+  },
+  {
+   "name": "MATRA Scholarship",
+   "sponsor": "Delaware Community Foundation",
+   "kind": "scholarship",
+   "amount": "$7,500",
+   "amountMin": 7500,
+   "school": "",
+   "levels": [
+    "so"
+   ],
+   "fields": [],
+   "gpa": 0,
+   "cit": [],
+   "need": false,
+   "conds": [
+    {
+     "k": "matra",
+     "label": "You or a family member belongs to MATRA, the tent renters association"
+    }
+   ],
+   "selfCheck": [],
+   "prefer": "",
+   "deadline": "2027-03-15",
+   "dlKind": "exact",
+   "dlNote": "",
+   "materials": [
+    "Delaware Community Foundation application"
+   ],
+   "nominate": false,
+   "url": "https://delcf.org/scholarships/find-apply/",
+   "source": "https://delcf.b-cdn.net/wp-content/uploads/2026/12/DCF-26-08-266-Design-Scholarship-Compendium-Aug-26_Final_web-1.pdf",
+   "srcKind": "program",
+   "checked": "2026-12-22",
+   "about": "For families in the special event and tent industry.",
+   "note": "This award has its own application on the foundation's site.",
+   "active": true,
+   "id": "matra-scholarship",
+   "state": "current",
+   "proof": "The 2027-2028 booklet lists March 15.",
+   "niche": true,
+   "misses": 0,
+   "check": {
+    "keep": "Flipbook 2027-2028",
+    "anywhere": true
+   }
+  },
+  {
+   "name": "Mark B. Holzman Scholarship",
+   "sponsor": "Delaware Community Foundation",
+   "kind": "scholarship",
+   "amount": "$2,500",
+   "amountMin": 2500,
+   "school": "",
+   "levels": [],
+   "fields": [],
+   "gpa": 0,
+   "cit": [],
+   "need": false,
+   "conds": [
+    {
+     "k": "deResident",
+     "label": "Delaware resident"
+    },
+    {
+     "k": "profAdmit",
+     "label": "Admitted to a medical, dental, law or ministry program"
+    }
+   ],
+   "selfCheck": [],
+   "prefer": "",
+   "deadline": "2027-03-15",
+   "dlKind": "exact",
+   "dlNote": "",
+   "materials": [
+    "Delaware Community Foundation application"
+   ],
+   "nominate": false,
+   "url": "https://delcf.org/scholarships/find-apply/",
+   "source": "https://delcf.b-cdn.net/wp-content/uploads/2026/12/DCF-26-08-266-Design-Scholarship-Compendium-Aug-26_Final_web-1.pdf",
+   "srcKind": "program",
+   "checked": "2026-12-22",
+   "about": "For Delaware college graduates entering medicine, dentistry, law or ministry.",
+   "note": "One application covers all of this foundation's graduate scholarships. You can reapply with a 3.0 GPA.",
+   "active": true,
+   "id": "mark-b-holzman-scholarship",
+   "state": "current",
+   "proof": "The 2027-2028 booklet lists March 15.",
+   "niche": false,
+   "misses": 0,
+   "check": {
+    "keep": "Flipbook 2027-2028",
+    "anywhere": true
+   }
+  },
+  {
+   "name": "Margaret L. Richey Scholarship",
+   "sponsor": "Delaware Community Foundation",
+   "kind": "scholarship",
+   "amount": "$50,000",
+   "amountMin": 50000,
+   "school": "",
+   "levels": [],
+   "fields": [],
+   "gpa": 0,
+   "cit": [],
+   "need": false,
+   "conds": [
+    {
+     "k": "deResident",
+     "label": "Delaware resident"
+    },
+    {
+     "k": "medAdmit",
+     "label": "Admitted to or enrolled in medical school"
+    }
+   ],
+   "selfCheck": [],
+   "prefer": "",
+   "deadline": "2027-03-15",
+   "dlKind": "exact",
+   "dlNote": "",
+   "materials": [
+    "Delaware Community Foundation application"
+   ],
+   "nominate": false,
+   "url": "https://delcf.org/scholarships/find-apply/",
+   "source": "https://delcf.b-cdn.net/wp-content/uploads/2026/12/DCF-26-08-266-Design-Scholarship-Compendium-Aug-26_Final_web-1.pdf",
+   "srcKind": "program",
+   "checked": "2026-12-22",
+   "about": "For Delaware residents entering a U.S. medical school.",
+   "note": "One application covers all of this foundation's graduate scholarships. You can reapply with a 3.0 GPA.",
+   "active": true,
+   "id": "margaret-l-richey-scholarship",
+   "state": "current",
+   "proof": "The 2027-2028 booklet lists March 15.",
+   "niche": false,
+   "misses": 0,
+   "check": {
+    "keep": "Flipbook 2027-2028",
+    "anywhere": true
+   },
+   "essays": [
+    {
+     "q": "Are you interested in providing medical care to underserved communities in America, and if so, what would that look like to you?"
+    }
+   ]
+  },
+  {
+   "name": "Eleanor B. and Henry H. Stroud, M.D. Memorial Scholarship",
+   "sponsor": "Delaware Community Foundation",
+   "kind": "scholarship",
+   "amount": "$5,000",
+   "amountMin": 5000,
+   "school": "",
+   "levels": [],
+   "fields": [],
+   "gpa": 0,
+   "cit": [],
+   "need": true,
+   "conds": [
+    {
+     "k": "deResident",
+     "label": "Delaware resident"
+    },
+    {
+     "k": "medAdmit",
+     "label": "Admitted to or enrolled in medical school"
+    }
+   ],
+   "selfCheck": [],
+   "prefer": "",
+   "deadline": "2027-03-15",
+   "dlKind": "exact",
+   "dlNote": "",
+   "materials": [
+    "Delaware Community Foundation application",
+    "Recommendation",
+    "Short essay"
+   ],
+   "nominate": false,
+   "url": "https://delcf.org/scholarships/find-apply/",
+   "source": "https://delcf.b-cdn.net/wp-content/uploads/2026/12/DCF-26-08-266-Design-Scholarship-Compendium-Aug-26_Final_web-1.pdf",
+   "srcKind": "program",
+   "checked": "2026-12-22",
+   "about": "For Delaware residents in medical school.",
+   "note": "One application covers all of this foundation's graduate scholarships. You can win it up to four times.",
+   "active": true,
+   "id": "eleanor-b-and-henry-h-stroud-m-d-memorial-scholarship",
+   "state": "current",
+   "proof": "The 2027-2028 booklet lists March 15.",
+   "niche": false,
+   "misses": 0,
+   "check": {
+    "keep": "Flipbook 2027-2028",
+    "anywhere": true
+   }
+  },
+  {
+   "name": "Sherman Townsend Memorial Scholarship",
+   "sponsor": "Delaware Community Foundation",
+   "kind": "scholarship",
+   "amount": "$5,000",
+   "amountMin": 5000,
+   "school": "",
+   "levels": [],
+   "fields": [],
+   "gpa": 0,
+   "cit": [],
+   "need": false,
+   "conds": [
+    {
+     "k": "kentSussex",
+     "label": "Lived in Kent or Sussex County, DE during high school"
+    },
+    {
+     "k": "medAdmit",
+     "label": "Admitted to or enrolled in medical school"
+    }
+   ],
+   "selfCheck": [
+    "At a medical school affiliated with DIMER"
+   ],
+   "prefer": "",
+   "deadline": "2027-03-15",
+   "dlKind": "exact",
+   "dlNote": "",
+   "materials": [
+    "Delaware Community Foundation application"
+   ],
+   "nominate": false,
+   "url": "https://delcf.org/scholarships/find-apply/",
+   "source": "https://delcf.b-cdn.net/wp-content/uploads/2026/12/DCF-26-08-266-Design-Scholarship-Compendium-Aug-26_Final_web-1.pdf",
+   "srcKind": "program",
+   "checked": "2026-12-22",
+   "about": "For Kent and Sussex County graduates in medical school.",
+   "note": "One application covers all of this foundation's graduate scholarships.",
+   "active": true,
+   "id": "sherman-townsend-memorial-scholarship",
+   "state": "current",
+   "proof": "The 2027-2028 booklet lists March 15.",
+   "niche": true,
+   "misses": 0,
+   "check": {
+    "keep": "Flipbook 2027-2028",
+    "anywhere": true
+   }
+  },
+  {
+   "name": "Angela M. Wenyon Memorial Scholarship",
+   "sponsor": "Delaware Community Foundation",
+   "kind": "scholarship",
+   "amount": "$2,000",
+   "amountMin": 2000,
+   "school": "",
+   "levels": [],
+   "fields": [],
+   "gpa": 3.5,
+   "cit": [],
+   "need": false,
+   "conds": [
+    {
+     "k": "udecu",
+     "label": "Current or former UD Emergency Care Unit member"
+    },
+    {
+     "k": "medAdmit",
+     "label": "Admitted to or enrolled in medical school"
+    }
+   ],
+   "selfCheck": [
+    "UD graduate by May 2027"
+   ],
+   "prefer": "",
+   "deadline": "2027-03-15",
+   "dlKind": "exact",
+   "dlNote": "",
+   "materials": [
+    "Delaware Community Foundation application"
+   ],
+   "nominate": false,
+   "url": "https://delcf.org/scholarships/find-apply/",
+   "source": "https://delcf.b-cdn.net/wp-content/uploads/2026/12/DCF-26-08-266-Design-Scholarship-Compendium-Aug-26_Final_web-1.pdf",
+   "srcKind": "program",
+   "checked": "2026-12-22",
+   "about": "For UD Emergency Care Unit members going into medicine.",
+   "note": "One application covers all of this foundation's graduate scholarships.",
+   "active": true,
+   "id": "angela-m-wenyon-memorial-scholarship",
+   "state": "current",
+   "proof": "The 2027-2028 booklet lists March 15.",
+   "niche": true,
+   "misses": 0,
+   "check": {
+    "keep": "Flipbook 2027-2028",
+    "anywhere": true
+   }
+  },
+  {
+   "name": "ACS Catalyst Scholarship",
+   "sponsor": "American Chemical Society",
+   "kind": "scholarship",
+   "amount": "$10,000, renewable",
+   "amountMin": 10000,
+   "school": "",
+   "levels": [
+    "hs",
+    "fr",
+    "so",
+    "jr"
+   ],
+   "fields": [
+    "cheme",
+    "physical",
+    "life"
+   ],
+   "gpa": 3,
+   "cit": [
+    "us",
+    "pr"
+   ],
+   "need": true,
+   "conds": [
+    {
+     "k": "chemCareer",
+     "label": "Plans a career in the chemical sciences, not in patient care"
+    }
+   ],
+   "selfCheck": [],
+   "prefer": "",
+   "deadline": "2027-02-02",
+   "dlKind": "exact",
+   "dlNote": "",
+   "materials": [
+    "Recommendation letter",
+    "Resume",
+    "Transcript",
+    "FAFSA Submission Summary"
+   ],
+   "nominate": false,
+   "url": "https://www.acs.org/funding/scholarships-fellowships/catalyst-scholarship.html",
+   "source": "https://www.acs.org/funding/scholarships-fellowships/catalyst-scholarship.html",
+   "srcKind": "program",
+   "checked": "2026-12-22",
+   "about": "For students in chemistry, chemical engineering and related fields.",
+   "note": "",
+   "active": true,
+   "id": "acs-catalyst-scholarship",
+   "state": "current",
+   "proof": "The page gives February 2, 2027.",
+   "niche": false,
+   "misses": 0
+  },
+  {
+   "name": "ACS Covalent Scholarship",
+   "sponsor": "American Chemical Society",
+   "kind": "scholarship",
+   "amount": "$10,000, renewable",
+   "amountMin": 10000,
+   "school": "",
+   "levels": [
+    "so",
+    "jr"
+   ],
+   "fields": [
+    "cheme",
+    "physical",
+    "life",
+    "education"
+   ],
+   "gpa": 3,
+   "cit": [
+    "us",
+    "pr"
+   ],
+   "need": false,
+   "conds": [
+    {
+     "k": "chemCareer",
+     "label": "Plans a career in the chemical sciences, not in patient care"
+    }
+   ],
+   "selfCheck": [
+    "Two college chemistry courses taken or in progress"
+   ],
+   "prefer": "",
+   "deadline": "2027-03-01",
+   "dlKind": "exact",
+   "dlNote": "Another page on the same site says March 2, so use March 1.",
+   "materials": [],
+   "nominate": false,
+   "url": "https://www.acs.org/funding/scholarships-fellowships/covalent-scholarship.html",
+   "source": "https://www.acs.org/funding/scholarships-fellowships/covalent-scholarship.html",
+   "srcKind": "program",
+   "checked": "2026-12-22",
+   "about": "Merit award for juniors and seniors in chemistry and related fields.",
+   "note": "",
+   "active": true,
+   "id": "acs-covalent-scholarship",
+   "state": "current",
+   "proof": "The page gives March 1, 2027.",
+   "niche": false,
+   "misses": 0
+  },
+  {
+   "name": "Priscilla Carney Jones Scholarship",
+   "sponsor": "American Chemical Society",
+   "kind": "scholarship",
+   "amount": "$1,500 or more",
+   "amountMin": 1500,
+   "school": "",
+   "levels": [
+    "so",
+    "jr"
+   ],
+   "fields": [
+    "physical",
+    "cheme",
+    "life"
+   ],
+   "gpa": 3.25,
+   "cit": [
+    "us",
+    "pr"
+   ],
+   "need": true,
+   "conds": [],
+   "selfCheck": [
+    "Female student",
+    "Has done or plans undergraduate research",
+    "Not headed for medical school"
+   ],
+   "prefer": "",
+   "deadline": "2027-05-01",
+   "dlKind": "exact",
+   "dlNote": "",
+   "materials": [
+    "Research presentations and publications list",
+    "Resume",
+    "Financial aid award letter",
+    "Reference form from an advisor"
+   ],
+   "nominate": false,
+   "url": "https://www.acs.org/funding/scholarships-fellowships/priscilla-carney-jones-scholarship.html",
+   "source": "https://www.acs.org/funding/scholarships-fellowships/priscilla-carney-jones-scholarship.html",
+   "srcKind": "program",
+   "checked": "2026-12-22",
+   "about": "For women in chemistry about to start junior or senior year.",
+   "note": "",
+   "active": true,
+   "id": "priscilla-carney-jones-scholarship",
+   "state": "current",
+   "proof": "The page gives May 1, 2027.",
+   "niche": false,
+   "misses": 0,
+   "essays": [
+    {
+     "q": "Applicant statement: why you are a good candidate to receive the scholarship."
+    },
+    {
+     "q": "Community service statement: describe your community service activities and related responsibilities."
+    },
+    {
+     "q": "Leadership statement: describe the key leadership roles you have fulfilled."
+    },
+    {
+     "q": "Research summary: summarize the specific nature of your research (or planned research) and your role in it."
+    },
+    {
+     "q": "Future goals statement: summarize your future plans and goals."
+    }
+   ]
+  },
+  {
+   "name": "ASME Undergraduate Scholarships",
+   "sponsor": "American Society of Mechanical Engineers",
+   "kind": "scholarship",
+   "amount": "Not stated",
+   "amountMin": 0,
+   "school": "",
+   "levels": [
+    "fr",
+    "so",
+    "jr"
+   ],
+   "fields": [
+    "meche"
+   ],
+   "gpa": 2.5,
+   "cit": [],
+   "need": false,
+   "conds": [
+    {
+     "k": "asme",
+     "label": "ASME student member"
+    }
+   ],
+   "selfCheck": [],
+   "prefer": "",
+   "deadline": "2027-02-15",
+   "dlKind": "exact",
+   "dlNote": "Recommendations are due February 19, 2027.",
+   "materials": [
+    "Recommendation letter",
+    "Transcript"
+   ],
+   "nominate": false,
+   "url": "https://www.asme.org/asme-programs/students-and-faculty/scholarships/4-year-baccalaureate-graduate-students",
+   "source": "https://www.asme.org/asme-programs/students-and-faculty/scholarships/4-year-baccalaureate-graduate-students",
+   "srcKind": "program",
+   "checked": "2026-12-22",
+   "about": "One application for many mechanical engineering scholarships.",
+   "note": "Membership is free for first-year students and $25 for others.",
+   "active": true,
+   "id": "asme-undergraduate-scholarships",
+   "state": "current",
+   "proof": "The page gives February 15, 2027.",
+   "niche": false,
+   "misses": 0,
+   "check": {
+    "anywhere": true
+   }
+  },
+  {
+   "name": "ASME Graduate Scholarships",
+   "sponsor": "American Society of Mechanical Engineers",
+   "kind": "scholarship",
+   "amount": "Not stated",
+   "amountMin": 0,
+   "school": "",
+   "levels": [
+    "sr",
+    "ma",
+    "phd1",
+    "phd2"
+   ],
+   "fields": [
+    "meche"
+   ],
+   "gpa": 2.5,
+   "cit": [],
+   "need": false,
+   "conds": [
+    {
+     "k": "asme",
+     "label": "ASME student member"
+    }
+   ],
+   "selfCheck": [],
+   "prefer": "",
+   "deadline": "2027-03-01",
+   "dlKind": "exact",
+   "dlNote": "Recommendations are due March 5, 2027.",
+   "materials": [
+    "Recommendation letter",
+    "Transcript"
+   ],
+   "nominate": false,
+   "url": "https://www.asme.org/asme-programs/students-and-faculty/scholarships/4-year-baccalaureate-graduate-students",
+   "source": "https://www.asme.org/asme-programs/students-and-faculty/scholarships/4-year-baccalaureate-graduate-students",
+   "srcKind": "program",
+   "checked": "2026-12-22",
+   "about": "For graduate study in mechanical engineering.",
+   "note": "Student membership costs $25.",
+   "active": true,
+   "id": "asme-graduate-scholarships",
+   "state": "current",
+   "proof": "The page gives March 1, 2027.",
+   "niche": false,
+   "misses": 0,
+   "check": {
+    "anywhere": true
+   }
+  },
+  {
+   "name": "ASCE Student Scholarships",
+   "sponsor": "American Society of Civil Engineers",
+   "kind": "scholarship",
+   "amount": "$2,500 to $5,000",
+   "amountMin": 2500,
+   "school": "",
+   "levels": [
+    "fr",
+    "so",
+    "jr"
+   ],
+   "fields": [
+    "engineering"
+   ],
+   "gpa": 0,
+   "cit": [],
+   "need": false,
+   "conds": [
+    {
+     "k": "asce",
+     "label": "ASCE student member"
+    }
+   ],
+   "selfCheck": [
+    "Civil engineering student"
+   ],
+   "prefer": "",
+   "deadline": "2027-01-15",
+   "dlKind": "recurring",
+   "dlNote": "The page says January 15 of the award year.",
+   "materials": [
+    "500-word essay",
+    "Annual budget",
+    "Recommendation letters",
+    "Sealed transcript",
+    "Resume"
+   ],
+   "nominate": false,
+   "url": "https://www.asce.org/career-growth/awards-and-honors/scholarships",
+   "source": "https://www.asce.org/career-growth/awards-and-honors/scholarships",
+   "srcKind": "program",
+   "checked": "2026-12-22",
+   "about": "Nine civil engineering scholarships, each with its own application.",
+   "note": "Student membership is free.",
+   "active": true,
+   "id": "asce-student-scholarships",
+   "state": "waiting",
+   "proof": "The page gives January 15 without a year.",
+   "niche": false,
+   "misses": 0
+  },
+  {
+   "name": "ASHRAE Undergraduate Engineering Scholarships",
+   "sponsor": "ASHRAE",
+   "kind": "scholarship",
+   "amount": "$3,000 to $15,000",
+   "amountMin": 3000,
+   "school": "",
+   "levels": [
+    "fr",
+    "so",
+    "jr"
+   ],
+   "fields": [
+    "engineering"
+   ],
+   "gpa": 3,
+   "cit": [],
+   "need": false,
+   "conds": [
+    {
+     "k": "hvac",
+     "label": "Interested in heating, cooling or refrigeration engineering"
+    }
+   ],
+   "selfCheck": [],
+   "prefer": "One $7,000 award favors students at schools in Delaware and nearby states",
+   "deadline": "2027-04-01",
+   "dlKind": "recurring",
+   "dlNote": "The page says April 1 each year.",
+   "materials": [
+    "Official transcript",
+    "Three recommendation letters"
+   ],
+   "nominate": false,
+   "url": "https://www.ashrae.org/communities/student-zone/scholarships-and-grants/undergraduate-engineering-scholarships",
+   "source": "https://www.ashrae.org/communities/student-zone/scholarships-and-grants/scholarship-program",
+   "srcKind": "program",
+   "checked": "2026-12-22",
+   "about": "For engineers interested in heating, cooling and refrigeration.",
+   "note": "",
+   "active": true,
+   "id": "ashrae-undergraduate-engineering-scholarships",
+   "state": "waiting",
+   "proof": "The page gives April 1 without a year.",
+   "niche": false,
+   "misses": 0
+  },
+  {
+   "name": "AWS National Scholarships",
+   "sponsor": "American Welding Society Foundation",
+   "kind": "scholarship",
+   "amount": "$2,500 or more",
+   "amountMin": 2500,
+   "school": "",
+   "levels": [
+    "fr",
+    "so",
+    "jr"
+   ],
+   "fields": [
+    "engineering",
+    "physical"
+   ],
+   "gpa": 0,
+   "cit": [],
+   "need": false,
+   "conds": [
+    {
+     "k": "welding",
+     "label": "Studies welding or joining metals"
+    }
+   ],
+   "selfCheck": [],
+   "prefer": "",
+   "deadline": "2027-03-01",
+   "dlKind": "exact",
+   "dlNote": "",
+   "materials": [
+    "Two recommendation letters",
+    "Official transcript",
+    "School costs"
+   ],
+   "nominate": false,
+   "url": "https://www.aws.org/career-resources/students/scholarships/national-scholarships/",
+   "source": "https://www.aws.org/career-resources/students/scholarships/national-scholarships/",
+   "srcKind": "program",
+   "checked": "2026-12-22",
+   "about": "More than 165 scholarships for welding and related study.",
+   "note": "",
+   "active": true,
+   "id": "aws-national-scholarships",
+   "state": "current",
+   "proof": "The page says 2027-2028 applications are due March 1.",
+   "niche": false,
+   "misses": 0,
+   "check": {
+    "keep": "2027-2028 National Scholarships are open"
+   },
+   "essays": [
+    {
+     "q": "General Background Statement"
+    },
+    {
+     "q": "Welding and/or Work Experience"
+    },
+    {
+     "q": "Career Objectives and Goals"
+    }
+   ],
+   "aiNote": "AI help with drafting is allowed, but reviewers give more weight to real personal stories."
+  },
+  {
+   "name": "SME Education Foundation Scholarships",
+   "sponsor": "SME Education Foundation",
+   "kind": "scholarship",
+   "amount": "$2,500 to $20,000",
+   "amountMin": 2500,
+   "school": "",
+   "levels": [
+    "hs",
+    "fr",
+    "so",
+    "jr"
+   ],
+   "fields": [
+    "engineering"
+   ],
+   "gpa": 0,
+   "cit": [],
+   "need": false,
+   "conds": [
+    {
+     "k": "mfg",
+     "label": "Plans a career in manufacturing"
+    }
+   ],
+   "selfCheck": [],
+   "prefer": "",
+   "deadline": "2027-02-01",
+   "dlKind": "recurring",
+   "dlNote": "The page says applications run November 1 to February 1 each year.",
+   "materials": [],
+   "nominate": false,
+   "url": "https://www.smeef.org/scholarships/",
+   "source": "https://www.smeef.org/scholarships/",
+   "srcKind": "program",
+   "checked": "2026-12-22",
+   "about": "One application for more than 60 manufacturing scholarships.",
+   "note": "",
+   "active": true,
+   "id": "sme-education-foundation-scholarships",
+   "state": "waiting",
+   "proof": "The page gives February 1 without a year.",
+   "niche": false,
+   "misses": 0
+  },
+  {
+   "name": "National Student Nurses' Foundation Scholarships",
+   "sponsor": "Foundation of the National Student Nurses' Association",
+   "kind": "scholarship",
+   "amount": "Up to $10,000",
+   "amountMin": 10000,
+   "school": "",
+   "levels": [
+    "fr",
+    "so",
+    "jr"
+   ],
+   "fields": [
+    "nursing"
+   ],
+   "gpa": 0,
+   "cit": [
+    "us",
+    "pr"
+   ],
+   "need": false,
+   "conds": [],
+   "selfCheck": [
+    "Taking at least six credits a semester",
+    "Graduates after July 1, 2027"
+   ],
+   "prefer": "Financial need, and activity in nursing student groups and community health",
+   "deadline": "2027-01-11",
+   "dlKind": "exact",
+   "dlNote": "",
+   "materials": [
+    "Unofficial transcript",
+    "Faculty certification form",
+    "Financial aid certification form"
+   ],
+   "nominate": false,
+   "url": "https://www.fnsna.org/2027-undergraduate-scholarship-application",
+   "source": "https://www.fnsna.org/2027-undergraduate-scholarship-application",
+   "srcKind": "program",
+   "checked": "2026-12-22",
+   "about": "For students already enrolled in a nursing program.",
+   "note": "",
+   "active": true,
+   "id": "national-student-nurses-foundation-scholarships",
+   "state": "current",
+   "proof": "The page gives January 11, 2027.",
+   "niche": false,
+   "misses": 0
+  },
+  {
+   "name": "NIST Summer Undergraduate Research Fellowship (SURF)",
+   "sponsor": "National Institute of Standards and Technology",
+   "kind": "research",
+   "amount": "$7,810 in 2026",
+   "amountMin": 7810,
+   "school": "",
+   "levels": [
+    "fr",
+    "so",
+    "jr",
+    "sr"
+   ],
+   "fields": [
+    "stem"
+   ],
+   "gpa": 0,
+   "cit": [
+    "us",
+    "pr"
+   ],
+   "need": false,
+   "conds": [],
+   "selfCheck": [],
+   "prefer": "",
+   "deadline": "2027-01-26",
+   "dlKind": "exact",
+   "dlNote": "Recommendation letters are due January 29, 2027.",
+   "materials": [],
+   "nominate": false,
+   "url": "https://www.nist.gov/surf",
+   "source": "https://www.nist.gov/surf",
+   "srcKind": "program",
+   "checked": "2026-12-22",
+   "about": "Eleven weeks of paid summer research in Maryland or Colorado.",
+   "note": "Housing and travel help is available if you need to move.",
+   "active": true,
+   "id": "nist-summer-undergraduate-research-fellowship-surf",
+   "state": "current",
+   "proof": "The page gives January 26, 2027.",
+   "niche": false,
+   "misses": 0
+  },
+  {
+   "name": "Phi Kappa Phi Study Abroad Grants",
+   "sponsor": "Honor Society of Phi Kappa Phi",
+   "kind": "grant",
+   "amount": "$1,000",
+   "amountMin": 1000,
+   "school": "",
+   "levels": [
+    "fr",
+    "so",
+    "jr"
+   ],
+   "fields": [],
+   "gpa": 3.75,
+   "cit": [],
+   "need": false,
+   "conds": [
+    {
+     "k": "studyAbroad",
+     "label": "Plans to study abroad during college"
+    }
+   ],
+   "selfCheck": [
+    "Your school has an active Phi Kappa Phi chapter",
+    "Your program starts between May 1, 2027 and June 30, 2028"
+   ],
+   "prefer": "",
+   "deadline": "2027-03-15",
+   "dlKind": "exact",
+   "dlNote": "",
+   "materials": [
+    "Transcript",
+    "Two recommendation letters",
+    "Program acceptance or application letter"
+   ],
+   "nominate": false,
+   "url": "https://www.phikappaphi.org/grants-awards/study-abroad",
+   "source": "https://www.phikappaphi.org/grants-awards/study-abroad",
+   "srcKind": "program",
+   "checked": "2026-12-22",
+   "about": "Fifty study abroad grants a year. You don't have to be a member.",
+   "note": "",
+   "active": true,
+   "id": "phi-kappa-phi-study-abroad-grants",
+   "state": "current",
+   "proof": "The page gives March 15, 2027.",
+   "niche": false,
+   "misses": 0
+  },
+  {
+   "name": "Phi Kappa Phi Fellowship",
+   "sponsor": "Honor Society of Phi Kappa Phi",
+   "kind": "fellowship",
+   "amount": "$8,500 to $35,000",
+   "amountMin": 8500,
+   "school": "",
+   "levels": [
+    "sr",
+    "alum"
+   ],
+   "fields": [],
+   "gpa": 0,
+   "cit": [],
+   "need": false,
+   "conds": [
+    {
+     "k": "pkp",
+     "label": "Phi Kappa Phi member"
+    }
+   ],
+   "selfCheck": [],
+   "prefer": "",
+   "deadline": "2027-04-22",
+   "dlKind": "exact",
+   "dlNote": "National date. Your chapter's deadline is about two weeks earlier.",
+   "materials": [],
+   "nominate": true,
+   "url": "https://www.phikappaphi.org/grants-awards/fellowship",
+   "source": "https://www.phikappaphi.org/grants-awards/fellowship",
+   "srcKind": "program",
+   "checked": "2026-12-22",
+   "about": "For members starting graduate or professional school.",
+   "note": "",
+   "active": true,
+   "id": "phi-kappa-phi-fellowship",
+   "state": "current",
+   "proof": "The page gives April 22, 2027.",
+   "niche": false,
+   "misses": 0
+  },
+  {
+   "name": "AMS Senior Named Scholarships",
+   "sponsor": "American Meteorological Society",
+   "kind": "scholarship",
+   "amount": "$2,000 to $10,000",
+   "amountMin": 2000,
+   "school": "",
+   "levels": [
+    "jr"
+   ],
+   "fields": [],
+   "gpa": 0,
+   "cit": [],
+   "need": false,
+   "conds": [
+    {
+     "k": "weather",
+     "label": "Studies weather, climate, ocean or water science"
+    }
+   ],
+   "selfCheck": [],
+   "prefer": "",
+   "deadline": "2027-01-31",
+   "dlKind": "exact",
+   "dlNote": "",
+   "materials": [],
+   "nominate": false,
+   "url": "https://www.ametsoc.org/ams/information-for/students/ams-scholarships-and-fellowships/",
+   "source": "https://www.ametsoc.org/ams/information-for/students/ams-scholarships-and-fellowships/",
+   "srcKind": "program",
+   "checked": "2026-12-22",
+   "about": "About 14 awards for students entering their final year.",
+   "note": "",
+   "active": true,
+   "id": "ams-senior-named-scholarships",
+   "state": "current",
+   "proof": "The page gives January 31, 2027.",
+   "niche": false,
+   "misses": 0,
+   "check": {
+    "anywhere": true
+   }
+  },
+  {
+   "name": "AMS Graduate Fellowships",
+   "sponsor": "American Meteorological Society",
+   "kind": "fellowship",
+   "amount": "Not stated",
+   "amountMin": 0,
+   "school": "",
+   "levels": [
+    "sr",
+    "alum",
+    "ma",
+    "phd1"
+   ],
+   "fields": [],
+   "gpa": 0,
+   "cit": [],
+   "need": false,
+   "conds": [
+    {
+     "k": "weather",
+     "label": "Studies weather, climate, ocean or water science"
+    }
+   ],
+   "selfCheck": [],
+   "prefer": "",
+   "deadline": "2027-01-15",
+   "dlKind": "exact",
+   "dlNote": "",
+   "materials": [],
+   "nominate": false,
+   "url": "https://www.ametsoc.org/ams/information-for/students/ams-scholarships-and-fellowships/",
+   "source": "https://www.ametsoc.org/ams/information-for/students/ams-scholarships-and-fellowships/",
+   "srcKind": "program",
+   "checked": "2026-12-22",
+   "about": "Nine-month stipend and travel support for atmospheric and related sciences.",
+   "note": "Check which year of graduate study qualifies.",
+   "active": true,
+   "id": "ams-graduate-fellowships",
+   "state": "current",
+   "proof": "The page gives January 15, 2027.",
+   "niche": false,
+   "misses": 0,
+   "check": {
+    "anywhere": true
+   }
+  },
+  {
+   "name": "Gilman-McCain Scholarship",
+   "sponsor": "U.S. Department of State",
+   "kind": "scholarship",
+   "amount": "$5,000",
+   "amountMin": 5000,
+   "school": "",
+   "levels": [
+    "fr",
+    "so",
+    "jr",
+    "sr"
+   ],
+   "fields": [],
+   "gpa": 0,
+   "cit": [
+    "us"
+   ],
+   "need": false,
+   "conds": [
+    {
+     "k": "militaryDep",
+     "label": "Child or spouse of an active-duty service member"
+    },
+    {
+     "k": "studyAbroad",
+     "label": "Plans to study abroad during college"
+    }
+   ],
+   "selfCheck": [
+    "Receives federal financial aid"
+   ],
+   "prefer": "",
+   "deadline": "2027-01-05",
+   "dlKind": "exact",
+   "dlNote": "",
+   "materials": [],
+   "nominate": false,
+   "url": "https://www.gilmanscholarship.org/",
+   "source": "https://www.gilmanscholarship.org/",
+   "srcKind": "program",
+   "checked": "2026-12-22",
+   "about": "Study or intern abroad, for military families.",
+   "note": "",
+   "active": true,
+   "id": "gilman-mccain-scholarship",
+   "state": "current",
+   "proof": "The site gives January 5, 2027.",
+   "niche": false,
+   "misses": 0,
+   "essays": [
+    {
+     "q": "Motivations for studying or interning abroad: Why did you select your specific program or internship and host country? Make the case for why your study abroad academic experience (or your internship experience abroad) would contribute to your future academic and/or career goals.",
+     "limit": 500
+    },
+    {
+     "q": "Preparation and skill development: Please describe specific examples in which your skills and/or experiences have prepared you to effectively adapt to and succeed in your host country. What specific skills and knowledge do you hope to develop through your experience abroad?",
+     "limit": 500
+    },
+    {
+     "q": "Gilman Scholars as citizen diplomats: Describe your plans for engaging and building relationships with your host community. How will you share what it means to be an American with your host community?",
+     "limit": 500
+    },
+    {
+     "q": "Contributions to U.S. communities and Follow-on Service Project: Describe your Follow-on Service Project, including how it will highlight the critical role of study abroad in enhancing career readiness and strengthening U.S. global leadership. Explain the primary audience for your project and why you selected them.",
+     "limit": 500
+    }
+   ],
+   "essaySource": "https://www.gilmanscholarship.org/applicants/essays/",
+   "check": {
+    "anywhere": true
+   }
+  },
+  {
+   "name": "Gilman Scholarship",
+   "sponsor": "U.S. Department of State",
+   "kind": "scholarship",
+   "amount": "Up to $5,000",
+   "amountMin": 5000,
+   "school": "",
+   "levels": [
+    "fr",
+    "so",
+    "jr",
+    "sr"
+   ],
+   "fields": [],
+   "gpa": 0,
+   "cit": [
+    "us"
+   ],
+   "need": false,
+   "conds": [
+    {
+     "k": "studyAbroad",
+     "label": "Plans to study abroad during college"
+    }
+   ],
+   "selfCheck": [
+    "Receives a Federal Pell Grant"
+   ],
+   "prefer": "",
+   "deadline": "2027-02-25",
+   "dlKind": "recurring",
+   "dlNote": "UD's Gilman slides give this date for the spring cycle, which opens in mid-January.",
+   "materials": [],
+   "nominate": false,
+   "url": "https://www.gilmanscholarship.org/",
+   "source": "https://www.gilmanscholarship.org/",
+   "srcKind": "program",
+   "checked": "2026-12-22",
+   "about": "Study or intern abroad, for students with a Pell Grant.",
+   "note": "",
+   "active": true,
+   "id": "gilman-scholarship",
+   "state": "waiting",
+   "proof": "The Gilman site has not posted the spring date yet.",
+   "niche": false,
+   "misses": 0,
+   "essays": [
+    {
+     "q": "Motivations for studying or interning abroad: Why did you select your specific program or internship and host country? Make the case for why your study abroad academic experience (or your internship experience abroad) would contribute to your future academic and/or career goals.",
+     "limit": 500
+    },
+    {
+     "q": "Preparation and skill development: Please describe specific examples in which your skills and/or experiences have prepared you to effectively adapt to and succeed in your host country. What specific skills and knowledge do you hope to develop through your experience abroad?",
+     "limit": 500
+    },
+    {
+     "q": "Gilman Scholars as citizen diplomats: Describe your plans for engaging and building relationships with your host community. How will you share what it means to be an American with your host community?",
+     "limit": 500
+    },
+    {
+     "q": "Contributions to U.S. communities and Follow-on Service Project: Describe your Follow-on Service Project, including how it will highlight the critical role of study abroad in enhancing career readiness and strengthening U.S. global leadership. Explain the primary audience for your project and why you selected them.",
+     "limit": 500
+    }
+   ],
+   "essaySource": "https://www.gilmanscholarship.org/applicants/essays/",
+   "check": {
+    "anywhere": true
+   }
+  },
+  {
+   "name": "Graduate Community Engagement Summer Scholars",
+   "sponsor": "University of Delaware",
+   "kind": "research",
+   "amount": "$5,000",
+   "amountMin": 5000,
+   "school": "udel",
+   "levels": [
+    "ma",
+    "phd1",
+    "phd2"
+   ],
+   "fields": [],
+   "gpa": 0,
+   "cit": [],
+   "need": false,
+   "conds": [
+    {
+     "k": "community",
+     "label": "Wants to do a community-based summer project"
+    }
+   ],
+   "selfCheck": [],
+   "prefer": "",
+   "deadline": "2027-01-17",
+   "dlKind": "exact",
+   "dlNote": "",
+   "materials": [],
+   "nominate": false,
+   "url": "https://cei.udel.edu/students/summer-programs/",
+   "source": "https://cei.udel.edu/students/summer-programs/",
+   "srcKind": "program",
+   "checked": "2026-12-22",
+   "about": "Summer stipend for a community-based research or creative project.",
+   "note": "",
+   "active": true,
+   "id": "graduate-community-engagement-summer-scholars",
+   "state": "current",
+   "proof": "The page gives January 17, 2027.",
+   "niche": false,
+   "misses": 0,
+   "check": {
+    "anywhere": true
+   }
+  },
+  {
+   "name": "Undergraduate Community Engagement Summer Scholars",
+   "sponsor": "University of Delaware",
+   "kind": "research",
+   "amount": "$4,000",
+   "amountMin": 4000,
+   "school": "udel",
+   "levels": [
+    "fr",
+    "so",
+    "jr"
+   ],
+   "fields": [],
+   "gpa": 0,
+   "cit": [],
+   "need": false,
+   "conds": [
+    {
+     "k": "community",
+     "label": "Wants to do a community-based summer project"
+    }
+   ],
+   "selfCheck": [],
+   "prefer": "",
+   "deadline": "2027-04-05",
+   "dlKind": "exact",
+   "dlNote": "Opens February 1, 2027.",
+   "materials": [],
+   "nominate": false,
+   "url": "https://cei.udel.edu/students/summer-programs/",
+   "source": "https://cei.udel.edu/students/summer-programs/",
+   "srcKind": "program",
+   "checked": "2026-12-22",
+   "about": "Summer stipend for a community project with a faculty mentor. Artists are welcome.",
+   "note": "A part-time version pays $500 to $3,000.",
+   "active": true,
+   "id": "undergraduate-community-engagement-summer-scholars",
+   "state": "current",
+   "proof": "The page gives April 5, 2027.",
+   "niche": false,
+   "misses": 0,
+   "check": {
+    "anywhere": true
+   }
+  },
+  {
+   "name": "Delaware Diplomats Scholarship Program",
+   "sponsor": "University of Delaware",
+   "kind": "scholarship",
+   "amount": "Up to $1,500",
+   "amountMin": 1500,
+   "school": "udel",
+   "levels": [
+    "fr",
+    "so",
+    "jr"
+   ],
+   "fields": [],
+   "gpa": 0,
+   "cit": [],
+   "need": false,
+   "conds": [
+    {
+     "k": "studyAbroad",
+     "label": "Plans to study abroad during college"
+    }
+   ],
+   "selfCheck": [],
+   "prefer": "",
+   "deadline": "2027-02-20",
+   "dlKind": "exact",
+   "dlNote": "",
+   "materials": [],
+   "nominate": false,
+   "url": "https://www.udel.edu/academics/global/signature-programs/cgps-communities/diplomats/",
+   "source": "https://www.udel.edu/academics/global/signature-programs/cgps-communities/diplomats/",
+   "srcKind": "program",
+   "checked": "2026-12-22",
+   "about": "Earn money toward UD study abroad by completing badges.",
+   "note": "",
+   "active": true,
+   "id": "delaware-diplomats-scholarship-program",
+   "state": "current",
+   "proof": "The page says the Spring 2027 cycle is open until February 20.",
+   "niche": false,
+   "misses": 0,
+   "check": {
+    "keep": "Spring 2027 application cycle is now open"
+   }
+  },
+  {
+   "name": "UD Need-Based Study Abroad Awards",
+   "sponsor": "University of Delaware",
+   "kind": "scholarship",
+   "amount": "25% to 75% of the program fee",
+   "amountMin": 0,
+   "school": "udel",
+   "levels": [
+    "fr",
+    "so",
+    "jr",
+    "sr"
+   ],
+   "fields": [],
+   "gpa": 0,
+   "cit": [],
+   "need": true,
+   "conds": [
+    {
+     "k": "studyAbroad",
+     "label": "Plans to study abroad during college"
+    }
+   ],
+   "selfCheck": [],
+   "prefer": "",
+   "deadline": "",
+   "dlKind": "varies",
+   "dlNote": "Submit your program application by February 5 for summer, February 28 for fall, April 10 for winter or September 10 for spring.",
+   "materials": [
+    "Study abroad program application",
+    "FAFSA"
+   ],
+   "nominate": false,
+   "url": "https://www.udel.edu/academics/global/study-abroad/students/financing/",
+   "source": "https://www.udel.edu/academics/global/study-abroad/students/financing/",
+   "srcKind": "program",
+   "checked": "2026-12-22",
+   "about": "You are considered automatically when you apply to a UD program early enough.",
+   "note": "",
+   "active": true,
+   "id": "ud-need-based-study-abroad-awards",
+   "state": "current",
+   "proof": "The page lists these dates for each term.",
+   "niche": false,
+   "misses": 0,
+   "check": {
+    "keep": "by February 5 for summer session"
+   }
+  },
+  {
+   "name": "McNair Scholars Program",
+   "sponsor": "University of Delaware",
+   "kind": "research",
+   "amount": "$4,000 plus summer housing",
+   "amountMin": 4000,
+   "school": "udel",
+   "levels": [
+    "so",
+    "jr"
+   ],
+   "fields": [],
+   "gpa": 2.75,
+   "cit": [
+    "us",
+    "pr"
+   ],
+   "need": false,
+   "conds": [
+    {
+     "k": "phdPlan",
+     "label": "Plans to earn a PhD"
+    }
+   ],
+   "selfCheck": [
+    "Low-income, first-generation, or both"
+   ],
+   "prefer": "",
+   "deadline": "",
+   "dlKind": "recurring",
+   "dlNote": "Applications open and close each fall.",
+   "materials": [],
+   "nominate": false,
+   "url": "https://mcnair.udel.edu/abouta/applicants-2/",
+   "source": "https://mcnair.udel.edu/abouta/applicants-2/",
+   "srcKind": "program",
+   "checked": "2026-12-22",
+   "about": "Mentored summer research and help getting into graduate school.",
+   "note": "Juniors need a 3.0 GPA.",
+   "active": true,
+   "id": "mcnair-scholars-program",
+   "state": "waiting",
+   "proof": "No date is posted for the next round.",
+   "niche": false,
+   "misses": 0
+  },
+  {
+   "name": "Plastino Scholars Program",
+   "sponsor": "University of Delaware",
+   "kind": "grant",
+   "amount": "Up to $6,000",
+   "amountMin": 6000,
+   "school": "udel",
+   "levels": [
+    "fr",
+    "so",
+    "jr"
+   ],
+   "fields": [],
+   "gpa": 0,
+   "cit": [],
+   "need": false,
+   "conds": [],
+   "selfCheck": [
+    "Completed no more than five semesters"
+   ],
+   "prefer": "",
+   "deadline": "2026-12-08",
+   "dlKind": "exact",
+   "dlNote": "Applications open each fall.",
+   "materials": [
+    "Project proposal",
+    "Budget"
+   ],
+   "nominate": false,
+   "url": "https://www.udel.edu/academics/colleges/cas/research-innovation/plastino-scholars/",
+   "source": "https://www.udel.edu/academics/colleges/cas/research-innovation/plastino-scholars/",
+   "srcKind": "program",
+   "checked": "2026-12-22",
+   "about": "Money for an off-campus project you design yourself, anywhere in the world.",
+   "note": "",
+   "active": true,
+   "id": "plastino-scholars-program",
+   "state": "closed",
+   "proof": "This round closed December 8, 2026.",
+   "niche": false,
+   "misses": 0
+  },
+  {
+   "name": "Empower Fellowship at Fox Chase Cancer Center",
+   "sponsor": "Fox Chase Cancer Center and UD",
+   "kind": "research",
+   "amount": "Up to $6,000 plus housing",
+   "amountMin": 6000,
+   "school": "udel",
+   "levels": [
+    "fr",
+    "so",
+    "jr"
+   ],
+   "fields": [],
+   "gpa": 0,
+   "cit": [],
+   "need": false,
+   "conds": [],
+   "selfCheck": [
+    "Science or health major",
+    "Attended a Science Discovery Day"
+   ],
+   "prefer": "",
+   "deadline": "2026-12-07",
+   "dlKind": "exact",
+   "dlNote": "Applications open each fall.",
+   "materials": [],
+   "nominate": false,
+   "url": "https://www.foxchase.org/research-training/education/research/undergraduate/university-delaware-fccc-summer-fellowship",
+   "source": "https://www.foxchase.org/research-training/education/research/undergraduate/university-delaware-fccc-summer-fellowship",
+   "srcKind": "program",
+   "checked": "2026-12-22",
+   "about": "Ten weeks of paid cancer research for UD students new to the lab.",
+   "note": "",
+   "active": true,
+   "id": "empower-fellowship-at-fox-chase-cancer-center",
+   "state": "closed",
+   "proof": "This round closed December 7, 2026.",
+   "niche": false,
+   "misses": 0
+  },
+  {
+   "name": "UD Winter Fellows",
+   "sponsor": "University of Delaware",
+   "kind": "research",
+   "amount": "Not stated",
+   "amountMin": 0,
+   "school": "udel",
+   "levels": [
+    "fr",
+    "so",
+    "jr",
+    "sr"
+   ],
+   "fields": [],
+   "gpa": 0,
+   "cit": [],
+   "need": false,
+   "conds": [],
+   "selfCheck": [
+    "Doing research with a UD faculty mentor"
+   ],
+   "prefer": "",
+   "deadline": "",
+   "dlKind": "exact",
+   "dlNote": "Applications open each fall.",
+   "materials": [],
+   "nominate": false,
+   "url": "https://www.urp.udel.edu/winter-fellows-award/",
+   "source": "https://www.urp.udel.edu/winter-fellows-award/",
+   "srcKind": "program",
+   "checked": "2026-12-22",
+   "about": "Stipend for five weeks of winter session research.",
+   "note": "",
+   "active": true,
+   "id": "ud-winter-fellows",
+   "state": "closed",
+   "proof": "The page says the 2027 application is closed.",
+   "niche": false,
+   "misses": 0
+  },
+  {
+   "name": "Hispanic Scholarship Fund",
+   "sponsor": "Hispanic Scholarship Fund",
+   "kind": "scholarship",
+   "amount": "$500 to $5,000",
+   "amountMin": 500,
+   "school": "",
+   "levels": [
+    "hs",
+    "fr",
+    "so",
+    "jr",
+    "sr",
+    "ma",
+    "phd1",
+    "phd2"
+   ],
+   "fields": [],
+   "gpa": 2.5,
+   "cit": [],
+   "need": false,
+   "conds": [],
+   "selfCheck": [
+    "Of Hispanic heritage",
+    "U.S. citizen, permanent resident or DACA recipient"
+   ],
+   "prefer": "",
+   "deadline": "",
+   "dlKind": "recurring",
+   "dlNote": "",
+   "materials": [
+    "FAFSA"
+   ],
+   "nominate": false,
+   "url": "https://www.hsf.net/scholarship",
+   "source": "https://www.hsf.net/scholarship",
+   "srcKind": "program",
+   "checked": "2026-12-22",
+   "about": "Scholarships and career support for college and graduate students.",
+   "note": "",
+   "active": true,
+   "id": "hispanic-scholarship-fund",
+   "state": "waiting",
+   "proof": "The page still shows the 2026-2027 round.",
+   "niche": false,
+   "misses": 0
+  },
+  {
+   "name": "DOE Office of Science Graduate Student Research (SCGSR)",
+   "sponsor": "U.S. Department of Energy",
+   "kind": "fellowship",
+   "amount": "Not stated",
+   "amountMin": 0,
+   "school": "",
+   "levels": [
+    "phd1",
+    "phd2"
+   ],
+   "fields": [
+    "stem"
+   ],
+   "gpa": 0,
+   "cit": [
+    "us",
+    "pr"
+   ],
+   "need": false,
+   "conds": [],
+   "selfCheck": [],
+   "prefer": "",
+   "deadline": "",
+   "dlKind": "recurring",
+   "dlNote": "",
+   "materials": [],
+   "nominate": false,
+   "url": "https://science.osti.gov/wdts/scgsr",
+   "source": "https://science.osti.gov/wdts/scgsr",
+   "srcKind": "program",
+   "checked": "2026-12-22",
+   "about": "Do 3 to 12 months of your PhD research at a national lab.",
+   "note": "",
+   "active": true,
+   "id": "doe-office-of-science-graduate-student-research-scgsr",
+   "state": "waiting",
+   "proof": "No date was posted on the page read.",
+   "niche": false,
+   "misses": 0
   }
  ]
 }
