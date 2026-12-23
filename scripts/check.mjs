@@ -50,7 +50,7 @@ export async function run({ awards, pages, today, fetchPage = load, renderPage =
   for (const a of awards) {
     if (a.active === false) { out.push(a); continue; }
     const u = pageOf(a), mates = awards.filter(b => pageOf(b) === u), shared = mates.length > 1, g = got[u];
-    const link = got[a.url], opts = { shared };
+    const link = got[a.url], opts = { shared, taken: mates.filter(b => b.id !== a.id && b.active !== false && b.state === 'current').map(b => b.deadline) };
     if (shared && g.ok && !a.check?.anywhere) { opts.section = sectionFor(g.text, a, mates) ?? ''; }
     const r = decide(a, g, today, opts);
     if (link !== g && !link.ok && [404, 410].includes(link.status)) r.review.push('The form link is broken (' + link.status + ').');

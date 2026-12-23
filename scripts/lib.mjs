@@ -116,7 +116,7 @@ export function decide(award, page, today, opts = {}) {
     a.misses = (a.misses || 0) + 1;
     if (page.status === 404 || page.status === 410) { if (a.state === 'current') { a.state = 'waiting'; change = 'hidden: its page is gone'; } a.proof = 'The official page is gone.'; review.push(`The page returned ${page.status}. Find its new address.`); }
     // A site that blocks checks needs a person only every few weeks, since a confirmation lasts 35 days.
-    else if (page.blocked && was === 'current' && daysBetween(a.checked, today) < 18) return done(change);
+    else if (page.blocked && daysBetween(a.checked, today) < 18) return done(change);
     else if (was === 'current' || a.misses >= 3) review.push(page.blocked ? 'The site blocks automatic checks. Open the page yourself, then use "Confirm an award".' : `The page could not be read (${page.status || page.error || 'no answer'}).`);
     return done(change);
   }
@@ -148,7 +148,8 @@ export function decide(award, page, today, opts = {}) {
     return done(change);
   }
 
-  // Waiting or closed: look for a new round.
+  // Waiting or closed: look for a new round. A date that belongs to another award on the same page is not this one's.
+  for (const d of opts.taken || []) if (d !== a.deadline && future.includes(d)) future.splice(future.indexOf(d), 1);
   if (c.next && new RegExp(c.next, 'i').test(text)) review.push('A new yearly booklet is posted. Update every award from this sponsor.');
   if (future.length && splitByApplicant(text)) {
     const key = future.join(', ');
