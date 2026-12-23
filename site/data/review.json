@@ -2,32 +2,24 @@
  "date": "2026-12-22",
  "review": [
   {
-   "id": "pat-tillman-scholarship",
+   "id": "blue-hen-success-grant",
    "reason": "The site blocks automatic checks. Open the page yourself, then use \"Confirm an award\"."
   },
   {
-   "id": "dar-scholarships",
+   "id": "othmer-scholarship-award",
    "reason": "The site blocks automatic checks. Open the page yourself, then use \"Confirm an award\"."
   },
   {
-   "id": "gates-cambridge-later-round",
-   "reason": "The page has almost no readable text. It may need a sign-in or a full browser."
-  },
-  {
-   "id": "delaware-scip",
+   "id": "john-j-mcketta-undergraduate-scholarship",
    "reason": "The site blocks automatic checks. Open the page yourself, then use \"Confirm an award\"."
   },
   {
-   "id": "delaware-career-based",
+   "id": "aiche-minority-affairs-community-scholarship",
    "reason": "The site blocks automatic checks. Open the page yourself, then use \"Confirm an award\"."
   },
   {
-   "id": "delaware-educator-support",
-   "reason": "The site blocks automatic checks. Open the page yourself, then use \"Confirm an award\"."
-  },
-  {
-   "id": "delaware-hebner",
-   "reason": "The site blocks automatic checks. Open the page yourself, then use \"Confirm an award\"."
+   "id": "gilman-scholarship",
+   "reason": "Opened with deadline 2027-01-05. Please glance at the page."
   }
  ]
 }

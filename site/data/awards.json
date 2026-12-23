@@ -1,7 +1,7 @@
 {
  "lastCheck": "2026-12-22",
- "pagesRead": 61,
- "pagesTotal": 69,
+ "pagesRead": 81,
+ "pagesTotal": 93,
  "awards": [
   {
    "name": "Donald J. Puglisi Scholarship Award",
@@ -2477,7 +2477,7 @@
    "state": "waiting",
    "proof": "The page now needs a UD sign-in, so I could not confirm it.",
    "niche": false,
-   "misses": 2
+   "misses": 3
   },
   {
    "name": "Doctoral Fellowship for Excellence",
@@ -3445,7 +3445,7 @@
    "state": "closed",
    "proof": "The page shows the 2026 round, which closed June 15, 2026.",
    "niche": false,
-   "misses": 2
+   "misses": 3
   },
   {
    "name": "John J. McKetta Undergraduate Scholarship",
@@ -3488,7 +3488,7 @@
    "state": "closed",
    "proof": "The page shows the 2026 round, which closed June 15, 2026.",
    "niche": false,
-   "misses": 2
+   "misses": 3
   },
   {
    "name": "AIChE Minority Affairs Community scholarship",
@@ -3533,7 +3533,7 @@
    "state": "closed",
    "proof": "The page shows the 2026 round, which closed June 15, 2026.",
    "niche": true,
-   "misses": 2
+   "misses": 3
   },
   {
    "name": "Graduate Fellowships for STEM Development (GFSD)",
@@ -4035,7 +4035,7 @@
    "state": "waiting",
    "proof": "The old program page is gone, and no 2027 date is posted.",
    "niche": false,
-   "misses": 1
+   "misses": 2
   },
   {
    "name": "NSF Research Experiences for Undergraduates",
@@ -4169,7 +4169,7 @@
    "state": "current",
    "proof": "The page says 2027 applications are open.",
    "niche": true,
-   "misses": 2
+   "misses": 3
   },
   {
    "name": "DAR Scholarships",
@@ -4214,7 +4214,7 @@
    "check": {
     "keep": "portal is now open"
    },
-   "misses": 2
+   "misses": 3
   },
   {
    "name": "Kosciuszko Foundation Tuition Scholarships",
@@ -5006,7 +5006,7 @@
    "check": {
     "anchor": "Scholarship Incentive Programs"
    },
-   "misses": 2
+   "misses": 3
   },
   {
    "name": "Delaware Career-Based Scholarship",
@@ -5055,7 +5055,7 @@
    "check": {
     "anchor": "Career-Based Scholarship"
    },
-   "misses": 2
+   "misses": 3
   },
   {
    "name": "Delaware Educator Support Scholarship",
@@ -5104,7 +5104,7 @@
    "check": {
     "anchor": "Educator Support Scholarship"
    },
-   "misses": 2
+   "misses": 3
   },
   {
    "name": "Charles L. Hebner Memorial Scholarship",
@@ -5149,7 +5149,7 @@
    "check": {
     "anchor": "Charles L. Hebner"
    },
-   "misses": 2
+   "misses": 3
   },
   {
    "name": "Philip L. Bartlett Scholarship",
@@ -5188,7 +5188,7 @@
    "state": "current",
    "proof": "The 2027-2028 booklet lists March 15.",
    "niche": false,
-   "misses": 0,
+   "misses": 1,
    "check": {
     "keep": "Flipbook 2027-2028",
     "anywhere": true,
@@ -5239,7 +5239,7 @@
    "state": "current",
    "proof": "The 2027-2028 booklet lists March 15.",
    "niche": false,
-   "misses": 0,
+   "misses": 1,
    "check": {
     "keep": "Flipbook 2027-2028",
     "anywhere": true
@@ -5283,7 +5283,7 @@
    "state": "current",
    "proof": "The 2027-2028 booklet lists March 15.",
    "niche": false,
-   "misses": 0,
+   "misses": 1,
    "check": {
     "keep": "Flipbook 2027-2028",
     "anywhere": true
@@ -5335,7 +5335,7 @@
    "state": "current",
    "proof": "The 2027-2028 booklet lists March 15.",
    "niche": false,
-   "misses": 0,
+   "misses": 1,
    "check": {
     "keep": "Flipbook 2027-2028",
     "anywhere": true
@@ -5385,7 +5385,7 @@
    "state": "current",
    "proof": "The 2027-2028 booklet lists March 15.",
    "niche": false,
-   "misses": 0,
+   "misses": 1,
    "check": {
     "keep": "Flipbook 2027-2028",
     "anywhere": true
@@ -5437,7 +5437,7 @@
    "state": "current",
    "proof": "The 2027-2028 booklet lists March 15.",
    "niche": false,
-   "misses": 0,
+   "misses": 1,
    "check": {
     "keep": "Flipbook 2027-2028",
     "anywhere": true
@@ -5490,7 +5490,7 @@
    "state": "current",
    "proof": "The 2027-2028 booklet lists March 15.",
    "niche": false,
-   "misses": 0,
+   "misses": 1,
    "check": {
     "keep": "Flipbook 2027-2028",
     "anywhere": true
@@ -5542,7 +5542,7 @@
    "state": "current",
    "proof": "The 2027-2028 booklet lists March 15.",
    "niche": false,
-   "misses": 0,
+   "misses": 1,
    "check": {
     "keep": "Flipbook 2027-2028",
     "anywhere": true
@@ -5592,7 +5592,7 @@
    "state": "current",
    "proof": "The 2027-2028 booklet lists March 15.",
    "niche": false,
-   "misses": 0,
+   "misses": 1,
    "check": {
     "keep": "Flipbook 2027-2028",
     "anywhere": true
@@ -5643,7 +5643,7 @@
    "state": "current",
    "proof": "The 2027-2028 booklet lists March 15.",
    "niche": true,
-   "misses": 0,
+   "misses": 1,
    "check": {
     "keep": "Flipbook 2027-2028",
     "anywhere": true
@@ -5693,7 +5693,7 @@
    "state": "current",
    "proof": "The 2027-2028 booklet lists March 15.",
    "niche": true,
-   "misses": 0,
+   "misses": 1,
    "check": {
     "keep": "Flipbook 2027-2028",
     "anywhere": true
@@ -5746,7 +5746,7 @@
    "state": "current",
    "proof": "The 2027-2028 booklet lists March 15.",
    "niche": true,
-   "misses": 0,
+   "misses": 1,
    "check": {
     "keep": "Flipbook 2027-2028",
     "anywhere": true
@@ -5802,7 +5802,7 @@
    "state": "current",
    "proof": "The 2027-2028 booklet lists March 15.",
    "niche": false,
-   "misses": 0,
+   "misses": 1,
    "check": {
     "keep": "Flipbook 2027-2028",
     "anywhere": true
@@ -5853,7 +5853,7 @@
    "state": "current",
    "proof": "The 2027-2028 booklet lists March 15.",
    "niche": false,
-   "misses": 0,
+   "misses": 1,
    "check": {
     "keep": "Flipbook 2027-2028",
     "anywhere": true
@@ -5908,7 +5908,7 @@
    "state": "current",
    "proof": "The 2027-2028 booklet lists March 15.",
    "niche": false,
-   "misses": 0,
+   "misses": 1,
    "check": {
     "keep": "Flipbook 2027-2028",
     "anywhere": true
@@ -5958,7 +5958,7 @@
    "state": "current",
    "proof": "The 2027-2028 booklet lists March 15.",
    "niche": true,
-   "misses": 0,
+   "misses": 1,
    "check": {
     "keep": "Flipbook 2027-2028",
     "anywhere": true
@@ -6004,7 +6004,7 @@
    "state": "current",
    "proof": "The 2027-2028 booklet lists March 15.",
    "niche": true,
-   "misses": 0,
+   "misses": 1,
    "check": {
     "keep": "Flipbook 2027-2028",
     "anywhere": true
@@ -6052,7 +6052,7 @@
    "state": "current",
    "proof": "The 2027-2028 booklet lists March 15.",
    "niche": false,
-   "misses": 0,
+   "misses": 1,
    "check": {
     "keep": "Flipbook 2027-2028",
     "anywhere": true
@@ -6100,7 +6100,7 @@
    "state": "current",
    "proof": "The 2027-2028 booklet lists March 15.",
    "niche": false,
-   "misses": 0,
+   "misses": 1,
    "check": {
     "keep": "Flipbook 2027-2028",
     "anywhere": true
@@ -6155,7 +6155,7 @@
    "state": "current",
    "proof": "The 2027-2028 booklet lists March 15.",
    "niche": false,
-   "misses": 0,
+   "misses": 1,
    "check": {
     "keep": "Flipbook 2027-2028",
     "anywhere": true
@@ -6205,7 +6205,7 @@
    "state": "current",
    "proof": "The 2027-2028 booklet lists March 15.",
    "niche": true,
-   "misses": 0,
+   "misses": 1,
    "check": {
     "keep": "Flipbook 2027-2028",
     "anywhere": true
@@ -6255,7 +6255,7 @@
    "state": "current",
    "proof": "The 2027-2028 booklet lists March 15.",
    "niche": true,
-   "misses": 0,
+   "misses": 1,
    "check": {
     "keep": "Flipbook 2027-2028",
     "anywhere": true
@@ -6634,7 +6634,7 @@
    "state": "waiting",
    "proof": "The page gives April 1 without a year.",
    "niche": false,
-   "misses": 0
+   "misses": 1
   },
   {
    "name": "AWS National Scholarships",
@@ -6683,7 +6683,7 @@
    "state": "current",
    "proof": "The page says 2027-2028 applications are due March 1.",
    "niche": false,
-   "misses": 0,
+   "misses": 1,
    "check": {
     "keep": "2027-2028 National Scholarships are open"
    },
@@ -6965,7 +6965,7 @@
    "state": "current",
    "proof": "The page gives January 31, 2027.",
    "niche": false,
-   "misses": 0,
+   "misses": 1,
    "check": {
     "anywhere": true
    }
@@ -7011,7 +7011,7 @@
    "state": "current",
    "proof": "The page gives January 15, 2027.",
    "niche": false,
-   "misses": 0,
+   "misses": 1,
    "check": {
     "anywhere": true
    }
@@ -7118,9 +7118,9 @@
     "Receives a Federal Pell Grant"
    ],
    "prefer": "",
-   "deadline": "2027-02-25",
-   "dlKind": "recurring",
-   "dlNote": "UD's Gilman slides give this date for the spring cycle, which opens in mid-January.",
+   "deadline": "2027-01-05",
+   "dlKind": "exact",
+   "dlNote": "",
    "materials": [],
    "nominate": false,
    "url": "https://www.gilmanscholarship.org/",
@@ -7131,8 +7131,8 @@
    "note": "",
    "active": true,
    "id": "gilman-scholarship",
-   "state": "waiting",
-   "proof": "The Gilman site has not posted the spring date yet.",
+   "state": "current",
+   "proof": "The page lists 2027-01-05 as the deadline.",
    "niche": false,
    "misses": 0,
    "essays": [

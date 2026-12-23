@@ -355,7 +355,7 @@
  "https://www.acb.org/scholarships": {
   "ok": true,
   "status": 200,
-  "text": "78933b0768c1b695",
+  "text": "8584aa76de37e2ab",
   "eligibility": "cee7c3af16f21e00",
   "dates": []
  },
@@ -383,7 +383,7 @@
  "https://www.smartscholarship.org/smart": {
   "ok": true,
   "status": 200,
-  "text": "a7ba7e7dfc978447",
+  "text": "eafdf624cd79b819",
   "eligibility": "5dcd49637884246c",
   "dates": []
  },
@@ -462,5 +462,179 @@
  "https://education.delaware.gov/families/college-career-life/college-scholarship-financial-aid/scholarships-and-financial-aid-resources/dheo-scholarships/": {
   "ok": false,
   "status": 403
+ },
+ "https://delcf.org/scholarships/find-apply/": {
+  "ok": false,
+  "status": 403
+ },
+ "https://www.acs.org/funding/scholarships-fellowships/catalyst-scholarship.html": {
+  "ok": true,
+  "status": 200,
+  "text": "be46573fb734e987",
+  "eligibility": "c137e9a7c896b012",
+  "dates": [
+   "2027-02-02"
+  ]
+ },
+ "https://www.acs.org/funding/scholarships-fellowships/covalent-scholarship.html": {
+  "ok": true,
+  "status": 200,
+  "text": "4de4a18cdb11a490",
+  "eligibility": "6026ecc635bf29fb",
+  "dates": [
+   "2027-03-01"
+  ]
+ },
+ "https://www.acs.org/funding/scholarships-fellowships/priscilla-carney-jones-scholarship.html": {
+  "ok": true,
+  "status": 200,
+  "text": "99b073be4008bebd",
+  "eligibility": "cf96c5ea195c413a",
+  "dates": [
+   "2027-05-01"
+  ]
+ },
+ "https://www.asme.org/asme-programs/students-and-faculty/scholarships/4-year-baccalaureate-graduate-students": {
+  "ok": true,
+  "status": 200,
+  "text": "ada03b9a63b85d9e",
+  "eligibility": "2574e2c11255d75d",
+  "dates": []
+ },
+ "https://www.asce.org/career-growth/awards-and-honors/scholarships": {
+  "ok": true,
+  "status": 200,
+  "text": "1bb10cd83e3b2a82",
+  "eligibility": "ac60760fd09d7bf7",
+  "dates": []
+ },
+ "https://www.ashrae.org/communities/student-zone/scholarships-and-grants/undergraduate-engineering-scholarships": {
+  "ok": false,
+  "status": 403
+ },
+ "https://www.aws.org/career-resources/students/scholarships/national-scholarships/": {
+  "ok": false,
+  "status": 403
+ },
+ "https://www.smeef.org/scholarships/": {
+  "ok": true,
+  "status": 200,
+  "text": "96477736dcb70f2c",
+  "eligibility": "55bedfb31ea67c16",
+  "dates": []
+ },
+ "https://www.fnsna.org/2027-undergraduate-scholarship-application": {
+  "ok": true,
+  "status": 200,
+  "text": "3da45a5cfd938404",
+  "eligibility": "180981b0a87b5ae8",
+  "dates": [
+   "2027-01-11"
+  ]
+ },
+ "https://www.nist.gov/surf": {
+  "ok": true,
+  "status": 200,
+  "text": "e43415a85ff5c52b",
+  "eligibility": "4aa15b7338355a18",
+  "dates": [
+   "2027-01-26",
+   "2027-01-29"
+  ]
+ },
+ "https://www.phikappaphi.org/grants-awards/study-abroad": {
+  "ok": true,
+  "status": 200,
+  "text": "176c7e80e8a39397",
+  "eligibility": "cd078bcd7ec48f55",
+  "dates": [
+   "2027-05-01"
+  ]
+ },
+ "https://www.phikappaphi.org/grants-awards/fellowship": {
+  "ok": true,
+  "status": 200,
+  "text": "96406870967b1e76",
+  "eligibility": "59a20ed423dd44ee",
+  "dates": []
+ },
+ "https://www.ametsoc.org/ams/information-for/students/ams-scholarships-and-fellowships/": {
+  "ok": false,
+  "status": 403
+ },
+ "https://www.gilmanscholarship.org/": {
+  "ok": true,
+  "status": 200,
+  "text": "31aa6ea53d9c46ab",
+  "eligibility": "dfa9dfa5cad2d8f9",
+  "dates": [
+   "2027-01-05"
+  ]
+ },
+ "https://cei.udel.edu/students/summer-programs/": {
+  "ok": true,
+  "status": 200,
+  "text": "e73f39074521f4ad",
+  "eligibility": "e3b0c44298fc1c14",
+  "dates": [
+   "2027-01-17",
+   "2027-04-05"
+  ]
+ },
+ "https://www.udel.edu/academics/global/signature-programs/cgps-communities/diplomats/": {
+  "ok": true,
+  "status": 200,
+  "text": "a54565376663c911",
+  "eligibility": "e3b0c44298fc1c14",
+  "dates": []
+ },
+ "https://www.udel.edu/academics/global/study-abroad/students/financing/": {
+  "ok": true,
+  "status": 200,
+  "text": "67128f7c70c3edaf",
+  "eligibility": "f7554285cda22a8f",
+  "dates": []
+ },
+ "https://mcnair.udel.edu/abouta/applicants-2/": {
+  "ok": true,
+  "status": 200,
+  "text": "2bd7f31b4231343f",
+  "eligibility": "2843d22e038c713e",
+  "dates": []
+ },
+ "https://www.udel.edu/academics/colleges/cas/research-innovation/plastino-scholars/": {
+  "ok": true,
+  "status": 200,
+  "text": "3d5cb4cfc9d2a4c3",
+  "eligibility": "b14728e407e8c71e",
+  "dates": []
+ },
+ "https://www.foxchase.org/research-training/education/research/undergraduate/university-delaware-fccc-summer-fellowship": {
+  "ok": true,
+  "status": 200,
+  "text": "955276ccb639e62f",
+  "eligibility": "5a243d12a10f40d3",
+  "dates": []
+ },
+ "https://www.urp.udel.edu/winter-fellows-award/": {
+  "ok": true,
+  "status": 200,
+  "text": "b54790d24065bc9d",
+  "eligibility": "f6a5a0893a4c846b",
+  "dates": []
+ },
+ "https://www.hsf.net/scholarship": {
+  "ok": true,
+  "status": 200,
+  "text": "adec4c6e6d671df3",
+  "eligibility": "a714d7dc6f816d49",
+  "dates": []
+ },
+ "https://science.osti.gov/wdts/scgsr": {
+  "ok": true,
+  "status": 200,
+  "text": "f626766edd70a810",
+  "eligibility": "f48ce3f7b44f21a4",
+  "dates": []
  }
 }
