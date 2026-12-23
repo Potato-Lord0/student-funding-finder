@@ -71,8 +71,10 @@ if (process.argv[1] && import.meta.url.endsWith(process.argv[1].split(/[\\/]/).p
   await save('site/data/awards.json', { lastCheck: today, pagesRead: r.read, pagesTotal: r.total, awards: r.awards });
   await save('data/pages.json', r.pages);
   await save('data/review.json', { date: today, changes: r.changes, review: r.review });
+  await save('site/data/review.json', { date: today, review: r.review.filter(x => x.id).map(({ id, reason }) => ({ id, reason })) });
+  const [owner, repo] = (process.env.GITHUB_REPOSITORY || '').split('/'), site = repo ? `https://${owner.toLowerCase()}.github.io/${repo}/` : '';
   const open = r.awards.filter(a => a.state === 'current').length;
-  const md = [`Checked ${today}. ${r.read} of ${r.total} pages read. ${open} awards are open.`, '', '## Changed automatically', ...(r.changes.length ? r.changes.map(c => `- **${c.name}**: ${c.change}`) : ['Nothing.']), '', '## Needs you', ...(r.review.length ? r.review.map(x => `- [ ] **${x.name}**${x.id ? ` (\`${x.id}\`)` : ''}: ${x.reason} [Open page](${x.url})`) : ['Nothing.']), '', 'To settle one, open the **Actions** tab and run **Confirm an award** with the code shown in brackets.'].join('\n');
+  const md = [`Checked ${today}. ${r.read} of ${r.total} pages read. ${open} awards are open.`, '', '## Changed automatically', ...(r.changes.length ? r.changes.map(c => `- **${c.name}**: ${c.change}`) : ['Nothing.']), '', '## Needs you', ...(r.review.length ? r.review.map(x => `- [ ] **${x.name}**${x.id ? ` (\`${x.id}\`)` : ''}: ${x.reason} [Open page](${x.url})`) : ['Nothing.']), '', site ? `**[Settle these on the review page](${site}#review)**. Open each page, choose what you see, and send the answers in one go.` : 'To settle one, open the **Actions** tab and run **Confirm an award** with the code shown in brackets.'].join('\n');
   await writeFile(P('data/review.md'), md + '\n');
   if (process.env.GITHUB_STEP_SUMMARY) await writeFile(process.env.GITHUB_STEP_SUMMARY, md);
 }
